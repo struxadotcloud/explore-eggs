@@ -33,7 +33,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:50.479Z"
+    "updatedAt": "2026-12-16T15:02:15.892Z"
   },
   {
     "slug": "aoede",
@@ -116,7 +116,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:51.331Z"
+    "updatedAt": "2026-12-16T15:02:16.802Z"
   },
   {
     "slug": "bastion",
@@ -228,7 +228,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:51.696Z"
+    "updatedAt": "2026-12-16T15:02:17.199Z"
   },
   {
     "slug": "corpbot",
@@ -275,7 +275,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:52.051Z"
+    "updatedAt": "2026-12-16T15:02:17.637Z"
   },
   {
     "slug": "dynamica",
@@ -364,7 +364,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:52.476Z"
+    "updatedAt": "2026-12-16T15:02:18.196Z"
   },
   {
     "slug": "fragbot",
@@ -400,7 +400,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:52.832Z"
+    "updatedAt": "2026-12-16T15:02:18.646Z"
   },
   {
     "slug": "game-server-watcher",
@@ -512,7 +512,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:53.184Z"
+    "updatedAt": "2026-12-16T15:02:19.045Z"
   },
   {
     "slug": "jmusicbot",
@@ -638,7 +638,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:53.503Z"
+    "updatedAt": "2026-12-16T15:02:19.410Z"
   },
   {
     "slug": "muse",
@@ -720,7 +720,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:53.847Z"
+    "updatedAt": "2026-12-16T15:02:19.811Z"
   },
   {
     "slug": "parkertron",
@@ -745,7 +745,7 @@
     "startup": "./parkertron",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:54.208Z"
+    "updatedAt": "2026-12-16T15:02:20.209Z"
   },
   {
     "slug": "pixel-bot",
@@ -819,7 +819,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:54.542Z"
+    "updatedAt": "2026-12-16T15:02:20.671Z"
   },
   {
     "slug": "red",
@@ -875,7 +875,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:54.899Z"
+    "updatedAt": "2026-12-16T15:02:21.040Z"
   },
   {
     "slug": "ree6",
@@ -1251,7 +1251,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:55.236Z"
+    "updatedAt": "2026-12-16T15:02:21.424Z"
   },
   {
     "slug": "sinusbot",
@@ -1283,7 +1283,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:55.563Z"
+    "updatedAt": "2026-12-16T15:02:21.900Z"
   },
   {
     "slug": "big-brother-bot",
@@ -1313,7 +1313,7 @@
     "startup": "python b3_run.py",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:56.097Z"
+    "updatedAt": "2026-12-16T15:02:22.662Z"
   },
   {
     "slug": "jts3servermod",
@@ -1353,7 +1353,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:56.635Z"
+    "updatedAt": "2026-12-16T15:02:23.489Z"
   },
   {
     "slug": "phantombot",
@@ -1457,7 +1457,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:57.187Z"
+    "updatedAt": "2026-12-16T15:02:24.068Z"
   },
   {
     "slug": "sogebot",
@@ -1493,7 +1493,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:57.508Z"
+    "updatedAt": "2026-12-16T15:02:24.461Z"
   },
   {
     "slug": "code-server",
@@ -1541,7 +1541,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:57.841Z"
+    "updatedAt": "2026-12-16T15:02:24.875Z"
   },
   {
     "slug": "mongodb-7",
@@ -1590,7 +1590,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:58.591Z"
+    "updatedAt": "2026-12-16T15:02:25.756Z"
   },
   {
     "slug": "mongodb-8",
@@ -1639,7 +1639,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:58.609Z"
+    "updatedAt": "2026-12-16T15:02:25.771Z"
   },
   {
     "slug": "rethinkdb",
@@ -1691,7 +1691,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:58.934Z"
+    "updatedAt": "2026-12-16T15:02:26.145Z"
   },
   {
     "slug": "redis-5",
@@ -1731,7 +1731,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:59.432Z"
+    "updatedAt": "2026-12-16T15:02:26.849Z"
   },
   {
     "slug": "redis-6",
@@ -1771,7 +1771,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-15T23:59:59.744Z"
+    "updatedAt": "2026-12-16T15:02:27.238Z"
   },
   {
     "slug": "redis-7",
@@ -1811,7 +1811,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.063Z"
+    "updatedAt": "2026-12-16T15:02:27.597Z"
   },
   {
     "slug": "mariadb",
@@ -1845,7 +1845,7 @@
     "startup": "${MARIADB_EXECUTABLE}",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.607Z"
+    "updatedAt": "2026-12-16T15:02:28.152Z"
   },
   {
     "slug": "postgres-13",
@@ -1887,7 +1887,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.947Z"
+    "updatedAt": "2026-12-16T15:02:28.497Z"
   },
   {
     "slug": "postgres-14",
@@ -1929,7 +1929,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.989Z"
+    "updatedAt": "2026-12-16T15:02:28.523Z"
   },
   {
     "slug": "postgres-15",
@@ -1971,7 +1971,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.974Z"
+    "updatedAt": "2026-12-16T15:02:28.561Z"
   },
   {
     "slug": "postgres-16",
@@ -2013,7 +2013,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:00.976Z"
+    "updatedAt": "2026-12-16T15:02:28.537Z"
   },
   {
     "slug": "postgres-17",
@@ -2055,7 +2055,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:01.000Z"
+    "updatedAt": "2026-12-16T15:02:28.549Z"
   },
   {
     "slug": "elasticsearch",
@@ -2104,7 +2104,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:01.329Z"
+    "updatedAt": "2026-12-16T15:02:28.953Z"
   },
   {
     "slug": "folding-home",
@@ -2198,7 +2198,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:01.721Z"
+    "updatedAt": "2026-12-16T15:02:29.300Z"
   },
   {
     "slug": "forgejo",
@@ -2256,7 +2256,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:02.019Z"
+    "updatedAt": "2026-12-16T15:02:29.692Z"
   },
   {
     "slug": "gitea",
@@ -2314,7 +2314,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:02.351Z"
+    "updatedAt": "2026-12-16T15:02:30.044Z"
   },
   {
     "slug": "grafana",
@@ -2363,7 +2363,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:02.718Z"
+    "updatedAt": "2026-12-16T15:02:30.517Z"
   },
   {
     "slug": "haste-server",
@@ -2393,7 +2393,7 @@
     "startup": "npm start",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:03.030Z"
+    "updatedAt": "2026-12-16T15:02:30.919Z"
   },
   {
     "slug": "languagetool",
@@ -2433,7 +2433,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:03.368Z"
+    "updatedAt": "2026-12-16T15:02:31.251Z"
   },
   {
     "slug": "lavalink",
@@ -2491,7 +2491,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:03.687Z"
+    "updatedAt": "2026-12-16T15:02:31.615Z"
   },
   {
     "slug": "meilisearch",
@@ -2593,7 +2593,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:03.997Z"
+    "updatedAt": "2026-12-16T15:02:31.952Z"
   },
   {
     "slug": "minio-s3",
@@ -2633,7 +2633,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:04.300Z"
+    "updatedAt": "2026-12-16T15:02:32.410Z"
   },
   {
     "slug": "loki",
@@ -2673,7 +2673,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:04.845Z"
+    "updatedAt": "2026-12-16T15:02:33.183Z"
   },
   {
     "slug": "prometheus",
@@ -2716,7 +2716,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:05.284Z"
+    "updatedAt": "2026-12-16T15:02:33.617Z"
   },
   {
     "slug": "nats",
@@ -2792,7 +2792,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:05.654Z"
+    "updatedAt": "2026-12-16T15:02:33.995Z"
   },
   {
     "slug": "owncast-online",
@@ -2886,7 +2886,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:06.023Z"
+    "updatedAt": "2026-12-16T15:02:34.338Z"
   },
   {
     "slug": "rabbitmq",
@@ -2925,7 +2925,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:06.360Z"
+    "updatedAt": "2026-12-16T15:02:34.768Z"
   },
   {
     "slug": "rathole",
@@ -2974,7 +2974,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:06.702Z"
+    "updatedAt": "2026-12-16T15:02:35.102Z"
   },
   {
     "slug": "reposilite",
@@ -3018,7 +3018,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:07.039Z"
+    "updatedAt": "2026-12-16T15:02:35.452Z"
   },
   {
     "slug": "sftp-storage-share",
@@ -3048,7 +3048,7 @@
     "startup": "echo -e \"\\n\\n\\033[0;31mThere is no need to start this server. The SFTP service is always running. Feel free to stop the server now.\\n\\t\\033[0;36m(Sub-users can be added via the Users tab to add/remove access to the share in real time)\\n\\n\"",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:07.359Z"
+    "updatedAt": "2026-12-16T15:02:35.897Z"
   },
   {
     "slug": "uptime-kuma",
@@ -3102,7 +3102,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:07.667Z"
+    "updatedAt": "2026-12-16T15:02:36.323Z"
   },
   {
     "slug": "teamspeak6-server-arm64",
@@ -3295,7 +3295,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:08.203Z"
+    "updatedAt": "2026-12-16T15:02:36.979Z"
   },
   {
     "slug": "teamspeak6-server",
@@ -3488,7 +3488,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:08.218Z"
+    "updatedAt": "2026-12-16T15:02:36.982Z"
   },
   {
     "slug": "teamspeak3-server-arm64",
@@ -3555,7 +3555,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:08.616Z"
+    "updatedAt": "2026-12-16T15:02:37.342Z"
   },
   {
     "slug": "ts3-manager",
@@ -3607,7 +3607,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:08.964Z"
+    "updatedAt": "2026-12-16T15:02:37.778Z"
   },
   {
     "slug": "yarr",
@@ -3648,7 +3648,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:09.292Z"
+    "updatedAt": "2026-12-16T15:02:38.112Z"
   },
   {
     "slug": "bun",
@@ -3760,7 +3760,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:10.534Z"
+    "updatedAt": "2026-12-16T15:02:39.612Z"
   },
   {
     "slug": "generic-c",
@@ -3861,7 +3861,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:10.890Z"
+    "updatedAt": "2026-12-16T15:02:39.986Z"
   },
   {
     "slug": "dart-generic",
@@ -3959,7 +3959,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:11.280Z"
+    "updatedAt": "2026-12-16T15:02:40.692Z"
   },
   {
     "slug": "deno-generic",
@@ -4037,7 +4037,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:11.655Z"
+    "updatedAt": "2026-12-16T15:02:41.047Z"
   },
   {
     "slug": "elixir",
@@ -4126,7 +4126,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:11.985Z"
+    "updatedAt": "2026-12-16T15:02:41.379Z"
   },
   {
     "slug": "golang-generic",
@@ -4174,7 +4174,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:12.357Z"
+    "updatedAt": "2026-12-16T15:02:41.767Z"
   },
   {
     "slug": "generic-java",
@@ -4212,7 +4212,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:12.677Z"
+    "updatedAt": "2026-12-16T15:02:42.074Z"
   },
   {
     "slug": "luvit-generic",
@@ -4306,7 +4306,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:13.300Z"
+    "updatedAt": "2026-12-16T15:02:42.682Z"
   },
   {
     "slug": "node-js-generic",
@@ -4438,7 +4438,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:13.607Z"
+    "updatedAt": "2026-12-16T15:02:43.028Z"
   },
   {
     "slug": "nodemon",
@@ -4560,7 +4560,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:13.961Z"
+    "updatedAt": "2026-12-16T15:02:43.355Z"
   },
   {
     "slug": "python-generic",
@@ -4678,7 +4678,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:14.281Z"
+    "updatedAt": "2026-12-16T15:02:43.675Z"
   },
   {
     "slug": "rust-generic",
@@ -4751,7 +4751,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:14.624Z"
+    "updatedAt": "2026-12-16T15:02:44.091Z"
   },
   {
     "slug": "7-days-to-die",
@@ -4856,7 +4856,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:15.898Z"
+    "updatedAt": "2026-12-16T15:02:45.388Z"
   },
   {
     "slug": "archean",
@@ -4995,7 +4995,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:16.205Z"
+    "updatedAt": "2026-12-16T15:02:45.769Z"
   },
   {
     "slug": "aska",
@@ -5127,7 +5127,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:16.575Z"
+    "updatedAt": "2026-12-16T15:02:46.189Z"
   },
   {
     "slug": "leaguesandbox",
@@ -5151,7 +5151,7 @@
     "startup": "./GameServerConsole --port {{SERVER_PORT}}",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:16.880Z"
+    "updatedAt": "2026-12-16T15:02:46.513Z"
   },
   {
     "slug": "nazi-zombies-portable",
@@ -5218,7 +5218,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:17.196Z"
+    "updatedAt": "2026-12-16T15:02:46.932Z"
   },
   {
     "slug": "nightingale",
@@ -5339,7 +5339,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:17.571Z"
+    "updatedAt": "2026-12-16T15:02:47.286Z"
   },
   {
     "slug": "supertuxkart",
@@ -5416,7 +5416,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:17.969Z"
+    "updatedAt": "2026-12-16T15:02:47.614Z"
   },
   {
     "slug": "abiotic-factor",
@@ -5512,7 +5512,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:18.271Z"
+    "updatedAt": "2026-12-16T15:02:48.059Z"
   },
   {
     "slug": "aloft",
@@ -5689,7 +5689,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:18.593Z"
+    "updatedAt": "2026-12-16T15:02:48.430Z"
   },
   {
     "slug": "america-s-army-proving-grounds",
@@ -5756,7 +5756,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:19.174Z"
+    "updatedAt": "2026-12-16T15:02:49.182Z"
   },
   {
     "slug": "bettercrewlink-server",
@@ -5839,7 +5839,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:19.699Z"
+    "updatedAt": "2026-12-16T15:02:49.933Z"
   },
   {
     "slug": "among-us-impostor-server",
@@ -5881,7 +5881,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:20.003Z"
+    "updatedAt": "2026-12-16T15:02:50.386Z"
   },
   {
     "slug": "ark-survival-ascended",
@@ -6031,7 +6031,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:20.431Z"
+    "updatedAt": "2026-12-16T15:02:50.736Z"
   },
   {
     "slug": "ark-survival-evolved",
@@ -6181,7 +6181,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:20.812Z"
+    "updatedAt": "2026-12-16T15:02:51.076Z"
   },
   {
     "slug": "arma-3",
@@ -6412,7 +6412,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:21.344Z"
+    "updatedAt": "2026-12-16T15:02:51.631Z"
   },
   {
     "slug": "arma-reforger",
@@ -6580,7 +6580,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:21.910Z"
+    "updatedAt": "2026-12-16T15:02:52.419Z"
   },
   {
     "slug": "assetto-corsa-freeroam-ai",
@@ -6650,7 +6650,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:22.265Z"
+    "updatedAt": "2026-12-16T15:02:52.769Z"
   },
   {
     "slug": "assetto-corsa",
@@ -6773,7 +6773,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:22.294Z"
+    "updatedAt": "2026-12-16T15:02:52.766Z"
   },
   {
     "slug": "astro-colony",
@@ -6939,7 +6939,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:22.992Z"
+    "updatedAt": "2026-12-16T15:02:53.447Z"
   },
   {
     "slug": "astroneer-dedicated-server",
@@ -7047,7 +7047,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:23.354Z"
+    "updatedAt": "2026-12-16T15:02:53.772Z"
   },
   {
     "slug": "automobilista-2",
@@ -7149,7 +7149,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:23.663Z"
+    "updatedAt": "2026-12-16T15:02:54.129Z"
   },
   {
     "slug": "avorion",
@@ -7335,7 +7335,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:24.019Z"
+    "updatedAt": "2026-12-16T15:02:54.605Z"
   },
   {
     "slug": "banana-shooter",
@@ -7440,7 +7440,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:24.362Z"
+    "updatedAt": "2026-12-16T15:02:55.051Z"
   },
   {
     "slug": "barotrauma",
@@ -7491,7 +7491,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:24.672Z"
+    "updatedAt": "2026-12-16T15:02:55.391Z"
   },
   {
     "slug": "battalion-legacy",
@@ -7569,7 +7569,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:25.029Z"
+    "updatedAt": "2026-12-16T15:02:55.720Z"
   },
   {
     "slug": "beammp-servers",
@@ -7681,7 +7681,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:25.568Z"
+    "updatedAt": "2026-12-16T15:02:56.267Z"
   },
   {
     "slug": "kissmp-server",
@@ -7706,7 +7706,7 @@
     "startup": "./kissmp-server",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:25.904Z"
+    "updatedAt": "2026-12-16T15:02:56.568Z"
   },
   {
     "slug": "black-mesa",
@@ -7802,7 +7802,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:26.217Z"
+    "updatedAt": "2026-12-16T15:02:56.976Z"
   },
   {
     "slug": "brickadia",
@@ -7896,7 +7896,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:26.571Z"
+    "updatedAt": "2026-12-16T15:02:57.393Z"
   },
   {
     "slug": "carrier-command-2",
@@ -8082,7 +8082,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:26.871Z"
+    "updatedAt": "2026-12-16T15:02:57.777Z"
   },
   {
     "slug": "citadel-forged-with-fire",
@@ -8151,7 +8151,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:27.228Z"
+    "updatedAt": "2026-12-16T15:02:58.083Z"
   },
   {
     "slug": "classicube-mgc",
@@ -8194,7 +8194,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:27.778Z"
+    "updatedAt": "2026-12-16T15:02:58.727Z"
   },
   {
     "slug": "clone-hero",
@@ -8261,7 +8261,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:28.104Z"
+    "updatedAt": "2026-12-16T15:02:59.143Z"
   },
   {
     "slug": "iw4x",
@@ -8392,7 +8392,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:28.635Z"
+    "updatedAt": "2026-12-16T15:02:59.814Z"
   },
   {
     "slug": "colony-survival",
@@ -8477,7 +8477,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:28.928Z"
+    "updatedAt": "2026-12-16T15:03:00.271Z"
   },
   {
     "slug": "conan-exiles-enhanced",
@@ -8618,7 +8618,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:29.244Z"
+    "updatedAt": "2026-12-16T15:03:00.569Z"
   },
   {
     "slug": "conan-exiles",
@@ -8741,7 +8741,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:29.222Z"
+    "updatedAt": "2026-12-16T15:03:00.573Z"
   },
   {
     "slug": "contagion",
@@ -8864,7 +8864,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:29.571Z"
+    "updatedAt": "2026-12-16T15:03:01.003Z"
   },
   {
     "slug": "core-keeper",
@@ -8996,7 +8996,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:29.877Z"
+    "updatedAt": "2026-12-16T15:03:01.333Z"
   },
   {
     "slug": "counter-strike-1-6-vanilla",
@@ -9117,7 +9117,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:30.421Z"
+    "updatedAt": "2026-12-16T15:03:01.933Z"
   },
   {
     "slug": "counter-strike-1-6-rehlds",
@@ -9240,7 +9240,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:30.769Z"
+    "updatedAt": "2026-12-16T15:03:02.387Z"
   },
   {
     "slug": "counter-strike-2",
@@ -9390,7 +9390,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:31.103Z"
+    "updatedAt": "2026-12-16T15:03:02.703Z"
   },
   {
     "slug": "counter-strike-source",
@@ -9473,7 +9473,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:31.428Z"
+    "updatedAt": "2026-12-16T15:03:03.145Z"
   },
   {
     "slug": "craftopia",
@@ -9533,7 +9533,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:31.760Z"
+    "updatedAt": "2026-12-16T15:03:03.475Z"
   },
   {
     "slug": "cryofall",
@@ -9584,7 +9584,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:32.104Z"
+    "updatedAt": "2026-12-16T15:03:03.803Z"
   },
   {
     "slug": "cs2d",
@@ -9642,7 +9642,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:32.427Z"
+    "updatedAt": "2026-12-16T15:03:04.236Z"
   },
   {
     "slug": "assaultcube",
@@ -9745,7 +9745,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:32.965Z"
+    "updatedAt": "2026-12-16T15:03:04.922Z"
   },
   {
     "slug": "cube-2-sauerbraten",
@@ -9812,7 +9812,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:33.314Z"
+    "updatedAt": "2026-12-16T15:03:05.268Z"
   },
   {
     "slug": "cubic-odyssey",
@@ -9963,7 +9963,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:33.611Z"
+    "updatedAt": "2026-12-16T15:03:05.604Z"
   },
   {
     "slug": "dayz",
@@ -10284,7 +10284,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:33.909Z"
+    "updatedAt": "2026-12-16T15:03:05.967Z"
   },
   {
     "slug": "ddnet",
@@ -10398,7 +10398,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:34.425Z"
+    "updatedAt": "2026-12-16T15:03:06.652Z"
   },
   {
     "slug": "ddracenetwork",
@@ -10473,7 +10473,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:34.726Z"
+    "updatedAt": "2026-12-16T15:03:07.028Z"
   },
   {
     "slug": "dead-matter",
@@ -10549,7 +10549,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:35.018Z"
+    "updatedAt": "2026-12-16T15:03:07.342Z"
   },
   {
     "slug": "don-t-starve-together",
@@ -10661,7 +10661,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:35.348Z"
+    "updatedAt": "2026-12-16T15:03:07.642Z"
   },
   {
     "slug": "zandronum",
@@ -10800,7 +10800,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:35.906Z"
+    "updatedAt": "2026-12-16T15:03:08.353Z"
   },
   {
     "slug": "eco",
@@ -10995,7 +10995,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:36.265Z"
+    "updatedAt": "2026-12-16T15:03:08.763Z"
   },
   {
     "slug": "stay-in-tarkov",
@@ -11071,7 +11071,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:36.628Z"
+    "updatedAt": "2026-12-16T15:03:09.148Z"
   },
   {
     "slug": "empyrion-galactic-survival",
@@ -11273,7 +11273,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:36.964Z"
+    "updatedAt": "2026-12-16T15:03:09.653Z"
   },
   {
     "slug": "enshrouded",
@@ -11396,7 +11396,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:37.261Z"
+    "updatedAt": "2026-12-16T15:03:10.170Z"
   },
   {
     "slug": "my-enshrouded-server",
@@ -11414,7 +11414,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:37.272Z"
+    "updatedAt": "2026-12-16T15:03:10.086Z"
   },
   {
     "slug": "clusterio",
@@ -11520,7 +11520,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:37.840Z"
+    "updatedAt": "2026-12-16T15:03:10.826Z"
   },
   {
     "slug": "factorio-modupdate",
@@ -11641,7 +11641,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:38.186Z"
+    "updatedAt": "2026-12-16T15:03:11.277Z"
   },
   {
     "slug": "factorio-arm64",
@@ -11810,7 +11810,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:38.515Z"
+    "updatedAt": "2026-12-16T15:03:11.703Z"
   },
   {
     "slug": "factorio",
@@ -11925,7 +11925,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:38.512Z"
+    "updatedAt": "2026-12-16T15:03:11.664Z"
   },
   {
     "slug": "fof",
@@ -11985,7 +11985,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:38.841Z"
+    "updatedAt": "2026-12-16T15:03:12.102Z"
   },
   {
     "slug": "fortresscraft-evolved",
@@ -12196,7 +12196,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:39.173Z"
+    "updatedAt": "2026-12-16T15:03:12.464Z"
   },
   {
     "slug": "foundry",
@@ -12373,7 +12373,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:39.491Z"
+    "updatedAt": "2026-12-16T15:03:12.786Z"
   },
   {
     "slug": "foundry-vtt",
@@ -12431,7 +12431,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:39.808Z"
+    "updatedAt": "2026-12-16T15:03:13.136Z"
   },
   {
     "slug": "frozen-flame",
@@ -12526,7 +12526,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:40.115Z"
+    "updatedAt": "2026-12-16T15:03:13.554Z"
   },
   {
     "slug": "tachyon",
@@ -12558,7 +12558,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:40.418Z"
+    "updatedAt": "2026-12-16T15:03:14.029Z"
   },
   {
     "slug": "garrys-mod",
@@ -12664,7 +12664,7 @@
       "gsl_token",
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:40.725Z"
+    "updatedAt": "2026-12-16T15:03:14.363Z"
   },
   {
     "slug": "ground-branch",
@@ -12786,7 +12786,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:41.048Z"
+    "updatedAt": "2026-12-16T15:03:14.775Z"
   },
   {
     "slug": "alt-v",
@@ -12849,7 +12849,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:41.584Z"
+    "updatedAt": "2026-12-16T15:03:15.420Z"
   },
   {
     "slug": "fivem",
@@ -12976,7 +12976,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:41.946Z"
+    "updatedAt": "2026-12-16T15:03:15.752Z"
   },
   {
     "slug": "grand-theft-auto-connected",
@@ -13041,7 +13041,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:42.266Z"
+    "updatedAt": "2026-12-16T15:03:16.151Z"
   },
   {
     "slug": "multi-theft-auto",
@@ -13081,7 +13081,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:42.579Z"
+    "updatedAt": "2026-12-16T15:03:16.502Z"
   },
   {
     "slug": "open-mp-server",
@@ -13099,7 +13099,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:42.937Z"
+    "updatedAt": "2026-12-16T15:03:16.864Z"
   },
   {
     "slug": "openmp",
@@ -13147,7 +13147,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:42.907Z"
+    "updatedAt": "2026-12-16T15:03:16.884Z"
   },
   {
     "slug": "ragecoop",
@@ -13187,7 +13187,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:43.303Z"
+    "updatedAt": "2026-12-16T15:03:17.244Z"
   },
   {
     "slug": "rage-mp-unofficial-server",
@@ -13206,7 +13206,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:43.739Z"
+    "updatedAt": "2026-12-16T15:03:17.640Z"
   },
   {
     "slug": "rage-mp",
@@ -13255,7 +13255,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:43.639Z"
+    "updatedAt": "2026-12-16T15:03:17.678Z"
   },
   {
     "slug": "sa-mp",
@@ -13304,7 +13304,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:44.049Z"
+    "updatedAt": "2026-12-16T15:03:18.048Z"
   },
   {
     "slug": "half-life-2-deathmatch",
@@ -13407,7 +13407,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:44.372Z"
+    "updatedAt": "2026-12-16T15:03:18.420Z"
   },
   {
     "slug": "custom-rehlds-engine-game",
@@ -13539,7 +13539,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:44.907Z"
+    "updatedAt": "2026-12-16T15:03:19.051Z"
   },
   {
     "slug": "custom-hlds-engine-game",
@@ -13653,7 +13653,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:45.266Z"
+    "updatedAt": "2026-12-16T15:03:19.459Z"
   },
   {
     "slug": "hogwarp",
@@ -13765,7 +13765,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:45.659Z"
+    "updatedAt": "2026-12-16T15:03:19.847Z"
   },
   {
     "slug": "holdfast-naw",
@@ -13907,7 +13907,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:46.026Z"
+    "updatedAt": "2026-12-16T15:03:20.313Z"
   },
   {
     "slug": "humanitz",
@@ -14406,7 +14406,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:46.424Z"
+    "updatedAt": "2026-12-16T15:03:20.744Z"
   },
   {
     "slug": "hurtworld",
@@ -14520,7 +14520,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:46.811Z"
+    "updatedAt": "2026-12-16T15:03:21.176Z"
   },
   {
     "slug": "hytale",
@@ -14625,7 +14625,7 @@
     "features": [
       "java_version"
     ],
-    "updatedAt": "2026-12-16T00:00:47.134Z"
+    "updatedAt": "2026-12-16T15:03:21.490Z"
   },
   {
     "slug": "icarus-dedicated",
@@ -14734,7 +14734,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:47.474Z"
+    "updatedAt": "2026-12-16T15:03:21.886Z"
   },
   {
     "slug": "insurgency-sandstorm",
@@ -14855,7 +14855,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:48.051Z"
+    "updatedAt": "2026-12-16T15:03:22.269Z"
   },
   {
     "slug": "iosoccer-server",
@@ -14941,7 +14941,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:48.375Z"
+    "updatedAt": "2026-12-16T15:03:22.657Z"
   },
   {
     "slug": "just-cause-3-multiplayer",
@@ -15075,7 +15075,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:48.926Z"
+    "updatedAt": "2026-12-16T15:03:23.260Z"
   },
   {
     "slug": "killing-floor-2",
@@ -15225,7 +15225,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:49.381Z"
+    "updatedAt": "2026-12-16T15:03:23.633Z"
   },
   {
     "slug": "ksp-dmp",
@@ -15307,7 +15307,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:49.982Z"
+    "updatedAt": "2026-12-16T15:03:24.317Z"
   },
   {
     "slug": "ksp-lmp",
@@ -15401,7 +15401,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:50.344Z"
+    "updatedAt": "2026-12-16T15:03:24.616Z"
   },
   {
     "slug": "left-4-dead",
@@ -15461,7 +15461,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:50.699Z"
+    "updatedAt": "2026-12-16T15:03:24.968Z"
   },
   {
     "slug": "left-4-dead-2",
@@ -15521,7 +15521,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:51.027Z"
+    "updatedAt": "2026-12-16T15:03:25.375Z"
   },
   {
     "slug": "longvinter",
@@ -15671,7 +15671,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:51.328Z"
+    "updatedAt": "2026-12-16T15:03:25.865Z"
   },
   {
     "slug": "lac-online-public-server",
@@ -15711,7 +15711,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:51.624Z"
+    "updatedAt": "2026-12-16T15:03:26.363Z"
   },
   {
     "slug": "midnight-ghost-hunt",
@@ -15852,7 +15852,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:00:52.029Z"
+    "updatedAt": "2026-12-16T15:03:26.724Z"
   },
   {
     "slug": "mindustry",
@@ -15910,7 +15910,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:52.388Z"
+    "updatedAt": "2026-12-16T15:03:27.057Z"
   },
   {
     "slug": "levilamina",
@@ -16013,7 +16013,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:53.178Z"
+    "updatedAt": "2026-12-16T15:03:28.054Z"
   },
   {
     "slug": "liteloader-bedrock-dedicated-server",
@@ -16116,7 +16116,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:53.513Z"
+    "updatedAt": "2026-12-16T15:03:28.414Z"
   },
   {
     "slug": "powernukkitx",
@@ -16156,7 +16156,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:53.875Z"
+    "updatedAt": "2026-12-16T15:03:28.754Z"
   },
   {
     "slug": "vanilla-bedrock-arm64",
@@ -16243,7 +16243,7 @@
     "features": [
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:54.242Z"
+    "updatedAt": "2026-12-16T15:03:29.078Z"
   },
   {
     "slug": "vanilla-bedrock",
@@ -16330,7 +16330,7 @@
     "features": [
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:54.167Z"
+    "updatedAt": "2026-12-16T15:03:29.055Z"
   },
   {
     "slug": "gomint",
@@ -16368,7 +16368,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:54.578Z"
+    "updatedAt": "2026-12-16T15:03:29.452Z"
   },
   {
     "slug": "nukkit",
@@ -16419,7 +16419,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:55.027Z"
+    "updatedAt": "2026-12-16T15:03:29.916Z"
   },
   {
     "slug": "pocketminemp",
@@ -16458,7 +16458,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:55.339Z"
+    "updatedAt": "2026-12-16T15:03:30.393Z"
   },
   {
     "slug": "purpur-geyser-floodgate",
@@ -16528,7 +16528,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:55.916Z"
+    "updatedAt": "2026-12-16T15:03:31.054Z"
   },
   {
     "slug": "arclight",
@@ -16610,7 +16610,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:56.443Z"
+    "updatedAt": "2026-12-16T15:03:31.758Z"
   },
   {
     "slug": "canvasmc",
@@ -16664,7 +16664,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:56.768Z"
+    "updatedAt": "2026-12-16T15:03:32.133Z"
   },
   {
     "slug": "cuberite",
@@ -16721,7 +16721,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:57.057Z"
+    "updatedAt": "2026-12-16T15:03:32.474Z"
   },
   {
     "slug": "curseforge-generic",
@@ -16782,7 +16782,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:57.385Z"
+    "updatedAt": "2026-12-16T15:03:32.788Z"
   },
   {
     "slug": "fabric",
@@ -16858,7 +16858,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:57.723Z"
+    "updatedAt": "2026-12-16T15:03:33.164Z"
   },
   {
     "slug": "folia",
@@ -16932,7 +16932,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:58.027Z"
+    "updatedAt": "2026-12-16T15:03:33.563Z"
   },
   {
     "slug": "forge-enhanced",
@@ -17009,7 +17009,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:58.368Z"
+    "updatedAt": "2026-12-16T15:03:33.948Z"
   },
   {
     "slug": "ftb-server",
@@ -17088,7 +17088,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:58.729Z"
+    "updatedAt": "2026-12-16T15:03:34.356Z"
   },
   {
     "slug": "glowstone",
@@ -17175,7 +17175,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:59.079Z"
+    "updatedAt": "2026-12-16T15:03:34.767Z"
   },
   {
     "slug": "krypton",
@@ -17229,7 +17229,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:00:59.404Z"
+    "updatedAt": "2026-12-16T15:03:35.205Z"
   },
   {
     "slug": "limbo",
@@ -17262,7 +17262,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:00:59.723Z"
+    "updatedAt": "2026-12-16T15:03:35.571Z"
   },
   {
     "slug": "magma",
@@ -17330,7 +17330,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:00.092Z"
+    "updatedAt": "2026-12-16T15:03:36.003Z"
   },
   {
     "slug": "modrinth-generic",
@@ -17381,7 +17381,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:00.438Z"
+    "updatedAt": "2026-12-16T15:03:36.369Z"
   },
   {
     "slug": "mohistmc",
@@ -17460,7 +17460,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:00.796Z"
+    "updatedAt": "2026-12-16T15:03:36.725Z"
   },
   {
     "slug": "nanolimbo",
@@ -17523,7 +17523,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:01.093Z"
+    "updatedAt": "2026-12-16T15:03:37.168Z"
   },
   {
     "slug": "neoforge",
@@ -17579,7 +17579,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:01.416Z"
+    "updatedAt": "2026-12-16T15:03:37.494Z"
   },
   {
     "slug": "paper",
@@ -17654,7 +17654,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:01.736Z"
+    "updatedAt": "2026-12-16T15:03:37.799Z"
   },
   {
     "slug": "purpur",
@@ -17722,7 +17722,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:02.065Z"
+    "updatedAt": "2026-12-16T15:03:38.196Z"
   },
   {
     "slug": "quilt",
@@ -17777,7 +17777,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:02.360Z"
+    "updatedAt": "2026-12-16T15:03:38.596Z"
   },
   {
     "slug": "spigot",
@@ -17845,7 +17845,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:02.727Z"
+    "updatedAt": "2026-12-16T15:03:38.901Z"
   },
   {
     "slug": "spongeforge",
@@ -17902,7 +17902,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:03.125Z"
+    "updatedAt": "2026-12-16T15:03:39.230Z"
   },
   {
     "slug": "spongevanilla",
@@ -17956,7 +17956,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:03.500Z"
+    "updatedAt": "2026-12-16T15:03:39.553Z"
   },
   {
     "slug": "tekkit-2",
@@ -17999,7 +17999,7 @@
       "eula",
       "java_version"
     ],
-    "updatedAt": "2026-12-16T00:01:04.032Z"
+    "updatedAt": "2026-12-16T15:03:40.228Z"
   },
   {
     "slug": "tekkit",
@@ -18043,7 +18043,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:04.374Z"
+    "updatedAt": "2026-12-16T15:03:40.565Z"
   },
   {
     "slug": "attack-of-the-b-team",
@@ -18087,7 +18087,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:04.673Z"
+    "updatedAt": "2026-12-16T15:03:40.978Z"
   },
   {
     "slug": "blightfall",
@@ -18131,7 +18131,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:04.981Z"
+    "updatedAt": "2026-12-16T15:03:41.450Z"
   },
   {
     "slug": "hexxit",
@@ -18175,7 +18175,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:05.356Z"
+    "updatedAt": "2026-12-16T15:03:41.795Z"
   },
   {
     "slug": "tekkit-classic",
@@ -18219,7 +18219,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:05.749Z"
+    "updatedAt": "2026-12-16T15:03:42.134Z"
   },
   {
     "slug": "tekkit-legends",
@@ -18263,7 +18263,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:06.061Z"
+    "updatedAt": "2026-12-16T15:03:42.494Z"
   },
   {
     "slug": "tekkit-smp",
@@ -18317,7 +18317,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:06.417Z"
+    "updatedAt": "2026-12-16T15:03:42.819Z"
   },
   {
     "slug": "the-1-12-2-pack",
@@ -18350,7 +18350,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:06.747Z"
+    "updatedAt": "2026-12-16T15:03:43.128Z"
   },
   {
     "slug": "the-1-7-10-pack",
@@ -18383,7 +18383,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:07.051Z"
+    "updatedAt": "2026-12-16T15:03:43.551Z"
   },
   {
     "slug": "vanillacord",
@@ -18442,7 +18442,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:07.376Z"
+    "updatedAt": "2026-12-16T15:03:43.983Z"
   },
   {
     "slug": "waterdog-pe",
@@ -18496,7 +18496,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:08.142Z"
+    "updatedAt": "2026-12-16T15:03:44.894Z"
   },
   {
     "slug": "waterdog-pe-ptero",
@@ -18549,7 +18549,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:08.153Z"
+    "updatedAt": "2026-12-16T15:03:44.892Z"
   },
   {
     "slug": "travertine",
@@ -18624,7 +18624,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:08.688Z"
+    "updatedAt": "2026-12-16T15:03:45.519Z"
   },
   {
     "slug": "velocity",
@@ -18696,7 +18696,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:09.066Z"
+    "updatedAt": "2026-12-16T15:03:45.844Z"
   },
   {
     "slug": "viaaas",
@@ -18747,7 +18747,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:09.416Z"
+    "updatedAt": "2026-12-16T15:03:46.218Z"
   },
   {
     "slug": "waterfall",
@@ -18819,7 +18819,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-16T00:01:09.755Z"
+    "updatedAt": "2026-12-16T15:03:46.628Z"
   },
   {
     "slug": "minetest",
@@ -18994,7 +18994,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:10.143Z"
+    "updatedAt": "2026-12-16T15:03:46.956Z"
   },
   {
     "slug": "modiverse",
@@ -19072,7 +19072,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:10.503Z"
+    "updatedAt": "2026-12-16T15:03:47.374Z"
   },
   {
     "slug": "mohaa",
@@ -19168,7 +19168,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:10.850Z"
+    "updatedAt": "2026-12-16T15:03:47.727Z"
   },
   {
     "slug": "mordhau-wine",
@@ -19318,7 +19318,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:11.178Z"
+    "updatedAt": "2026-12-16T15:03:48.080Z"
   },
   {
     "slug": "mordhau",
@@ -19432,7 +19432,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:11.187Z"
+    "updatedAt": "2026-12-16T15:03:48.066Z"
   },
   {
     "slug": "mount-blade-ii-bannerlord",
@@ -19535,7 +19535,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:11.492Z"
+    "updatedAt": "2026-12-16T15:03:48.433Z"
   },
   {
     "slug": "myth-of-empires",
@@ -19701,7 +19701,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:11.834Z"
+    "updatedAt": "2026-12-16T15:03:48.805Z"
   },
   {
     "slug": "necesse",
@@ -19788,7 +19788,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:12.197Z"
+    "updatedAt": "2026-12-16T15:03:49.108Z"
   },
   {
     "slug": "neosvr",
@@ -19891,7 +19891,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:12.531Z"
+    "updatedAt": "2026-12-16T15:03:49.533Z"
   },
   {
     "slug": "neverwinter-nights-enhanced-edition",
@@ -20102,7 +20102,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:12.898Z"
+    "updatedAt": "2026-12-16T15:03:49.925Z"
   },
   {
     "slug": "night-of-the-dead",
@@ -20278,7 +20278,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:13.227Z"
+    "updatedAt": "2026-12-16T15:03:50.249Z"
   },
   {
     "slug": "nmrih",
@@ -20339,7 +20339,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:13.544Z"
+    "updatedAt": "2026-12-16T15:03:50.553Z"
   },
   {
     "slug": "no-love-lost",
@@ -20417,7 +20417,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:13.925Z"
+    "updatedAt": "2026-12-16T15:03:50.870Z"
   },
   {
     "slug": "no-one-survived",
@@ -20601,7 +20601,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:14.241Z"
+    "updatedAt": "2026-12-16T15:03:51.182Z"
   },
   {
     "slug": "nova-life-amboise",
@@ -20679,7 +20679,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:14.689Z"
+    "updatedAt": "2026-12-16T15:03:51.523Z"
   },
   {
     "slug": "nuclear-option",
@@ -20773,7 +20773,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:15.026Z"
+    "updatedAt": "2026-12-16T15:03:51.868Z"
   },
   {
     "slug": "onset",
@@ -20833,7 +20833,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:15.344Z"
+    "updatedAt": "2026-12-16T15:03:52.189Z"
   },
   {
     "slug": "open-fortress",
@@ -20902,7 +20902,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:15.717Z"
+    "updatedAt": "2026-12-16T15:03:52.579Z"
   },
   {
     "slug": "openarena",
@@ -20940,7 +20940,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:16.023Z"
+    "updatedAt": "2026-12-16T15:03:53.096Z"
   },
   {
     "slug": "openra-dune2000",
@@ -21043,7 +21043,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:16.850Z"
+    "updatedAt": "2026-12-16T15:03:53.719Z"
   },
   {
     "slug": "openra-red-alert",
@@ -21146,7 +21146,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:17.168Z"
+    "updatedAt": "2026-12-16T15:03:54.062Z"
   },
   {
     "slug": "openra-tiberian-dawn",
@@ -21249,7 +21249,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:17.526Z"
+    "updatedAt": "2026-12-16T15:03:54.522Z"
   },
   {
     "slug": "openrct2",
@@ -21451,7 +21451,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:17.847Z"
+    "updatedAt": "2026-12-16T15:03:54.887Z"
   },
   {
     "slug": "openttd-server",
@@ -21518,7 +21518,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:18.193Z"
+    "updatedAt": "2026-12-16T15:03:55.267Z"
   },
   {
     "slug": "operation-harsh-doorstop",
@@ -21632,7 +21632,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:18.579Z"
+    "updatedAt": "2026-12-16T15:03:55.648Z"
   },
   {
     "slug": "palworld-proton",
@@ -21773,7 +21773,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:18.960Z"
+    "updatedAt": "2026-12-16T15:03:55.996Z"
   },
   {
     "slug": "palworld",
@@ -21905,7 +21905,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:18.970Z"
+    "updatedAt": "2026-12-16T15:03:56.015Z"
   },
   {
     "slug": "path-of-titans",
@@ -22017,7 +22017,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:19.321Z"
+    "updatedAt": "2026-12-16T15:03:56.397Z"
   },
   {
     "slug": "pavlov-vr",
@@ -22104,7 +22104,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:19.679Z"
+    "updatedAt": "2026-12-16T15:03:56.802Z"
   },
   {
     "slug": "pixark",
@@ -22260,7 +22260,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:20.139Z"
+    "updatedAt": "2026-12-16T15:03:57.151Z"
   },
   {
     "slug": "plains-of-pain",
@@ -22392,7 +22392,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:20.478Z"
+    "updatedAt": "2026-12-16T15:03:57.596Z"
   },
   {
     "slug": "portal-knights",
@@ -22542,7 +22542,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:20.867Z"
+    "updatedAt": "2026-12-16T15:03:58.054Z"
   },
   {
     "slug": "post-scriptum",
@@ -22701,7 +22701,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:21.181Z"
+    "updatedAt": "2026-12-16T15:03:58.538Z"
   },
   {
     "slug": "project-zomboid",
@@ -22797,7 +22797,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:21.511Z"
+    "updatedAt": "2026-12-16T15:03:58.918Z"
   },
   {
     "slug": "puck",
@@ -22909,7 +22909,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:21.878Z"
+    "updatedAt": "2026-12-16T15:03:59.291Z"
   },
   {
     "slug": "quake-live",
@@ -23005,7 +23005,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:22.212Z"
+    "updatedAt": "2026-12-16T15:03:59.687Z"
   },
   {
     "slug": "r5reloaded",
@@ -23073,7 +23073,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:22.574Z"
+    "updatedAt": "2026-12-16T15:04:00.037Z"
   },
   {
     "slug": "redm",
@@ -23154,7 +23154,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:23.178Z"
+    "updatedAt": "2026-12-16T15:04:01.137Z"
   },
   {
     "slug": "renown",
@@ -23338,7 +23338,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:23.560Z"
+    "updatedAt": "2026-12-16T15:04:01.697Z"
   },
   {
     "slug": "resonite",
@@ -23441,7 +23441,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:23.900Z"
+    "updatedAt": "2026-12-16T15:04:02.083Z"
   },
   {
     "slug": "the-lord-of-the-rings-return-to-moria",
@@ -23537,7 +23537,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:24.226Z"
+    "updatedAt": "2026-12-16T15:04:02.546Z"
   },
   {
     "slug": "rimworld-open-world",
@@ -23641,7 +23641,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:24.784Z"
+    "updatedAt": "2026-12-16T15:04:03.183Z"
   },
   {
     "slug": "rimworld-together",
@@ -23693,7 +23693,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:25.143Z"
+    "updatedAt": "2026-12-16T15:04:03.668Z"
   },
   {
     "slug": "rising-world-java-legacy",
@@ -23798,7 +23798,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:25.811Z"
+    "updatedAt": "2026-12-16T15:04:04.384Z"
   },
   {
     "slug": "rising-world-unity",
@@ -23930,7 +23930,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:26.171Z"
+    "updatedAt": "2026-12-16T15:04:04.714Z"
   },
   {
     "slug": "risk-of-rain-2",
@@ -24081,7 +24081,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:26.502Z"
+    "updatedAt": "2026-12-16T15:04:05.098Z"
   },
   {
     "slug": "romestead",
@@ -24168,7 +24168,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:26.816Z"
+    "updatedAt": "2026-12-16T15:04:05.612Z"
   },
   {
     "slug": "rust-autowipe",
@@ -24372,7 +24372,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:27.379Z"
+    "updatedAt": "2026-12-16T15:04:06.277Z"
   },
   {
     "slug": "rust-depotdownloader",
@@ -24576,7 +24576,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:27.740Z"
+    "updatedAt": "2026-12-16T15:04:06.599Z"
   },
   {
     "slug": "rust-staging",
@@ -24744,7 +24744,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:28.048Z"
+    "updatedAt": "2026-12-16T15:04:06.982Z"
   },
   {
     "slug": "satisfactory",
@@ -24867,7 +24867,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:28.359Z"
+    "updatedAt": "2026-12-16T15:04:07.492Z"
   },
   {
     "slug": "scp-sl",
@@ -24940,7 +24940,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:28.898Z"
+    "updatedAt": "2026-12-16T15:04:08.169Z"
   },
   {
     "slug": "scp-sl-exiled",
@@ -25018,7 +25018,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:29.271Z"
+    "updatedAt": "2026-12-16T15:04:08.557Z"
   },
   {
     "slug": "scum",
@@ -25159,7 +25159,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:29.638Z"
+    "updatedAt": "2026-12-16T15:04:09.022Z"
   },
   {
     "slug": "smalland-survive-the-wilds",
@@ -25327,7 +25327,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:29.974Z"
+    "updatedAt": "2026-12-16T15:04:09.435Z"
   },
   {
     "slug": "solace-crafting",
@@ -25376,7 +25376,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:30.337Z"
+    "updatedAt": "2026-12-16T15:04:09.805Z"
   },
   {
     "slug": "soldat",
@@ -25454,7 +25454,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:30.736Z"
+    "updatedAt": "2026-12-16T15:04:10.164Z"
   },
   {
     "slug": "soldat-2",
@@ -25555,7 +25555,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:31.078Z"
+    "updatedAt": "2026-12-16T15:04:10.617Z"
   },
   {
     "slug": "sonic-robo-blast-2",
@@ -25651,7 +25651,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:31.414Z"
+    "updatedAt": "2026-12-16T15:04:11.057Z"
   },
   {
     "slug": "sons-of-the-forest",
@@ -25819,7 +25819,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:31.859Z"
+    "updatedAt": "2026-12-16T15:04:11.354Z"
   },
   {
     "slug": "soulmask",
@@ -26003,7 +26003,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:32.231Z"
+    "updatedAt": "2026-12-16T15:04:11.692Z"
   },
   {
     "slug": "sourcecoop",
@@ -26144,7 +26144,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:32.570Z"
+    "updatedAt": "2026-12-16T15:04:12.095Z"
   },
   {
     "slug": "space-engineers",
@@ -26344,7 +26344,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:33.140Z"
+    "updatedAt": "2026-12-16T15:04:12.671Z"
   },
   {
     "slug": "space-engineers-torch-server",
@@ -26512,7 +26512,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:33.450Z"
+    "updatedAt": "2026-12-16T15:04:13.137Z"
   },
   {
     "slug": "spacestation-14",
@@ -26570,7 +26570,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:33.769Z"
+    "updatedAt": "2026-12-16T15:04:13.523Z"
   },
   {
     "slug": "squad",
@@ -26720,7 +26720,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:34.063Z"
+    "updatedAt": "2026-12-16T15:04:13.835Z"
   },
   {
     "slug": "starbound",
@@ -26807,7 +26807,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:34.359Z"
+    "updatedAt": "2026-12-16T15:04:14.299Z"
   },
   {
     "slug": "starmade",
@@ -26836,7 +26836,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:34.713Z"
+    "updatedAt": "2026-12-16T15:04:14.640Z"
   },
   {
     "slug": "starrupture-wine",
@@ -27029,7 +27029,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:35.095Z"
+    "updatedAt": "2026-12-16T15:04:14.999Z"
   },
   {
     "slug": "stationeers-bepinex",
@@ -27164,7 +27164,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:35.719Z"
+    "updatedAt": "2026-12-16T15:04:15.711Z"
   },
   {
     "slug": "stationeers",
@@ -27295,7 +27295,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:36.169Z"
+    "updatedAt": "2026-12-16T15:04:16.216Z"
   },
   {
     "slug": "stormworks-build-and-rescue",
@@ -27418,7 +27418,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:36.548Z"
+    "updatedAt": "2026-12-16T15:04:16.645Z"
   },
   {
     "slug": "subnautica",
@@ -27595,7 +27595,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:36.924Z"
+    "updatedAt": "2026-12-16T15:04:17.039Z"
   },
   {
     "slug": "sunkenland",
@@ -27716,7 +27716,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:37.273Z"
+    "updatedAt": "2026-12-16T15:04:17.447Z"
   },
   {
     "slug": "sven-co-op",
@@ -27803,7 +27803,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:38.472Z"
+    "updatedAt": "2026-12-16T15:04:18.876Z"
   },
   {
     "slug": "swords-n-magic-and-stuff",
@@ -27951,7 +27951,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:38.892Z"
+    "updatedAt": "2026-12-16T15:04:19.212Z"
   },
   {
     "slug": "team-fortress-2",
@@ -28083,7 +28083,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:39.224Z"
+    "updatedAt": "2026-12-16T15:04:19.575Z"
   },
   {
     "slug": "team-fortress-2-classic",
@@ -28169,7 +28169,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:39.589Z"
+    "updatedAt": "2026-12-16T15:04:19.908Z"
   },
   {
     "slug": "teeworlds",
@@ -28218,7 +28218,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:39.912Z"
+    "updatedAt": "2026-12-16T15:04:20.237Z"
   },
   {
     "slug": "tmodloader",
@@ -28340,7 +28340,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:40.512Z"
+    "updatedAt": "2026-12-16T15:04:20.856Z"
   },
   {
     "slug": "tshock-legacy",
@@ -28402,7 +28402,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:40.821Z"
+    "updatedAt": "2026-12-16T15:04:21.198Z"
   },
   {
     "slug": "tshock",
@@ -28463,7 +28463,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:40.818Z"
+    "updatedAt": "2026-12-16T15:04:21.173Z"
   },
   {
     "slug": "terraria-vanilla",
@@ -28575,7 +28575,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:41.161Z"
+    "updatedAt": "2026-12-16T15:04:21.620Z"
   },
   {
     "slug": "terratech-worlds",
@@ -28643,7 +28643,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:41.509Z"
+    "updatedAt": "2026-12-16T15:04:21.956Z"
   },
   {
     "slug": "the-forest",
@@ -28811,7 +28811,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:41.874Z"
+    "updatedAt": "2026-12-16T15:04:22.320Z"
   },
   {
     "slug": "the-isle",
@@ -28988,7 +28988,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:42.409Z"
+    "updatedAt": "2026-12-16T15:04:22.896Z"
   },
   {
     "slug": "the-front",
@@ -29210,7 +29210,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:42.752Z"
+    "updatedAt": "2026-12-16T15:04:23.303Z"
   },
   {
     "slug": "tower-unite",
@@ -29295,7 +29295,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:43.111Z"
+    "updatedAt": "2026-12-16T15:04:23.658Z"
   },
   {
     "slug": "trackmania",
@@ -29380,7 +29380,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:43.477Z"
+    "updatedAt": "2026-12-16T15:04:23.977Z"
   },
   {
     "slug": "american-truck-simulator-dedicated-server",
@@ -29458,7 +29458,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:44.035Z"
+    "updatedAt": "2026-12-16T15:04:24.579Z"
   },
   {
     "slug": "euro-truck-simulator-2-dedicated-server",
@@ -29536,7 +29536,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:44.623Z"
+    "updatedAt": "2026-12-16T15:04:25.224Z"
   },
   {
     "slug": "unturned",
@@ -29624,7 +29624,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:45.248Z"
+    "updatedAt": "2026-12-16T15:04:25.844Z"
   },
   {
     "slug": "urban-terror",
@@ -29763,7 +29763,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:45.604Z"
+    "updatedAt": "2026-12-16T15:04:26.231Z"
   },
   {
     "slug": "v-rising-bepinex",
@@ -30039,7 +30039,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:46.167Z"
+    "updatedAt": "2026-12-16T15:04:26.876Z"
   },
   {
     "slug": "v-rising",
@@ -30325,7 +30325,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:46.535Z"
+    "updatedAt": "2026-12-16T15:04:27.208Z"
   },
   {
     "slug": "valheim-bepinex",
@@ -30511,7 +30511,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:47.091Z"
+    "updatedAt": "2026-12-16T15:04:27.961Z"
   },
   {
     "slug": "valheim-plus-mod",
@@ -30724,7 +30724,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:47.397Z"
+    "updatedAt": "2026-12-16T15:04:28.392Z"
   },
   {
     "slug": "valheim",
@@ -30901,7 +30901,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:47.778Z"
+    "updatedAt": "2026-12-16T15:04:28.775Z"
   },
   {
     "slug": "vein",
@@ -30995,7 +30995,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:48.074Z"
+    "updatedAt": "2026-12-16T15:04:29.151Z"
   },
   {
     "slug": "veloren",
@@ -31053,7 +31053,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:48.393Z"
+    "updatedAt": "2026-12-16T15:04:29.579Z"
   },
   {
     "slug": "vintage-story",
@@ -31131,7 +31131,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:48.733Z"
+    "updatedAt": "2026-12-16T15:04:29.912Z"
   },
   {
     "slug": "voyagers-of-nera",
@@ -31234,7 +31234,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:49.070Z"
+    "updatedAt": "2026-12-16T15:04:30.226Z"
   },
   {
     "slug": "windrose",
@@ -31393,7 +31393,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-16T00:01:49.404Z"
+    "updatedAt": "2026-12-16T15:04:30.604Z"
   },
   {
     "slug": "wine-generic",
@@ -31446,7 +31446,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:49.934Z"
+    "updatedAt": "2026-12-16T15:04:31.191Z"
   },
   {
     "slug": "et-legacy",
@@ -31504,7 +31504,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:50.502Z"
+    "updatedAt": "2026-12-16T15:04:31.932Z"
   },
   {
     "slug": "wurm-unlimited",
@@ -31643,7 +31643,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:50.853Z"
+    "updatedAt": "2026-12-16T15:04:32.335Z"
   },
   {
     "slug": "xonotic",
@@ -31683,6 +31683,6 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-16T00:01:51.206Z"
+    "updatedAt": "2026-12-16T15:04:32.720Z"
   }
 ]
