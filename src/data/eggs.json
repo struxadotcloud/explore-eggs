@@ -33,7 +33,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:20.219Z"
+    "updatedAt": "2026-12-28T12:47:11.956Z"
   },
   {
     "slug": "aoede",
@@ -116,7 +116,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:21.150Z"
+    "updatedAt": "2026-12-28T12:47:12.812Z"
   },
   {
     "slug": "bastion",
@@ -228,7 +228,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:21.534Z"
+    "updatedAt": "2026-12-28T12:47:13.188Z"
   },
   {
     "slug": "corpbot",
@@ -275,7 +275,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:21.946Z"
+    "updatedAt": "2026-12-28T12:47:13.585Z"
   },
   {
     "slug": "dynamica",
@@ -364,7 +364,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:22.352Z"
+    "updatedAt": "2026-12-28T12:47:14.016Z"
   },
   {
     "slug": "fragbot",
@@ -400,7 +400,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:22.763Z"
+    "updatedAt": "2026-12-28T12:47:14.388Z"
   },
   {
     "slug": "game-server-watcher",
@@ -512,7 +512,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:23.186Z"
+    "updatedAt": "2026-12-28T12:47:14.820Z"
   },
   {
     "slug": "jmusicbot",
@@ -638,7 +638,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:23.599Z"
+    "updatedAt": "2026-12-28T12:47:15.195Z"
   },
   {
     "slug": "muse",
@@ -720,7 +720,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:24.006Z"
+    "updatedAt": "2026-12-28T12:47:15.581Z"
   },
   {
     "slug": "parkertron",
@@ -745,7 +745,7 @@
     "startup": "./parkertron",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:24.390Z"
+    "updatedAt": "2026-12-28T12:47:16.001Z"
   },
   {
     "slug": "pixel-bot",
@@ -819,7 +819,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:24.782Z"
+    "updatedAt": "2026-12-28T12:47:16.421Z"
   },
   {
     "slug": "red",
@@ -875,7 +875,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:25.208Z"
+    "updatedAt": "2026-12-28T12:47:16.841Z"
   },
   {
     "slug": "ree6",
@@ -1251,7 +1251,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:25.601Z"
+    "updatedAt": "2026-12-28T12:47:17.208Z"
   },
   {
     "slug": "sinusbot",
@@ -1283,7 +1283,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:26.034Z"
+    "updatedAt": "2026-12-28T12:47:17.643Z"
   },
   {
     "slug": "big-brother-bot",
@@ -1313,7 +1313,7 @@
     "startup": "python b3_run.py",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:26.684Z"
+    "updatedAt": "2026-12-28T12:47:18.294Z"
   },
   {
     "slug": "jts3servermod",
@@ -1353,7 +1353,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:27.307Z"
+    "updatedAt": "2026-12-28T12:47:18.873Z"
   },
   {
     "slug": "phantombot",
@@ -1457,7 +1457,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:27.922Z"
+    "updatedAt": "2026-12-28T12:47:19.527Z"
   },
   {
     "slug": "sogebot",
@@ -1493,7 +1493,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:28.320Z"
+    "updatedAt": "2026-12-28T12:47:19.911Z"
   },
   {
     "slug": "code-server",
@@ -1541,7 +1541,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:28.721Z"
+    "updatedAt": "2026-12-28T12:47:20.304Z"
   },
   {
     "slug": "mongodb-7",
@@ -1590,7 +1590,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:29.581Z"
+    "updatedAt": "2026-12-28T12:47:21.203Z"
   },
   {
     "slug": "mongodb-8",
@@ -1639,7 +1639,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:29.598Z"
+    "updatedAt": "2026-12-28T12:47:21.203Z"
   },
   {
     "slug": "rethinkdb",
@@ -1691,7 +1691,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:30.156Z"
+    "updatedAt": "2026-12-28T12:47:21.647Z"
   },
   {
     "slug": "redis-5",
@@ -1731,7 +1731,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:30.778Z"
+    "updatedAt": "2026-12-28T12:47:22.269Z"
   },
   {
     "slug": "redis-6",
@@ -1771,7 +1771,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:31.158Z"
+    "updatedAt": "2026-12-28T12:47:22.645Z"
   },
   {
     "slug": "redis-7",
@@ -1811,7 +1811,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:31.548Z"
+    "updatedAt": "2026-12-28T12:47:23.021Z"
   },
   {
     "slug": "mariadb",
@@ -1845,7 +1845,7 @@
     "startup": "${MARIADB_EXECUTABLE}",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.191Z"
+    "updatedAt": "2026-12-28T12:47:23.659Z"
   },
   {
     "slug": "postgres-13",
@@ -1887,7 +1887,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.571Z"
+    "updatedAt": "2026-12-28T12:47:24.051Z"
   },
   {
     "slug": "postgres-14",
@@ -1929,7 +1929,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.574Z"
+    "updatedAt": "2026-12-28T12:47:24.045Z"
   },
   {
     "slug": "postgres-15",
@@ -1971,7 +1971,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.580Z"
+    "updatedAt": "2026-12-28T12:47:24.068Z"
   },
   {
     "slug": "postgres-16",
@@ -2013,7 +2013,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.583Z"
+    "updatedAt": "2026-12-28T12:47:24.085Z"
   },
   {
     "slug": "postgres-17",
@@ -2055,7 +2055,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:32.603Z"
+    "updatedAt": "2026-12-28T12:47:24.068Z"
   },
   {
     "slug": "elasticsearch",
@@ -2104,7 +2104,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:33.017Z"
+    "updatedAt": "2026-12-28T12:47:24.472Z"
   },
   {
     "slug": "folding-home",
@@ -2198,7 +2198,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:33.388Z"
+    "updatedAt": "2026-12-28T12:47:24.947Z"
   },
   {
     "slug": "forgejo",
@@ -2256,7 +2256,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:33.769Z"
+    "updatedAt": "2026-12-28T12:47:25.359Z"
   },
   {
     "slug": "gitea",
@@ -2314,7 +2314,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:34.160Z"
+    "updatedAt": "2026-12-28T12:47:25.735Z"
   },
   {
     "slug": "grafana",
@@ -2363,7 +2363,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:34.756Z"
+    "updatedAt": "2026-12-28T12:47:26.113Z"
   },
   {
     "slug": "haste-server",
@@ -2393,7 +2393,7 @@
     "startup": "npm start",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:35.240Z"
+    "updatedAt": "2026-12-28T12:47:26.517Z"
   },
   {
     "slug": "languagetool",
@@ -2433,7 +2433,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:35.625Z"
+    "updatedAt": "2026-12-28T12:47:26.891Z"
   },
   {
     "slug": "lavalink",
@@ -2491,7 +2491,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:36.000Z"
+    "updatedAt": "2026-12-28T12:47:27.282Z"
   },
   {
     "slug": "meilisearch",
@@ -2593,7 +2593,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:36.383Z"
+    "updatedAt": "2026-12-28T12:47:27.690Z"
   },
   {
     "slug": "minio-s3",
@@ -2633,7 +2633,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:36.760Z"
+    "updatedAt": "2026-12-28T12:47:28.054Z"
   },
   {
     "slug": "loki",
@@ -2673,7 +2673,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:37.374Z"
+    "updatedAt": "2026-12-28T12:47:28.669Z"
   },
   {
     "slug": "prometheus",
@@ -2716,7 +2716,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:37.758Z"
+    "updatedAt": "2026-12-28T12:47:29.049Z"
   },
   {
     "slug": "nats",
@@ -2792,7 +2792,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:38.160Z"
+    "updatedAt": "2026-12-28T12:47:29.435Z"
   },
   {
     "slug": "owncast-online",
@@ -2886,7 +2886,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:38.555Z"
+    "updatedAt": "2026-12-28T12:47:29.807Z"
   },
   {
     "slug": "rabbitmq",
@@ -2925,7 +2925,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:38.982Z"
+    "updatedAt": "2026-12-28T12:47:30.174Z"
   },
   {
     "slug": "rathole",
@@ -2974,7 +2974,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:39.386Z"
+    "updatedAt": "2026-12-28T12:47:30.587Z"
   },
   {
     "slug": "reposilite",
@@ -3018,7 +3018,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:39.789Z"
+    "updatedAt": "2026-12-28T12:47:30.976Z"
   },
   {
     "slug": "sftp-storage-share",
@@ -3048,7 +3048,7 @@
     "startup": "echo -e \"\\n\\n\\033[0;31mThere is no need to start this server. The SFTP service is always running. Feel free to stop the server now.\\n\\t\\033[0;36m(Sub-users can be added via the Users tab to add/remove access to the share in real time)\\n\\n\"",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:40.214Z"
+    "updatedAt": "2026-12-28T12:47:31.484Z"
   },
   {
     "slug": "uptime-kuma",
@@ -3102,7 +3102,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:40.634Z"
+    "updatedAt": "2026-12-28T12:47:31.976Z"
   },
   {
     "slug": "teamspeak6-server-arm64",
@@ -3295,7 +3295,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:41.237Z"
+    "updatedAt": "2026-12-28T12:47:32.589Z"
   },
   {
     "slug": "teamspeak6-server",
@@ -3488,7 +3488,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:41.263Z"
+    "updatedAt": "2026-12-28T12:47:32.586Z"
   },
   {
     "slug": "teamspeak3-server-arm64",
@@ -3555,7 +3555,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:41.655Z"
+    "updatedAt": "2026-12-28T12:47:33.084Z"
   },
   {
     "slug": "ts3-manager",
@@ -3607,7 +3607,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:42.026Z"
+    "updatedAt": "2026-12-28T12:47:33.497Z"
   },
   {
     "slug": "yarr",
@@ -3648,7 +3648,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:42.429Z"
+    "updatedAt": "2026-12-28T12:47:33.901Z"
   },
   {
     "slug": "bun",
@@ -3760,7 +3760,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:43.759Z"
+    "updatedAt": "2026-12-28T12:47:35.311Z"
   },
   {
     "slug": "generic-c",
@@ -3861,7 +3861,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:44.136Z"
+    "updatedAt": "2026-12-28T12:47:35.728Z"
   },
   {
     "slug": "dart-generic",
@@ -3959,7 +3959,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:44.549Z"
+    "updatedAt": "2026-12-28T12:47:36.163Z"
   },
   {
     "slug": "deno-generic",
@@ -4037,7 +4037,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:44.957Z"
+    "updatedAt": "2026-12-28T12:47:36.578Z"
   },
   {
     "slug": "elixir",
@@ -4126,7 +4126,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:45.350Z"
+    "updatedAt": "2026-12-28T12:47:37.045Z"
   },
   {
     "slug": "golang-generic",
@@ -4174,7 +4174,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:45.738Z"
+    "updatedAt": "2026-12-28T12:47:37.503Z"
   },
   {
     "slug": "generic-java",
@@ -4212,7 +4212,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:46.099Z"
+    "updatedAt": "2026-12-28T12:47:37.894Z"
   },
   {
     "slug": "luvit-generic",
@@ -4306,7 +4306,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:46.722Z"
+    "updatedAt": "2026-12-28T12:47:38.495Z"
   },
   {
     "slug": "node-js-generic",
@@ -4438,7 +4438,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:47.095Z"
+    "updatedAt": "2026-12-28T12:47:38.868Z"
   },
   {
     "slug": "nodemon",
@@ -4560,7 +4560,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:47.514Z"
+    "updatedAt": "2026-12-28T12:47:39.262Z"
   },
   {
     "slug": "python-generic",
@@ -4678,7 +4678,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:47.905Z"
+    "updatedAt": "2026-12-28T12:47:39.637Z"
   },
   {
     "slug": "rust-generic",
@@ -4751,56 +4751,56 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:48.266Z"
+    "updatedAt": "2026-12-28T12:47:40.023Z"
   },
   {
     "slug": "7-days-to-die",
     "name": "7 Days To Die",
     "author": "kristoffer.norman@bahnhof.se",
-    "description": "7 days to die server",
+    "description": "7 Days to Die is an open-world survival horde crafting game set in a post-apocalyptic world overrun by the undead. Updated for V3.1.0 \"Henpocalypse\" with the V3.0 SandboxCode server configuration model.",
     "category": "games",
     "tags": [
       "days",
       "die",
-      "server"
+      "open",
+      "world",
+      "survival",
+      "horde",
+      "crafting",
+      "game",
+      "set",
+      "post",
+      "apocalyptic",
+      "overrun"
     ],
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "7_days_to_die/egg-7-days-to-die.json",
     "dockerImages": {
       "ghcr.io/pterodactyl/steamcmd:debian": "ghcr.io/pterodactyl/steamcmd:debian"
     },
-    "startup": "./7DaysToDieServer.x86_64 -configfile=serverconfig.xml -quit -batchmode -nographics -dedicated -ServerPort=${SERVER_PORT} -ServerDisabledNetworkProtocols=${SERVER_DISABLED_NETWORK_PROTOCOLS} -ServerMaxPlayerCount=${MAX_PLAYERS} -GameDifficulty=${GAME_DIFFICULTY} -ControlPanelEnabled=false -TelnetEnabled=true -TelnetPort=${TELNET_PORT} -TelnetPassword=${PASSWORD} -logfile logs/latest.log & echo -e \"Checking on telnet connection\" && until nc -z -v -w5 127.0.0.1 ${TELNET_PORT}; do echo \"Waiting for telnet connection...\"; sleep 5; done && $( [[ -z ${PASSWORD} ]] && printf %s \"telnet -E 127.0.0.1 ${TELNET_PORT}\" || printf %s \"rcon -t telnet -a 127.0.0.1:${TELNET_PORT} -p {{PASSWORD}}\" )",
+    "startup": "./7DaysToDieServer.x86_64 -configfile=serverconfig.xml -quit -batchmode -nographics -dedicated -logfile logs/latest.log & echo -e \"Checking on telnet connection\" && until nc -z -v -w5 127.0.0.1 ${TELNET_PORT}; do echo \"Waiting for telnet connection...\"; sleep 5; done && $( [[ -z ${TELNET_PASSWORD} ]] && printf %s \"telnet -E 127.0.0.1 ${TELNET_PORT}\" || printf %s \"rcon -t telnet -a 127.0.0.1:${TELNET_PORT} -p {{TELNET_PASSWORD}}\" )",
     "variables": [
       {
         "name": "Max Players",
-        "description": "Maximum Concurrent Players",
+        "description": "Maximum concurrent players.",
         "envVariable": "MAX_PLAYERS",
         "defaultValue": "8",
         "userViewable": true,
-        "userEditable": false,
-        "rules": "required|string|max:20"
-      },
-      {
-        "name": "Game Difficulty",
-        "description": "0 - 5, 0=easiest, 5=hardest",
-        "envVariable": "GAME_DIFFICULTY",
-        "defaultValue": "2",
-        "userViewable": true,
         "userEditable": true,
-        "rules": "required|integer|between:0,5"
+        "rules": "required|integer|min:1|max:100"
       },
       {
-        "name": "Source AppID",
-        "description": "This is the app id for 7dtd please no step on snek.",
+        "name": "Steam App ID",
+        "description": "Steam app ID for the 7 Days to Die dedicated server. Do not change unless you know what you're doing.",
         "envVariable": "SRCDS_APPID",
         "defaultValue": "294420",
-        "userViewable": false,
+        "userViewable": true,
         "userEditable": false,
         "rules": "required|string|max:20"
       },
       {
-        "name": "Auto Update",
-        "description": "This is to auto update the server on start.\r\n\r\nOptions are 0 or 1\r\nDefault is 1",
+        "name": "Automatic Updates",
+        "description": "Check Steam for a new version every time the server starts, and install it if one is found. 1 to enable, 0 to disable.",
         "envVariable": "AUTO_UPDATE",
         "defaultValue": "1",
         "userViewable": true,
@@ -4808,55 +4808,559 @@
         "rules": "required|boolean"
       },
       {
-        "name": "ld lib path",
-        "description": "This is really annoying that more games are doing this.",
+        "name": "Library Path",
+        "description": "Internal library search path the server binary needs to find its own files. Do not change.",
         "envVariable": "LD_LIBRARY_PATH",
         "defaultValue": ".",
-        "userViewable": false,
+        "userViewable": true,
         "userEditable": false,
         "rules": "required|string|max:20"
       },
       {
         "name": "Beta Branch",
-        "description": "Installs beta branch if specified. For example, latest_experimental would install the latest experimental branch release. Requires a reinstall to switch branches properly.",
+        "description": "Installs this Steam beta branch instead of the default stable release, e.g. latest_experimental. Leave blank for stable. Requires a reinstall to switch branches.",
         "envVariable": "SRCDS_BETAID",
         "defaultValue": "",
         "userViewable": true,
         "userEditable": true,
-        "rules": "nullable|string|max:20"
+        "rules": "nullable|string|max:32"
+      },
+      {
+        "name": "Telnet Port",
+        "description": "Port the Telnet console listens on.",
+        "envVariable": "TELNET_PORT",
+        "defaultValue": "8081",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1024|max:65535"
+      },
+      {
+        "name": "Server Name",
+        "description": "The name shown in the server browser.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "Pterodactyl",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "Server Description",
+        "description": "Short text shown under the server name in the browser.",
+        "envVariable": "SERVER_DESCRIPTION",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Server Website URL",
+        "description": "Shown in the server browser as a clickable link. Leave blank for none.",
+        "envVariable": "SERVER_WEBSITE_URL",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Join Message",
+        "description": "Message a player must confirm before they can join. Leave blank to skip it.",
+        "envVariable": "SERVER_LOGIN_TEXT",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:512"
+      },
+      {
+        "name": "Region",
+        "description": "Region shown in the server browser. One of: NorthAmericaEast, NorthAmericaWest, CentralAmerica, SouthAmerica, Europe, Russia, Asia, MiddleEast, Africa, Oceania.",
+        "envVariable": "REGION",
+        "defaultValue": "NorthAmericaEast",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:NorthAmericaEast,NorthAmericaWest,CentralAmerica,SouthAmerica,Europe,Russia,Asia,MiddleEast,Africa,Oceania"
+      },
+      {
+        "name": "Language",
+        "description": "Primary language for players on this server, shown in the browser (e.g. English, German, Spanish, French).",
+        "envVariable": "LANGUAGE",
+        "defaultValue": "English",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:32"
+      },
+      {
+        "name": "Join Password",
+        "description": "Password players must enter to join. Leave blank for no password.",
+        "envVariable": "SERVER_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:32"
+      },
+      {
+        "name": "Server Browser Visibility",
+        "description": "Who can see this server in the browser. 0 = not listed, 1 = friends only, 2 = public.",
+        "envVariable": "SERVER_VISIBILITY",
+        "defaultValue": "2",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|in:0,1,2"
+      },
+      {
+        "name": "Reserved Slots",
+        "description": "Out of Max Players, this many slots are held for players at or above the permission level below.",
+        "envVariable": "RESERVED_SLOTS",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Reserved Slots Permission Level",
+        "description": "Permission level (0 = highest) required to use a reserved slot.",
+        "envVariable": "RESERVED_SLOTS_PERMISSION",
+        "defaultValue": "100",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0|max:100"
+      },
+      {
+        "name": "Admin Slots",
+        "description": "Extra slots on top of Max Players that only admins can use to join a full server.",
+        "envVariable": "ADMIN_SLOTS",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Admin Slots Permission Level",
+        "description": "Permission level (0 = highest) required to use an admin slot.",
+        "envVariable": "ADMIN_SLOTS_PERMISSION",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0|max:100"
+      },
+      {
+        "name": "Disabled Network Protocols",
+        "description": "Networking protocols to turn off, comma separated. Values: LiteNetLib, SteamNetworking. Disable SteamNetworking if port-forwarding is set up correctly or there's no NAT router between you and your players.",
+        "envVariable": "DISABLED_NETWORK_PROTOCOLS",
+        "defaultValue": "SteamNetworking",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64"
+      },
+      {
+        "name": "World Download Speed Limit (KiB/s)",
+        "description": "Caps how fast the world is sent to a client connecting without a copy of it yet. About 1300 is the practical maximum even if you set higher.",
+        "envVariable": "MAX_WORLD_TRANSFER_SPEED",
+        "defaultValue": "512",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1"
+      },
+      {
+        "name": "Easy Anti-Cheat",
+        "description": "Set to true to enable EasyAntiCheat. Required for crossplay. Most DLL/Harmony mods require this to be false.",
+        "envVariable": "EAC_ENABLED",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Allow Crossplay",
+        "description": "Set to true to let PC, PlayStation and Xbox players join together. Requires Easy Anti-Cheat on, no mods, and Max Players at 8 or below.",
+        "envVariable": "ALLOW_CROSSPLAY",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Ignore Epic Online Services Bans",
+        "description": "Set to true to let players join even if Epic Online Services has sanctioned their account.",
+        "envVariable": "IGNORE_EOS_SANCTIONS",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Persistent Player Profiles",
+        "description": "Set to true to make a player rejoin with the same profile they used last time. Set to false to let them pick a different one each time they connect.",
+        "envVariable": "PERSISTENT_PROFILES",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "World",
+        "description": "Navezgane (the hand-built map), RWG (randomly generated, see World Seed/Size below), or the exact name of a custom map already in the Worlds folder.",
+        "envVariable": "GAME_WORLD",
+        "defaultValue": "Navezgane",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "World Seed",
+        "description": "Seed used to generate the world when World is set to RWG. Ignored otherwise.",
+        "envVariable": "WORLD_GEN_SEED",
+        "defaultValue": "asdf",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64"
+      },
+      {
+        "name": "World Size",
+        "description": "Width and height in metres of a generated RWG world. Must be a multiple of 2048, from 2048 to 16384. Larger takes longer to generate, download and load.",
+        "envVariable": "WORLD_GEN_SIZE",
+        "defaultValue": "6144",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:2048|max:16384"
+      },
+      {
+        "name": "Save Name",
+        "description": "Internal save name. Changing this starts a brand new save the next time the server boots - it is not the name players see (that's Server Name above).",
+        "envVariable": "GAME_NAME",
+        "defaultValue": "Pterodactyl",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:60"
+      },
+      {
+        "name": "Game Mode",
+        "description": "Game mode. GameModeSurvival is currently the only mode dedicated servers support.",
+        "envVariable": "GAME_MODE",
+        "defaultValue": "GameModeSurvival",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:32"
+      },
+      {
+        "name": "Sandbox Code",
+        "description": "Encodes every difficulty, loot, zombie and world-rule setting (150 options as of V3.1). Generated in-game from the Sandbox Options menu, or the official preset codes - this cannot be typed by hand. The default is the equivalent of the old Adventurer difficulty.",
+        "envVariable": "SANDBOX_CODE",
+        "defaultValue": "AAAJABJACJADJARFBNC",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "Safe Zone Player Level",
+        "description": "New players at or below this level get a temporary no-enemy safe zone around their spawn.",
+        "envVariable": "PLAYER_SAFE_ZONE_LEVEL",
+        "defaultValue": "5",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Safe Zone Duration (in-game hours)",
+        "description": "How many in-game hours the safe zone above lasts.",
+        "envVariable": "PLAYER_SAFE_ZONE_HOURS",
+        "defaultValue": "5",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Creative Mode For Everyone",
+        "description": "Set to true to give every player creative-mode building and unlimited resources. Flags the server as Modded in the browser.",
+        "envVariable": "BUILD_CREATE",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Bedroll No-Spawn Radius",
+        "description": "Radius in blocks around a bedroll where zombies will not spawn.",
+        "envVariable": "BEDROLL_DEADZONE_SIZE",
+        "defaultValue": "15",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Bedroll Expiry (real days)",
+        "description": "Real-world days a bedroll stays claimed after its owner was last online.",
+        "envVariable": "BEDROLL_EXPIRY_TIME",
+        "defaultValue": "45",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Max Zombies (whole map)",
+        "description": "Hard cap on zombies alive anywhere on the map at once. The single biggest performance lever on this list.",
+        "envVariable": "MAX_SPAWNED_ZOMBIES",
+        "defaultValue": "64",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Max Animals (whole map)",
+        "description": "Hard cap on wildlife alive anywhere on the map at once. Costs much less CPU per animal than a zombie.",
+        "envVariable": "MAX_SPAWNED_ANIMALS",
+        "defaultValue": "50",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Max View Distance",
+        "description": "Largest view distance a client is allowed to request, from 6 to 12. Big effect on server memory and CPU.",
+        "envVariable": "MAX_VIEW_DISTANCE",
+        "defaultValue": "12",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:6|max:12"
+      },
+      {
+        "name": "Max Revealed Map Area Per Player",
+        "description": "Caps how many in-game map chunks each player can uncover, which also caps their map file size. The default allows about 32 km² per player.",
+        "envVariable": "MAX_UNCOVERED_MAP_CHUNKS",
+        "defaultValue": "131072",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1"
+      },
+      {
+        "name": "Player Killing",
+        "description": "Who players are allowed to kill. 0 = no PvP, 1 = allies can kill each other, 2 = strangers can kill each other, 3 = everyone can kill everyone.",
+        "envVariable": "PLAYER_KILLING_MODE",
+        "defaultValue": "3",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|in:0,1,2,3"
+      },
+      {
+        "name": "Party Shared XP Range (metres)",
+        "description": "How close party members must be to share kill XP and party quest credit.",
+        "envVariable": "PARTY_SHARED_KILL_RANGE",
+        "defaultValue": "100",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Max Per Player",
+        "description": "Maximum land claims (keystones) a single player can place.",
+        "envVariable": "LAND_CLAIM_COUNT",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Protected Size (blocks)",
+        "description": "Size in blocks of the area a keystone protects.",
+        "envVariable": "LAND_CLAIM_SIZE",
+        "defaultValue": "41",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1"
+      },
+      {
+        "name": "Land Claims: Minimum Spacing (blocks)",
+        "description": "Minimum distance in blocks required between two keystones, unless the owners are friends.",
+        "envVariable": "LAND_CLAIM_DEAD_ZONE",
+        "defaultValue": "30",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Expire After (real days)",
+        "description": "Real-world days a player can stay offline before their claim expires and loses protection.",
+        "envVariable": "LAND_CLAIM_EXPIRY_TIME",
+        "defaultValue": "7",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Offline Decay",
+        "description": "How a claim's protection fades while its owner is offline. 0 = slow (linear), 1 = fast (exponential), 2 = none (full protection until it expires).",
+        "envVariable": "LAND_CLAIM_DECAY_MODE",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|in:0,1,2"
+      },
+      {
+        "name": "Land Claims: Block Hardness (owner online)",
+        "description": "Multiplies block hardness inside a claim while its owner is online. 0 means the blocks cannot be damaged at all.",
+        "envVariable": "LAND_CLAIM_ONLINE_DURABILITY",
+        "defaultValue": "4",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Block Hardness (owner offline)",
+        "description": "Same as above, but while the owner is offline.",
+        "envVariable": "LAND_CLAIM_OFFLINE_DURABILITY",
+        "defaultValue": "4",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Land Claims: Offline Grace Period (minutes)",
+        "description": "Minutes after a player logs out before their claim's hardness switches from the online to the offline modifier above.",
+        "envVariable": "LAND_CLAIM_OFFLINE_DELAY",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Dynamic Mesh (Building Collapse)",
+        "description": "Set to true to let damaged structures visually deform and collapse instead of staying rigid.",
+        "envVariable": "DYNAMIC_MESH_ENABLED",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Dynamic Mesh: Land Claims Only",
+        "description": "Set to true to limit dynamic mesh physics to areas inside a land claim, saving performance everywhere else.",
+        "envVariable": "DYNAMIC_MESH_LAND_CLAIM_ONLY",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Dynamic Mesh: Land Claim Buffer (chunks)",
+        "description": "How many extra chunks around a land claim also get dynamic mesh physics.",
+        "envVariable": "DYNAMIC_MESH_LAND_CLAIM_BUFFER",
+        "defaultValue": "3",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0"
+      },
+      {
+        "name": "Dynamic Mesh: Max Concurrent Items",
+        "description": "How many dynamic mesh items can process at once. Higher uses more RAM.",
+        "envVariable": "DYNAMIC_MESH_MAX_ITEM_CACHE",
+        "defaultValue": "3",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1"
+      },
+      {
+        "name": "Telnet",
+        "description": "Set to true to enable the Telnet remote console (this is what the panel console uses to talk to the server).",
+        "envVariable": "TELNET_ENABLED",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
       },
       {
         "name": "Telnet Password",
-        "description": "Telnet listens on a local interface by default without a password. However, you can specify a password if  you wish to expose telnet.",
-        "envVariable": "PASSWORD",
+        "description": "Password for the Telnet console. Leave blank to only allow connections from localhost (safe default - the panel console still works either way).",
+        "envVariable": "TELNET_PASSWORD",
         "defaultValue": "",
         "userViewable": true,
         "userEditable": true,
         "rules": "nullable|string|max:30"
       },
       {
-        "name": "Telnet Port",
-        "description": "",
-        "envVariable": "TELNET_PORT",
-        "defaultValue": "8081",
+        "name": "Telnet Failed Login Limit",
+        "description": "How many wrong passwords from one remote address before it gets blocked.",
+        "envVariable": "TELNET_FAILED_LOGIN_LIMIT",
+        "defaultValue": "10",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|string|max:20"
+        "rules": "required|integer|min:1"
       },
       {
-        "name": "Network Protocols",
-        "description": "Networking protocols that should NOT be used. Separated by comma. Possible values: LiteNetLib, SteamNetworking. Dedicated servers should disable SteamNetworking if there is no NAT router in between your users and the server or when port-forwarding is set up correctly. lets it empty if you are connecting your self hosted server behind a NAT",
-        "envVariable": "SERVER_DISABLED_NETWORK_PROTOCOLS",
-        "defaultValue": "",
+        "name": "Telnet Login Block Time (seconds)",
+        "description": "How long a blocked address stays blocked after too many failed Telnet logins.",
+        "envVariable": "TELNET_FAILED_LOGIN_BLOCKTIME",
+        "defaultValue": "10",
         "userViewable": true,
         "userEditable": true,
-        "rules": "nullable|string|max:20"
+        "rules": "required|integer|min:1"
+      },
+      {
+        "name": "Web Dashboard",
+        "description": "Set to true to enable the built-in browser-based admin dashboard.",
+        "envVariable": "WEB_DASHBOARD_ENABLED",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Web Dashboard Port",
+        "description": "Port the web dashboard listens on. Only matters if Web Dashboard is enabled.",
+        "envVariable": "WEB_DASHBOARD_PORT",
+        "defaultValue": "8080",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:1024|max:65535"
+      },
+      {
+        "name": "Web Map Rendering",
+        "description": "Set to true to render explored-map tiles for the web dashboard's map view.",
+        "envVariable": "ENABLE_MAP_RENDERING",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Hide Command Execution Log",
+        "description": "How much of the command log is hidden. 0 = log every command, 1 = hide Telnet/dashboard commands, 2 = also hide remote in-game commands, 3 = hide everything.",
+        "envVariable": "HIDE_COMMAND_LOG",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|in:0,1,2,3"
+      },
+      {
+        "name": "Admin List Filename",
+        "description": "Filename of the admin/permissions list, inside your save folder.",
+        "envVariable": "ADMIN_FILE_NAME",
+        "defaultValue": "serveradmin.xml",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "Twitch Integration Permission Level",
+        "description": "Permission level (0 = highest) required to use Twitch chat integration on this server.",
+        "envVariable": "TWITCH_PERMISSION",
+        "defaultValue": "90",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:0|max:100"
+      },
+      {
+        "name": "Allow Twitch Events During Blood Moon",
+        "description": "Set to true to let viewers' Twitch actions spawn extra zombies during a blood moon. Can add server lag.",
+        "envVariable": "TWITCH_BLOODMOON_ALLOWED",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
       }
     ],
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:49.592Z"
+    "updatedAt": "2026-12-28T12:47:41.180Z"
   },
   {
     "slug": "archean",
@@ -4995,7 +5499,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:50.011Z"
+    "updatedAt": "2026-12-28T12:47:41.599Z"
   },
   {
     "slug": "aska",
@@ -5127,7 +5631,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:50.565Z"
+    "updatedAt": "2026-12-28T12:47:41.974Z"
   },
   {
     "slug": "leaguesandbox",
@@ -5151,7 +5655,7 @@
     "startup": "./GameServerConsole --port {{SERVER_PORT}}",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:50.961Z"
+    "updatedAt": "2026-12-28T12:47:42.344Z"
   },
   {
     "slug": "nazi-zombies-portable",
@@ -5218,7 +5722,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:51.497Z"
+    "updatedAt": "2026-12-28T12:47:43.008Z"
   },
   {
     "slug": "nightingale",
@@ -5339,7 +5843,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:51.883Z"
+    "updatedAt": "2026-12-28T12:47:43.416Z"
   },
   {
     "slug": "supertuxkart",
@@ -5416,7 +5920,74 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:52.287Z"
+    "updatedAt": "2026-12-28T12:47:43.788Z"
+  },
+  {
+    "slug": "witcher-online",
+    "name": "Witcher Online",
+    "author": "brainshead@gmail.com",
+    "description": "Witcher Online Server using https://www.nexusmods.com/witcher3/mods/11590.\r\nWitcher Online is a mod that adds multiplayer to The Witcher 3: Wild Hunt, turning your single player experience into an MMO experience. Join servers to play with your friends, customize your character using Custom Player Characters and relax in taverns using Chill Out. Chat with strangers and perform emotes to roleplay with other players. Complete quests and play through the entire story together. Play Gwent and join parties with other players. The focus of this mod is to allow you to see other players on their adventure exploring throughout the world. A non-pirated copy of the latest version of Next Gen, Steam or GOG version 4.04+ is required.",
+    "category": "games",
+    "tags": [
+      "witcher",
+      "online",
+      "server",
+      "using",
+      "https",
+      "www",
+      "nexusmods",
+      "com",
+      "mods",
+      "mod",
+      "adds",
+      "multiplayer"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "WitcherOnline/egg-witcher-online.json",
+    "dockerImages": {
+      "Java 21": "ghcr.io/pterodactyl/yolks:java_21"
+    },
+    "startup": "java -Xms128M -Xmx{{SERVER_MEMORY}}M -jar WitcherServer.jar",
+    "variables": [
+      {
+        "name": "Nexus API Key",
+        "description": "Only usable if you a Premium account.\r\nWhen you don't have Premium , you need upload the file manually!.",
+        "envVariable": "NEXUS_API_KEY",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string"
+      },
+      {
+        "name": "Game Domain",
+        "description": "",
+        "envVariable": "GAME_DOMAIN",
+        "defaultValue": "witcher3",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|string"
+      },
+      {
+        "name": "Mod ID",
+        "description": "",
+        "envVariable": "MOD_ID",
+        "defaultValue": "11590",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|integer"
+      },
+      {
+        "name": "File ID",
+        "description": "When No ID is filled, it will get the latest version.",
+        "envVariable": "FILE_ID",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|integer"
+      }
+    ],
+    "features": [],
+    "updatedAt": "2026-12-28T12:47:44.202Z"
   },
   {
     "slug": "abiotic-factor",
@@ -5512,7 +6083,175 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:52.678Z"
+    "updatedAt": "2026-12-28T12:47:44.528Z"
+  },
+  {
+    "slug": "alchemy-factory",
+    "name": "Alchemy Factory",
+    "author": "talk@savagecore.uk",
+    "description": "Start small, team up with friends, and automate production with conveyor belts, pipes, and magical devices. Stock your shop with potions, jewelry, and relics, complete commissions, and build an alchemy empire!",
+    "category": "games",
+    "tags": [
+      "alchemy",
+      "factory",
+      "start",
+      "small",
+      "team",
+      "friends",
+      "automate",
+      "production",
+      "conveyor",
+      "belts",
+      "pipes",
+      "magical"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "alchemy_factory/egg-alchemy-factory.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/steamcmd:proton": "ghcr.io/pterodactyl/steamcmd:proton"
+    },
+    "startup": "proton run /home/container/AlchemyFactory/Binaries/Win64/AlchemyFactoryServer-Win64-Shipping.exe -log -Port={{SERVER_PORT}} -QueryPort={{QUERY_PORT}} & AF_PID=$!; sleep 1; tail -c0 --retry -F /home/container/AlchemyFactory/Saved/Logs/AlchemyFactory.log --pid=$AF_PID & wait $AF_PID",
+    "variables": [
+      {
+        "name": "[STEAM] App ID",
+        "description": "Steam App ID for Alchemy Factory dedicated server.",
+        "envVariable": "SRCDS_APPID",
+        "defaultValue": "4550060",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "[STEAM] Auto Update",
+        "description": "Automatically update the server on boot.",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "[STEAM] Windows Install",
+        "description": "Download the Windows branch so it can run under Proton.",
+        "envVariable": "WINDOWS_INSTALL",
+        "defaultValue": "1",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:1"
+      },
+      {
+        "name": "[SERVER] Server Name",
+        "description": "Name shown in the server browser.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "Alchemy Factory",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "[SERVER] Query Port",
+        "description": "Steam query port. Must match the allocation.",
+        "envVariable": "QUERY_PORT",
+        "defaultValue": "9878",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|numeric"
+      },
+      {
+        "name": "[SERVER] Server Public",
+        "description": "Make the server publicly visible in the server browser.",
+        "envVariable": "SERVER_PUBLIC",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean|in:0,1"
+      },
+      {
+        "name": "[SERVER] Steam Relay",
+        "description": "Routes server traffic through Steam, allowing the server to be hosted without a public IP.",
+        "envVariable": "SERVER_RELAY",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean|in:0,1"
+      },
+      {
+        "name": "[SERVER] LAN Mode",
+        "description": "Make the server visible only to players on the same local network.",
+        "envVariable": "SERVER_LAN",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean|in:0,1"
+      },
+      {
+        "name": "[SERVER] Server Password",
+        "description": "Password required to join the server. Leave empty for none.",
+        "envVariable": "SERVER_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64"
+      },
+      {
+        "name": "[SERVER] Admin Password",
+        "description": "Enter /admin <password> in game chat to become an admin. Leave empty for none.",
+        "envVariable": "ADMIN_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64"
+      },
+      {
+        "name": "[SERVER] Max Clients",
+        "description": "Maximum number of simultaneous players.",
+        "envVariable": "MAX_CLIENTS",
+        "defaultValue": "4",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|numeric|min:1|max:32"
+      },
+      {
+        "name": "[SERVER] Max Admins",
+        "description": "Maximum number of simultaneous admins.",
+        "envVariable": "MAX_ADMINS",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|numeric|min:1|max:8"
+      },
+      {
+        "name": "[SERVER] Autosave Mode",
+        "description": "0=Save when Sleep, 1=Save every 5 Min, 2=Save every 10 Min, 3=Never Save.",
+        "envVariable": "AUTOSAVE_MODE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:0,1,2,3"
+      },
+      {
+        "name": "[SERVER] Pause When Empty",
+        "description": "Pause the game while no player is connected.",
+        "envVariable": "PAUSE_WHEN_EMPTY",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean|in:0,1"
+      },
+      {
+        "name": "[SERVER] Session Retry Seconds",
+        "description": "Seconds to wait after a failed Steam session creation before retrying (1-300, retries never stop).",
+        "envVariable": "SESSION_RETRY_SECONDS",
+        "defaultValue": "10",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|numeric|min:1|max:300"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:47:44.937Z"
   },
   {
     "slug": "aloft",
@@ -5689,7 +6428,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:53.055Z"
+    "updatedAt": "2026-12-28T12:47:45.293Z"
   },
   {
     "slug": "america-s-army-proving-grounds",
@@ -5756,7 +6495,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:53.688Z"
+    "updatedAt": "2026-12-28T12:47:45.937Z"
   },
   {
     "slug": "bettercrewlink-server",
@@ -5839,7 +6578,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:54.302Z"
+    "updatedAt": "2026-12-28T12:47:46.565Z"
   },
   {
     "slug": "among-us-impostor-server",
@@ -5881,7 +6620,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:54.713Z"
+    "updatedAt": "2026-12-28T12:47:46.921Z"
   },
   {
     "slug": "ark-survival-ascended",
@@ -6031,7 +6770,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:55.080Z"
+    "updatedAt": "2026-12-28T12:47:47.307Z"
   },
   {
     "slug": "ark-survival-evolved",
@@ -6181,7 +6920,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:55.485Z"
+    "updatedAt": "2026-12-28T12:47:47.706Z"
   },
   {
     "slug": "arma-3",
@@ -6208,7 +6947,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/games:arma3": "ghcr.io/pterodactyl/games:arma3"
     },
-    "startup": "./{{SERVER_BINARY}} -ip=0.0.0.0 -port={{SERVER_PORT}} -profiles=./serverprofile -bepath=./ -cfg=basic.cfg -config=server.cfg -mod=\\\"{{CLIENT_MODS}}\\\" -serverMod=\\\"{{SERVERMODS}}\\\" \\\"{{STARTUP_PARAMS}}\\\"",
+    "startup": "./{{SERVER_BINARY}} -ip=0.0.0.0 -port={{SERVER_PORT}} -profiles=./serverprofile -bepath=./ -cfg=basic.cfg -config=server.cfg -mod=\\\"{{CLIENT_MODS}}\\\" -serverMod=\\\"{{SERVERMODS}}\\\" {{STARTUP_PARAMS}}",
     "variables": [
       {
         "name": "[REQUIRED] Steam Username",
@@ -6412,7 +7151,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:56.136Z"
+    "updatedAt": "2026-12-28T12:47:48.323Z"
   },
   {
     "slug": "arma-reforger",
@@ -6580,7 +7319,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:56.712Z"
+    "updatedAt": "2026-12-28T12:47:48.914Z"
   },
   {
     "slug": "assetto-corsa-freeroam-ai",
@@ -6650,7 +7389,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:57.076Z"
+    "updatedAt": "2026-12-28T12:47:49.244Z"
   },
   {
     "slug": "assetto-corsa",
@@ -6773,7 +7512,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:57.053Z"
+    "updatedAt": "2026-12-28T12:47:49.236Z"
   },
   {
     "slug": "astro-colony",
@@ -6939,7 +7678,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:57.668Z"
+    "updatedAt": "2026-12-28T12:47:49.962Z"
   },
   {
     "slug": "astroneer-dedicated-server",
@@ -7047,7 +7786,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:58.029Z"
+    "updatedAt": "2026-12-28T12:47:50.364Z"
   },
   {
     "slug": "automobilista-2",
@@ -7149,7 +7888,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:56:58.410Z"
+    "updatedAt": "2026-12-28T12:47:50.718Z"
   },
   {
     "slug": "avorion",
@@ -7335,7 +8074,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:58.796Z"
+    "updatedAt": "2026-12-28T12:47:51.060Z"
   },
   {
     "slug": "banana-shooter",
@@ -7440,7 +8179,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:59.189Z"
+    "updatedAt": "2026-12-28T12:47:51.464Z"
   },
   {
     "slug": "barotrauma",
@@ -7467,7 +8206,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/steamcmd:debian": "ghcr.io/pterodactyl/steamcmd:debian"
     },
-    "startup": "./DedicatedServer -batchmode 2>&1 | sed -r \"s/\\x1B\\[([0-9]{1,3}(;[0-9]{1,2})?)?[mGK]//g\"",
+    "startup": "./DedicatedServer -simpleio",
     "variables": [
       {
         "name": "SRCDS_APPID",
@@ -7491,7 +8230,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:59.561Z"
+    "updatedAt": "2026-12-28T12:47:51.836Z"
   },
   {
     "slug": "battalion-legacy",
@@ -7569,7 +8308,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:56:59.929Z"
+    "updatedAt": "2026-12-28T12:47:52.206Z"
   },
   {
     "slug": "beammp-servers",
@@ -7681,7 +8420,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:00.517Z"
+    "updatedAt": "2026-12-28T12:47:52.791Z"
   },
   {
     "slug": "kissmp-server",
@@ -7706,7 +8445,7 @@
     "startup": "./kissmp-server",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:00.901Z"
+    "updatedAt": "2026-12-28T12:47:53.142Z"
   },
   {
     "slug": "black-mesa",
@@ -7802,7 +8541,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:01.319Z"
+    "updatedAt": "2026-12-28T12:47:53.546Z"
   },
   {
     "slug": "brickadia",
@@ -7896,7 +8635,148 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:01.722Z"
+    "updatedAt": "2026-12-28T12:47:53.955Z"
+  },
+  {
+    "slug": "brickadia-omegga",
+    "name": "Brickadia (Omegga)",
+    "author": "cake@brickadia.dev",
+    "description": "A Brickadia dedicated server run through Omegga, a server wrapper, automator, and plugin runner. Omegga adds a plugin API for JavaScript, TypeScript, and anything that speaks JSON-RPC, and serves a web interface for the console, players, plugins, and saves. Brickadia is installed with SteamCMD, and Omegga updates it in place from there, saving and restoring the server around the restart.",
+    "category": "games",
+    "tags": [
+      "brickadia",
+      "omegga",
+      "dedicated",
+      "server",
+      "run",
+      "through",
+      "wrapper",
+      "automator",
+      "plugin",
+      "runner",
+      "adds",
+      "api"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "brickadia/omegga/egg-omegga.json",
+    "dockerImages": {
+      "SteamCMD Debian": "ghcr.io/pterodactyl/steamcmd:debian"
+    },
+    "startup": "export PATH=/home/container/node/bin:$PATH; if [ \"{{OMEGGA_UPDATE}}\" == \"1\" ]; then npm install --no-audit --no-fund --prefix /home/container omegga@{{OMEGGA_VERSION}} || echo \"!> Could not reach npm, starting the omegga already installed\"; fi; BRICKADIA_PORT={{SERVER_PORT}} OMEGGA_UI_HOST={{SERVER_IP}} ./node_modules/.bin/omegga {{OMEGGA_FLAGS}}",
+    "variables": [
+      {
+        "name": "Brickadia hosting token",
+        "description": "Server hosting token, generated at https://brickadia.com/account/tokens. Required: without one the server has nothing to authenticate with and stops on start.",
+        "envVariable": "BRICKADIA_TOKEN",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:200"
+      },
+      {
+        "name": "Omegga web UI port",
+        "description": "Port for Omegga's web interface. This must be a SECOND allocation assigned to this server on the Network tab: the primary allocation is Brickadia's game port, and Brickadia reports its configured port to the master server, so the two cannot share a number.",
+        "envVariable": "OMEGGA_PORT",
+        "defaultValue": "8080",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1,65535"
+      },
+      {
+        "name": "Omegga version",
+        "description": "npm version or tag of Omegga to install, e.g. latest or 1.16.1.",
+        "envVariable": "OMEGGA_VERSION",
+        "defaultValue": "latest",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:20|regex:/^[\\w.\\-]+$/"
+      },
+      {
+        "name": "Update Omegga on boot",
+        "description": "Install the configured Omegga version from npm on every start. Turn this off to keep the copy in the server's node_modules, which also lets the server start while npm is unreachable. Brickadia updates are Omegga's own and are unaffected either way.",
+        "envVariable": "OMEGGA_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "boolean"
+      },
+      {
+        "name": "Extra Omegga flags",
+        "description": "Extra flags appended to the omegga command. Leave empty for normal operation. --update checks Steam for a Brickadia update on every start, --verbose prints extra messages for debugging, --debug prints all console logs rather than just chat. Use this rather than the BRICKADIA_DEBUG environment variable: Omegga treats that one as set-or-unset.",
+        "envVariable": "OMEGGA_FLAGS",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64"
+      },
+      {
+        "name": "Node version",
+        "description": "Node release installed into the server, from https://nodejs.org/dist. Omegga needs v23 or newer. Changing this takes effect on the next reinstall.",
+        "envVariable": "NODE_VERSION",
+        "defaultValue": "24.20.0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:16|regex:/^\\d+\\.\\d+\\.\\d+$/"
+      },
+      {
+        "name": "Steam App ID",
+        "description": "Brickadia's Steam app ID, read by both the install script and Omegga.",
+        "envVariable": "STEAM_APP_ID",
+        "defaultValue": "3017590",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|in:3017590"
+      },
+      {
+        "name": "Skip SteamCMD prompt",
+        "description": "Must stay \"true\". The install script provides SteamCMD, but if it is ever missing Omegga asks before downloading its own, which the console cannot answer.",
+        "envVariable": "SKIP_STEAMCMD_PROMPT",
+        "defaultValue": "true",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:true"
+      },
+      {
+        "name": "Non-interactive",
+        "description": "Must stay \"true\". Wings gives the container a terminal, so Omegga cannot tell on its own that this console submits whole lines and can never answer an arrow-key prompt. Without it Omegga waits at the authentication prompt until the startup timeout instead of exiting with the token URL.",
+        "envVariable": "OMEGGA_NONINTERACTIVE",
+        "defaultValue": "true",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:true"
+      },
+      {
+        "name": "Enable metrics",
+        "description": "Serve the Prometheus metrics endpoint. Needs a third allocation matching the metrics port below.",
+        "envVariable": "METRICS_ENABLED",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Metrics bind address",
+        "description": "Address the metrics endpoint binds to. Must be 0.0.0.0 to be reachable from outside the container; 127.0.0.1 keeps it container-local.",
+        "envVariable": "METRICS_BIND",
+        "defaultValue": "0.0.0.0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:45"
+      },
+      {
+        "name": "Metrics port",
+        "description": "Port for the Prometheus metrics endpoint, when metrics are enabled.",
+        "envVariable": "METRICS_PORT",
+        "defaultValue": "9000",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1,65535"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:47:54.364Z"
   },
   {
     "slug": "carrier-command-2",
@@ -8082,7 +8962,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:02.129Z"
+    "updatedAt": "2026-12-28T12:47:54.717Z"
   },
   {
     "slug": "citadel-forged-with-fire",
@@ -8151,7 +9031,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:02.506Z"
+    "updatedAt": "2026-12-28T12:47:55.078Z"
   },
   {
     "slug": "classicube-mgc",
@@ -8194,7 +9074,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:03.126Z"
+    "updatedAt": "2026-12-28T12:47:55.668Z"
   },
   {
     "slug": "clone-hero",
@@ -8261,7 +9141,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:03.506Z"
+    "updatedAt": "2026-12-28T12:47:56.038Z"
   },
   {
     "slug": "iw4x",
@@ -8286,10 +9166,10 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "cod/iw4x/egg-iw4x-mw2.json",
     "dockerImages": {
-      "Wine Latest ": " ghcr.io/pterodactyl/yolks:wine_latest",
-      "Wine Staging ": " ghcr.io/pterodactyl/yolks:wine_staging"
+      "Wine Latest": "ghcr.io/pterodactyl/yolks:wine_latest",
+      "Wine Staging": "ghcr.io/pterodactyl/yolks:wine_staging"
     },
-    "startup": "./iw4x-launcher --update && wine iw4x.exe -dedicated -stdout +set fs_game $MOD_DIR +set sv_lanonly 0 +set net_port $SERVER_PORT +exec server.cfg +set party_enable \"0\" +map_rotate",
+    "startup": "./iw4x-launcher --skip-launch && wine iw4x.exe -dedicated -stdout +set fs_game $MOD_DIR +set sv_lanonly 0 +set net_port $SERVER_PORT +exec server.cfg +set party_enable \"0\" +map_rotate",
     "variables": [
       {
         "name": "Steam User",
@@ -8392,7 +9272,336 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:04.127Z"
+    "updatedAt": "2026-12-28T12:47:56.711Z"
+  },
+  {
+    "slug": "plutonium-t5",
+    "name": "Plutonium T5",
+    "author": "poitor@vxl.to",
+    "description": "Plutonium is a community modification for Call of Duty: Black Ops that provides dedicated server support, modding, and an enhanced multiplayer experience. This egg supports both Multiplayer (t5mp) and Zombies (t5sp) game modes. Requires a Steam account that owns Black Ops to download game files.",
+    "category": "games",
+    "tags": [
+      "plutonium",
+      "community",
+      "modification",
+      "call",
+      "duty",
+      "black",
+      "ops",
+      "provides",
+      "dedicated",
+      "server",
+      "support",
+      "modding"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "cod/plutonium_t5/egg-plutonium-t5.json",
+    "dockerImages": {
+      "Wine-Latest": "ghcr.io/pterodactyl/yolks:wine_latest",
+      "Wine-Staging": "ghcr.io/pterodactyl/yolks:wine_staging"
+    },
+    "startup": "if [ \"${AUTO_UPDATE}\" == \"1\" ]; then ./plutonium-updater -d plutonium; fi && cd plutonium && wine ./bin/plutonium-bootstrapper-win32.exe {{GAME_MODE}} \"Z:\\\\home\\\\container\\\\game\" -dedicated +set key {{SERVER_KEY}} +set fs_game {{MOD}} +exec {{CONFIG_FILE}} +set net_port {{SERVER_PORT}} +set sv_maxclients {{MAX_CLIENTS}} +map_rotate",
+    "variables": [
+      {
+        "name": "Steam User",
+        "description": "This is a required setting and cannot be set to anonymous.",
+        "envVariable": "STEAM_USER",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string"
+      },
+      {
+        "name": "Steam Password",
+        "description": "Steam account password.",
+        "envVariable": "STEAM_PASS",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string"
+      },
+      {
+        "name": "Multiplayer App ID",
+        "description": "Steam App ID for Call of Duty: Black Ops Multiplayer (t5mp).",
+        "envVariable": "T5MP_APPID",
+        "defaultValue": "42710",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "string"
+      },
+      {
+        "name": "Zombies App ID",
+        "description": "Steam App ID for Call of Duty: Black Ops (t5sp).",
+        "envVariable": "T5SP_APPID",
+        "defaultValue": "42700",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "string"
+      },
+      {
+        "name": "Steam Auth",
+        "description": "Steam account auth code. Required if you have 2FA enabled.",
+        "envVariable": "STEAM_AUTH",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:5"
+      },
+      {
+        "name": "Windows Install",
+        "description": "",
+        "envVariable": "WINDOWS_INSTALL",
+        "defaultValue": "1",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Server Key",
+        "description": "Your Plutonium server key from https://platform.plutonium.pw/serverkeys",
+        "envVariable": "SERVER_KEY",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "Game Mode",
+        "description": "Game mode to run. Use t5mp for Multiplayer or t5sp for Zombies.",
+        "envVariable": "GAME_MODE",
+        "defaultValue": "t5mp",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:t5mp,t5sp"
+      },
+      {
+        "name": "Config File",
+        "description": "Server configuration file to execute. Use dedicated.cfg for Multiplayer or dedicated_sp.cfg for Zombies.",
+        "envVariable": "CONFIG_FILE",
+        "defaultValue": "dedicated.cfg",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:dedicated.cfg,dedicated_sp.cfg"
+      },
+      {
+        "name": "Server Name",
+        "description": "Sets the server hostname displayed in the server browser.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "Plutonium T5 Server",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:100"
+      },
+      {
+        "name": "Max Clients",
+        "description": "Maximum players allowed on the server (1-32 for MP, 1-4 recommended for Zombies).",
+        "envVariable": "MAX_CLIENTS",
+        "defaultValue": "18",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1,32"
+      },
+      {
+        "name": "Mod Directory",
+        "description": "Optional mod directory path passed to fs_game (e.g. mods/my_mod). Leave empty for no mod.",
+        "envVariable": "MOD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:100"
+      },
+      {
+        "name": "Auto Update",
+        "description": "Automatically update Plutonium client files on server start using plutonium-updater.",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Winetricks",
+        "description": "",
+        "envVariable": "WINETRICKS_RUN",
+        "defaultValue": "vcrun2022",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Wine Debug",
+        "description": "",
+        "envVariable": "WINEDEBUG",
+        "defaultValue": "-all",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:47:57.109Z"
+  },
+  {
+    "slug": "plutonium-t6",
+    "name": "Plutonium T6",
+    "author": "poitor@vxl.to",
+    "description": "Plutonium is a community modification for Call of Duty: Black Ops II that provides dedicated server support, modding, and an enhanced multiplayer experience. This egg supports both Multiplayer (t6mp) and Zombies (t6zm) game modes. Requires a Steam account that owns Black Ops II to download game files.",
+    "category": "games",
+    "tags": [
+      "plutonium",
+      "community",
+      "modification",
+      "call",
+      "duty",
+      "black",
+      "ops",
+      "provides",
+      "dedicated",
+      "server",
+      "support",
+      "modding"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "cod/plutonium_t6/egg-plutonium-t6.json",
+    "dockerImages": {
+      "Wine-Latest": "ghcr.io/pterodactyl/yolks:wine_latest",
+      "Wine-Staging": "ghcr.io/pterodactyl/yolks:wine_staging"
+    },
+    "startup": "if [ \"${AUTO_UPDATE}\" == \"1\" ]; then ./plutonium-updater -d plutonium; fi && cd plutonium && wine ./bin/plutonium-bootstrapper-win32.exe {{GAME_MODE}} \"Z:\\\\home\\\\container\\\\game\" -dedicated +set key {{SERVER_KEY}} +set fs_game {{MOD}} +set net_port {{SERVER_PORT}} +exec {{CONFIG_FILE}} +map_rotate",
+    "variables": [
+      {
+        "name": "Server Key",
+        "description": "Your Plutonium server key from https://platform.plutonium.pw/serverkeys",
+        "envVariable": "SERVER_KEY",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "Game Mode",
+        "description": "Game mode to run. Use t6mp for Multiplayer or t6zm for Zombies.",
+        "envVariable": "GAME_MODE",
+        "defaultValue": "t6mp",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:t6mp,t6zm"
+      },
+      {
+        "name": "Config File",
+        "description": "Server configuration file to execute. Use dedicated.cfg for Multiplayer or dedicated_zm.cfg for Zombies.",
+        "envVariable": "CONFIG_FILE",
+        "defaultValue": "dedicated.cfg",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:dedicated.cfg,dedicated_zm.cfg"
+      },
+      {
+        "name": "Server Name",
+        "description": "Sets the server hostname displayed in the server browser.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "Plutonium T6 Server",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:100"
+      },
+      {
+        "name": "Mod Directory",
+        "description": "Optional mod directory path passed to fs_game (e.g. mods/my_mod). Leave empty for no mod.",
+        "envVariable": "MOD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:100"
+      },
+      {
+        "name": "Auto Update",
+        "description": "Automatically update Plutonium client files on server start using plutonium-updater.",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Winetricks",
+        "description": "",
+        "envVariable": "WINETRICKS_RUN",
+        "defaultValue": "vcrun2022",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Wine Debug",
+        "description": "",
+        "envVariable": "WINEDEBUG",
+        "defaultValue": "-all",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Steam User",
+        "description": "This is a required setting and cannot be set to anonymous.",
+        "envVariable": "STEAM_USER",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string"
+      },
+      {
+        "name": "Steam Password",
+        "description": "Steam account password.",
+        "envVariable": "STEAM_PASS",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string"
+      },
+      {
+        "name": "Steam Auth",
+        "description": "Steam account auth code. Required if you have 2FA enabled.",
+        "envVariable": "STEAM_AUTH",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:5"
+      },
+      {
+        "name": "Windows Install",
+        "description": "",
+        "envVariable": "WINDOWS_INSTALL",
+        "defaultValue": "1",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Multiplayer App ID",
+        "description": "Steam App ID for Call of Duty: Black Ops II Multiplayer (t6mp).",
+        "envVariable": "T6MP_APPID",
+        "defaultValue": "202990",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "string"
+      },
+      {
+        "name": "Zombies App ID",
+        "description": "Steam App ID for Call of Duty: Black Ops II Zombies (t6zm).",
+        "envVariable": "T6ZM_APPID",
+        "defaultValue": "212910",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "string"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:47:57.508Z"
   },
   {
     "slug": "colony-survival",
@@ -8477,7 +9686,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:04.530Z"
+    "updatedAt": "2026-12-28T12:47:57.898Z"
   },
   {
     "slug": "conan-exiles-enhanced",
@@ -8618,7 +9827,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:04.942Z"
+    "updatedAt": "2026-12-28T12:47:58.213Z"
   },
   {
     "slug": "conan-exiles",
@@ -8741,7 +9950,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:04.940Z"
+    "updatedAt": "2026-12-28T12:47:58.208Z"
   },
   {
     "slug": "contagion",
@@ -8864,7 +10073,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:05.505Z"
+    "updatedAt": "2026-12-28T12:47:58.585Z"
   },
   {
     "slug": "core-keeper",
@@ -8996,7 +10205,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:05.874Z"
+    "updatedAt": "2026-12-28T12:47:58.968Z"
   },
   {
     "slug": "counter-strike-1-6-vanilla",
@@ -9117,7 +10326,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:06.572Z"
+    "updatedAt": "2026-12-28T12:47:59.558Z"
   },
   {
     "slug": "counter-strike-1-6-rehlds",
@@ -9240,7 +10449,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:06.984Z"
+    "updatedAt": "2026-12-28T12:47:59.910Z"
   },
   {
     "slug": "counter-strike-2",
@@ -9390,7 +10599,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:07.344Z"
+    "updatedAt": "2026-12-28T12:48:00.291Z"
   },
   {
     "slug": "counter-strike-source",
@@ -9473,7 +10682,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:07.723Z"
+    "updatedAt": "2026-12-28T12:48:00.632Z"
   },
   {
     "slug": "craftopia",
@@ -9533,7 +10742,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:08.097Z"
+    "updatedAt": "2026-12-28T12:48:01.001Z"
   },
   {
     "slug": "cryofall",
@@ -9584,7 +10793,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:08.468Z"
+    "updatedAt": "2026-12-28T12:48:01.367Z"
   },
   {
     "slug": "cs2d",
@@ -9642,7 +10851,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:08.848Z"
+    "updatedAt": "2026-12-28T12:48:01.834Z"
   },
   {
     "slug": "assaultcube",
@@ -9745,7 +10954,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:09.454Z"
+    "updatedAt": "2026-12-28T12:48:02.462Z"
   },
   {
     "slug": "cube-2-sauerbraten",
@@ -9812,7 +11021,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:09.815Z"
+    "updatedAt": "2026-12-28T12:48:02.852Z"
   },
   {
     "slug": "cubic-odyssey",
@@ -9963,7 +11172,112 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:10.229Z"
+    "updatedAt": "2026-12-28T12:48:03.202Z"
+  },
+  {
+    "slug": "day-of-defeat-source",
+    "name": "Day of Defeat: Source",
+    "author": "support@pterodactyl.io",
+    "description": "Day of Defeat: Source is a team-based World War II multiplayer game powered by Valve's Source engine.",
+    "category": "games",
+    "tags": [
+      "day",
+      "defeat",
+      "source",
+      "team",
+      "based",
+      "world",
+      "war",
+      "multiplayer",
+      "game",
+      "powered",
+      "valve",
+      "engine"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "day_of_defeat_source/egg-day-of-defeat--source.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/games:source": "ghcr.io/pterodactyl/games:source"
+    },
+    "startup": "./srcds_run -game {{SRCDS_GAME}} -console -strictportbind -ip 0.0.0.0 -port {{SERVER_PORT}} +map {{SRCDS_MAP}} +servercfgfile server.cfg -maxplayers {{MAX_PLAYERS}} -nohltv -norestart",
+    "variables": [
+      {
+        "name": "Server Name",
+        "description": "The name shown for this server in the in-game server browser.",
+        "envVariable": "HOSTNAME",
+        "defaultValue": "A Pterodactyl Hosted Day of Defeat: Source Server",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64|not_regex:/[\\x22\\x5C\\x0D\\x0A]/"
+      },
+      {
+        "name": "Default Map",
+        "description": "The map loaded when the server starts, for example dod_anzio or dod_avalanche.",
+        "envVariable": "SRCDS_MAP",
+        "defaultValue": "dod_anzio",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64|regex:/\\A[A-Za-z0-9_-]+\\z/"
+      },
+      {
+        "name": "Max Players",
+        "description": "The maximum number of players allowed on the server.",
+        "envVariable": "MAX_PLAYERS",
+        "defaultValue": "32",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1,32"
+      },
+      {
+        "name": "Server Password",
+        "description": "Password required to join the server. Leave blank for public access.",
+        "envVariable": "SERVER_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:32|not_regex:/[\\x22\\x5C\\x0D\\x0A]/"
+      },
+      {
+        "name": "RCON Password",
+        "description": "Password used for remote console administration. Leave blank to disable RCON authentication.",
+        "envVariable": "RCON_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:32|not_regex:/[\\x22\\x5C\\x0D\\x0A]/"
+      },
+      {
+        "name": "Auto Update",
+        "description": "Automatically update the server through SteamCMD each time the container starts.",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Steam App ID",
+        "description": "Internal Steam identifier used to install and update the dedicated server. Do not change.",
+        "envVariable": "SRCDS_APPID",
+        "defaultValue": "232290",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:232290"
+      },
+      {
+        "name": "Game Folder",
+        "description": "Internal Source engine game folder used to launch the server. Do not change.",
+        "envVariable": "SRCDS_GAME",
+        "defaultValue": "dod",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:dod"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:48:03.565Z"
   },
   {
     "slug": "dayz",
@@ -10284,7 +11598,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:10.604Z"
+    "updatedAt": "2026-12-28T12:48:03.966Z"
   },
   {
     "slug": "ddnet",
@@ -10398,7 +11712,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:11.205Z"
+    "updatedAt": "2026-12-28T12:48:04.642Z"
   },
   {
     "slug": "ddracenetwork",
@@ -10473,7 +11787,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:11.603Z"
+    "updatedAt": "2026-12-28T12:48:05.020Z"
   },
   {
     "slug": "dead-matter",
@@ -10549,7 +11863,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:11.990Z"
+    "updatedAt": "2026-12-28T12:48:05.668Z"
   },
   {
     "slug": "don-t-starve-together",
@@ -10574,7 +11888,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/games:source_bookworm": "ghcr.io/pterodactyl/games:source_bookworm"
     },
-    "startup": "cd bin64 && coproc caves ( ./dontstarve_dedicated_server_nullrenderer_x64 -bind_ip 0.0.0.0 -port 11000 -persistent_storage_root /home/container/DoNotStarveTogether -conf_dir config -cluster server -players {{MAX_PLAYERS}} -shard Caves ); ./dontstarve_dedicated_server_nullrenderer_x64 -bind_ip 0.0.0.0 -port {{SERVER_PORT}} -persistent_storage_root /home/container/DoNotStarveTogether -conf_dir config -cluster server -players {{MAX_PLAYERS}} -shard Master && echo 'c_shutdown()' >&\"${caves[1]}\"",
+    "startup": "cd bin64 && coproc caves ( ./dontstarve_dedicated_server_nullrenderer_x64 -bind_ip 0.0.0.0 -port 11000 -persistent_storage_root /home/container/DoNotStarveTogether -conf_dir config -cluster server -players {{MAX_PLAYERS}} -shard Caves 2>&1 | sed -u 's/^/[ CAVES ] /' >&2 ); caves_pid=$caves_PID; ./dontstarve_dedicated_server_nullrenderer_x64 -bind_ip 0.0.0.0 -port {{SERVER_PORT}} -persistent_storage_root /home/container/DoNotStarveTogether -conf_dir config -cluster server -players {{MAX_PLAYERS}} -shard Master 2>&1 | sed -u 's/^/[ MASTER ] /' >&2; echo 'c_shutdown()' >&\"${caves[1]}\"; wait \"$caves_pid\"",
     "variables": [
       {
         "name": "Max Players",
@@ -10583,7 +11897,7 @@
         "defaultValue": "16",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|integer|between:1,31"
+        "rules": "required|integer|between:1,64"
       },
       {
         "name": "Server Token",
@@ -10592,7 +11906,7 @@
         "defaultValue": "",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|string|max:64"
+        "rules": "required|string"
       },
       {
         "name": "App ID",
@@ -10661,7 +11975,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:12.367Z"
+    "updatedAt": "2026-12-28T12:48:06.025Z"
   },
   {
     "slug": "zandronum",
@@ -10800,7 +12114,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:12.981Z"
+    "updatedAt": "2026-12-28T12:48:06.600Z"
   },
   {
     "slug": "eco",
@@ -10872,7 +12186,7 @@
         "defaultValue": "Hosted by Pterodactyl",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|string|max:50"
+        "rules": "required|string|max:999"
       },
       {
         "name": "UPNP",
@@ -10926,7 +12240,16 @@
         "defaultValue": "",
         "userViewable": true,
         "userEditable": true,
-        "rules": "nullable|string|max:50"
+        "rules": "nullable|string|max:999"
+      },
+      {
+        "name": "Remote Address",
+        "description": "Public/external IP-address and port number needed to reach the server. Can be a domain name, but still has to have the external game server port.",
+        "envVariable": "RMT_ADDR",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string"
       },
       {
         "name": "[SERVER] RCON Port",
@@ -10995,7 +12318,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:13.343Z"
+    "updatedAt": "2026-12-28T12:48:06.950Z"
   },
   {
     "slug": "stay-in-tarkov",
@@ -11071,7 +12394,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:13.722Z"
+    "updatedAt": "2026-12-28T12:48:07.328Z"
   },
   {
     "slug": "empyrion-galactic-survival",
@@ -11273,7 +12596,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:14.092Z"
+    "updatedAt": "2026-12-28T12:48:07.703Z"
   },
   {
     "slug": "enshrouded",
@@ -11298,9 +12621,9 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "enshrouded/egg-enshrouded.json",
     "dockerImages": {
-      "ghcr.io/pterodactyl/steamcmd:proton": "ghcr.io/pterodactyl/steamcmd:proton"
+      "ghcr.io/pterodactyl/yolks:wine_latest": "ghcr.io/pterodactyl/yolks:wine_latest"
     },
-    "startup": "rm ./logs/enshrouded_server.log; proton run ./enshrouded_server.exe & ENS_PID=$! ; tail -c0 -F ./logs/enshrouded_server.log --pid=$ENS_PID",
+    "startup": "mkdir -p ./logs; rm -f ./logs/enshrouded_server.log; wine ./enshrouded_server.exe & ENS_PID=$!; tail -n 0 -F ./logs/enshrouded_server.log --pid=$ENS_PID",
     "variables": [
       {
         "name": "[SERVER] Server Name",
@@ -11396,7 +12719,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:14.456Z"
+    "updatedAt": "2026-12-28T12:48:08.040Z"
   },
   {
     "slug": "my-enshrouded-server",
@@ -11414,7 +12737,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:14.516Z"
+    "updatedAt": "2026-12-28T12:48:08.082Z"
   },
   {
     "slug": "clusterio",
@@ -11520,7 +12843,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:15.162Z"
+    "updatedAt": "2026-12-28T12:48:08.623Z"
   },
   {
     "slug": "factorio-modupdate",
@@ -11641,7 +12964,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:15.602Z"
+    "updatedAt": "2026-12-28T12:48:08.975Z"
   },
   {
     "slug": "factorio-arm64",
@@ -11810,7 +13133,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:15.969Z"
+    "updatedAt": "2026-12-28T12:48:09.402Z"
   },
   {
     "slug": "factorio",
@@ -11925,7 +13248,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:15.967Z"
+    "updatedAt": "2026-12-28T12:48:09.344Z"
   },
   {
     "slug": "fof",
@@ -11985,7 +13308,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:16.336Z"
+    "updatedAt": "2026-12-28T12:48:09.822Z"
   },
   {
     "slug": "fortresscraft-evolved",
@@ -12196,7 +13519,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:16.730Z"
+    "updatedAt": "2026-12-28T12:48:10.218Z"
   },
   {
     "slug": "foundry",
@@ -12373,7 +13696,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:17.088Z"
+    "updatedAt": "2026-12-28T12:48:10.562Z"
   },
   {
     "slug": "foundry-vtt",
@@ -12398,7 +13721,8 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "foundry_vtt/egg-FoundryVTT.json",
     "dockerImages": {
-      "ghcr.io/pterodactyl/yolks:nodejs_22": "ghcr.io/pterodactyl/yolks:nodejs_22"
+      "FoundryVTT 13": "ghcr.io/pterodactyl/yolks:nodejs_22",
+      "FoundryVTT 14": "ghcr.io/pterodactyl/yolks:nodejs_24"
     },
     "startup": "node ./app/main.js --dataPath=\"/home/container/data\"",
     "variables": [
@@ -12431,7 +13755,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:17.506Z"
+    "updatedAt": "2026-12-28T12:48:10.922Z"
   },
   {
     "slug": "frozen-flame",
@@ -12526,7 +13850,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:17.898Z"
+    "updatedAt": "2026-12-28T12:48:11.308Z"
   },
   {
     "slug": "tachyon",
@@ -12558,7 +13882,74 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:18.277Z"
+    "updatedAt": "2026-12-28T12:48:11.714Z"
+  },
+  {
+    "slug": "rby-mmo-hub-gen1recomp",
+    "name": "RBY MMO Hub (Gen1Recomp)",
+    "author": "2304606+rainthefrog@users.noreply.github.com",
+    "description": "Standalone RBY MMO Hub server. Requires Node.js 22+.\r\n\r\nKanto, but your friends are in it.\r\n\r\nOther trainers walk the same routes you do — real sprites, names over their heads, a line in the corner when they talk. Bump into someone outside Viridian and trade on the spot. Or throw down, right there on the grass.\r\n\r\nA multiplayer mod for Gen1Recomp.",
+    "category": "games",
+    "tags": [
+      "rby",
+      "mmo",
+      "hub",
+      "standalone",
+      "server",
+      "requires",
+      "node",
+      "kanto",
+      "friends",
+      "other",
+      "trainers",
+      "walk"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "gen1recomp/rbymmomod/rby-mmo-hub.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/yolks:nodejs_22": "ghcr.io/pterodactyl/yolks:nodejs_22"
+    },
+    "startup": "export RBY_MMO_PORT={{SERVER_PORT}}; [ -f config.json ] || node server/bin/rby-mmo-hub.js init --yes ${SERVER_JOIN_CODE:+--code \"$SERVER_JOIN_CODE\"}; node server/bin/rby-mmo-hub.js start",
+    "variables": [
+      {
+        "name": "Maximum Players",
+        "description": "Maximum number of players allowed in the hub. Must be between 2 and 64.",
+        "envVariable": "RBY_MMO_MAX",
+        "defaultValue": "4",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|min:2|max:64"
+      },
+      {
+        "name": "Log Level",
+        "description": "Server logging level.",
+        "envVariable": "RBY_MMO_LOG_LEVEL",
+        "defaultValue": "info",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:debug,info,warn,error,silent"
+      },
+      {
+        "name": "Generation",
+        "description": "Hub generation. 1 = Red/Blue/Yellow, 2 = Gold/Silver/Crystal.",
+        "envVariable": "RBY_MMO_GENERATION",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|in:1,2"
+      },
+      {
+        "name": "Server Join Code",
+        "description": "Optional alphanumeric join code required for players to connect to the hub. Leave blank to have the hub generate a code automatically.",
+        "envVariable": "SERVER_JOIN_CODE",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|alpha_num|min:6|max:6"
+      }
+    ],
+    "features": [],
+    "updatedAt": "2026-12-28T12:48:12.311Z"
   },
   {
     "slug": "garrys-mod",
@@ -12664,7 +14055,7 @@
       "gsl_token",
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:18.703Z"
+    "updatedAt": "2026-12-28T12:48:12.668Z"
   },
   {
     "slug": "ground-branch",
@@ -12786,94 +14177,30 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:19.140Z"
-  },
-  {
-    "slug": "alt-v",
-    "name": "alt:V",
-    "author": "parker@parkervcp.com",
-    "description": "alt:V Multiplayer a third-party multiplayer modification for Grand Theft Auto: V",
-    "category": "games",
-    "tags": [
-      "alt",
-      "multiplayer",
-      "third",
-      "party",
-      "modification",
-      "grand",
-      "theft",
-      "auto"
-    ],
-    "sourceRepo": "pterodactyl/game-eggs",
-    "sourcePath": "gta/altv/egg-alt--v.json",
-    "dockerImages": {
-      "ALT:V": "ghcr.io/pterodactyl/games:altv"
-    },
-    "startup": "./altv-server",
-    "variables": [
-      {
-        "name": "ld lib path",
-        "description": "Needed to load modules correctly. Best left at default.",
-        "envVariable": "LD_LIBRARY_PATH",
-        "defaultValue": ".",
-        "userViewable": false,
-        "userEditable": false,
-        "rules": "required|string|max:20"
-      },
-      {
-        "name": "Release Branch",
-        "description": "The supported versions are release, rc, dev (default: release).\r\nIf you don't know what you are doing leave it on release",
-        "envVariable": "BUILD",
-        "defaultValue": "release",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "required|string|in:release,rc,dev"
-      },
-      {
-        "name": "Server Password",
-        "description": "The password to join the server",
-        "envVariable": "PASSWORD",
-        "defaultValue": "ChangeMe",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "nullable|string|min:6"
-      },
-      {
-        "name": "Server Description",
-        "description": "Description for the server.",
-        "envVariable": "SERVER_DESC",
-        "defaultValue": "A Pterodactyl Hosted Server",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "required|string"
-      }
-    ],
-    "features": [],
-    "updatedAt": "2026-12-27T10:57:19.824Z"
+    "updatedAt": "2026-12-28T12:48:13.030Z"
   },
   {
     "slug": "fivem",
     "name": "FiveM",
     "author": "parker@parkervcp.com",
-    "description": "A new FiveM /RedM egg for the latest builds due to recent changes in FiveM",
+    "description": "FiveM / RedM server, Legacy (FXServer) or GTA V Enhanced (cfx-server).",
     "category": "games",
     "tags": [
       "fivem",
-      "new",
       "redm",
-      "egg",
-      "latest",
-      "builds",
-      "due",
-      "recent",
-      "changes"
+      "server",
+      "legacy",
+      "fxserver",
+      "gta",
+      "enhanced",
+      "cfx"
     ],
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "gta/fivem/egg-five-m.json",
     "dockerImages": {
       "ghcr.io/pterodactyl/yolks:debian_bookworm": "ghcr.io/pterodactyl/yolks:debian_bookworm"
     },
-    "startup": "$(pwd)/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path \"$(pwd)/alpine/usr/lib/v8/:$(pwd)/alpine/lib/:$(pwd)/alpine/usr/lib/\" -- $(pwd)/alpine/opt/cfx-server/FXServer +set citizen_dir $(pwd)/alpine/opt/cfx-server/citizen/ +set sv_licenseKey {{FIVEM_LICENSE}} +set steam_webApiKey {{STEAM_WEBAPIKEY}} +set sv_maxplayers {{MAX_PLAYERS}} $( [ \"$TXADMIN_ENABLE\" == \"1\" ] || printf %s '+exec server.cfg' )",
+    "startup": "if [ \"$TXADMIN_ENABLE\" == \"1\" ]; then exec < <(trap '' INT; while read -r l; do [ \"$l\" == quit ] && pkill -INT -P $$; done); elif [ -e ./alpine/opt/cfx-server/cfx-server ]; then exec < <(cat); fi; $( [ -e ./alpine/opt/cfx-server/cfx-server ] && echo \"$(pwd)/alpine/lib/ld-musl-x86_64.so.1 --library-path $(pwd)/alpine/lib/:$(pwd)/alpine/usr/lib/ -- $(pwd)/alpine/opt/cfx-server/cfx-server\" || echo \"$(pwd)/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path $(pwd)/alpine/usr/lib/v8/:$(pwd)/alpine/lib/:$(pwd)/alpine/usr/lib/ -- $(pwd)/alpine/opt/cfx-server/FXServer\" ) +set citizen_dir $(pwd)/alpine/opt/cfx-server/citizen/ +set sv_licenseKey {{FIVEM_LICENSE}} +set steam_webApiKey {{STEAM_WEBAPIKEY}} +set sv_maxplayers {{MAX_PLAYERS}} $( [ \"$TXADMIN_ENABLE\" == \"1\" ] || printf %s '+exec server.cfg' ) 4</dev/null",
     "variables": [
       {
         "name": "fivem license",
@@ -12904,7 +14231,7 @@
       },
       {
         "name": "fivem version",
-        "description": "The fivem version that is to be installed. Invalid versions will default to recommended.\r\n\r\nAn example is `6013-d8ae399d15680da569022f57ab7f2474d307c821`\r\n\r\nYou can get the latest version from here - https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/",
+        "description": "Legacy only: recommended, latest, or a build number such as 38435 (the old 6013-d8ae… form works too). Builds that Cfx.re no longer offers fall back to recommended.\n\nEnhanced always installs its current build.",
         "envVariable": "FIVEM_VERSION",
         "defaultValue": "recommended",
         "userViewable": true,
@@ -12913,7 +14240,7 @@
       },
       {
         "name": "Download Link",
-        "description": "This is the link to download fivem from. This is only used in the install script.\r\n\r\nThe file you link to needs to be an fx.tar.zx file.\r\n\r\nExample:\r\nhttps://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/6013-d8ae399d15680da569022f57ab7f2474d307c821/fx.tar.xz",
+        "description": "This is the link to download the server from. This is only used in the install script, and overrides the edition and version.\n\nThe file you link to needs to be an fx.tar.xz (Legacy) or cfx-server_linux_x64.tar.xz (Enhanced) file.",
         "envVariable": "DOWNLOAD_URL",
         "defaultValue": "",
         "userViewable": false,
@@ -12931,7 +14258,7 @@
       },
       {
         "name": "txAdmin Port",
-        "description": "The port for the txAdmin panel",
+        "description": "The port for the txAdmin panel. It must be one of the server's allocations.",
         "envVariable": "TXHOST_TXA_PORT",
         "defaultValue": "40120",
         "userViewable": true,
@@ -12940,7 +14267,7 @@
       },
       {
         "name": "Enable txadmin",
-        "description": "Enables txadmin.\r\n\r\nset to 1 to enable. (default is 0 for false)",
+        "description": "Enables txadmin.\n\nset to 1 to enable. (default is 0 for false)",
         "envVariable": "TXADMIN_ENABLE",
         "defaultValue": "0",
         "userViewable": true,
@@ -12949,7 +14276,7 @@
       },
       {
         "name": "Game Name",
-        "description": "Restricts to only running either FiveM or RedM servers.\r\nThe setup page will only show recipes for the game specified below !\r\nOptions are : fivem or redm",
+        "description": "Restricts to only running either FiveM or RedM servers.\nThe setup page will only show recipes for the game specified below !\nOptions are : fivem or redm (Enhanced: fivem only)",
         "envVariable": "TXHOST_GAME_NAME",
         "defaultValue": "fivem",
         "userViewable": true,
@@ -12958,7 +14285,7 @@
       },
       {
         "name": "Game type",
-        "description": "Value to be used : gta5 for FiveM and rdr3 for RedM\r\n! Dont fill in any value it reads the game name variable and set the correct value for it !",
+        "description": "Value to be used : gta5 for FiveM and rdr3 for RedM\n! Dont fill in any value it reads the game name variable and set the correct value for it !",
         "envVariable": "GAME_TYPE",
         "defaultValue": "",
         "userViewable": false,
@@ -12973,10 +14300,19 @@
         "userViewable": false,
         "userEditable": false,
         "rules": "required|string"
+      },
+      {
+        "name": "Edition",
+        "description": "legacy: FiveM / RedM on FXServer. enhanced: FiveM for GTA V Enhanced (cfx-server, early access, GTA V only).\n\nReinstall the server after changing it: the install script fetches the other edition.",
+        "envVariable": "FIVEM_EDITION",
+        "defaultValue": "legacy",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|in:legacy,enhanced"
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:20.178Z"
+    "updatedAt": "2026-12-28T12:48:13.638Z"
   },
   {
     "slug": "grand-theft-auto-connected",
@@ -13041,7 +14377,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:20.578Z"
+    "updatedAt": "2026-12-28T12:48:14.023Z"
   },
   {
     "slug": "multi-theft-auto",
@@ -13081,7 +14417,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:20.958Z"
+    "updatedAt": "2026-12-28T12:48:14.418Z"
   },
   {
     "slug": "open-mp-server",
@@ -13099,7 +14435,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:21.332Z"
+    "updatedAt": "2026-12-28T12:48:14.780Z"
   },
   {
     "slug": "openmp",
@@ -13147,7 +14483,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:21.349Z"
+    "updatedAt": "2026-12-28T12:48:14.777Z"
   },
   {
     "slug": "ragecoop",
@@ -13187,7 +14523,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:21.735Z"
+    "updatedAt": "2026-12-28T12:48:15.192Z"
   },
   {
     "slug": "rage-mp-unofficial-server",
@@ -13206,7 +14542,7 @@
     "startup": "",
     "variables": [],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:22.131Z"
+    "updatedAt": "2026-12-28T12:48:15.606Z"
   },
   {
     "slug": "rage-mp",
@@ -13255,7 +14591,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:22.151Z"
+    "updatedAt": "2026-12-28T12:48:15.572Z"
   },
   {
     "slug": "sa-mp",
@@ -13304,7 +14640,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:22.547Z"
+    "updatedAt": "2026-12-28T12:48:15.984Z"
   },
   {
     "slug": "half-life-2-deathmatch",
@@ -13407,7 +14743,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:22.972Z"
+    "updatedAt": "2026-12-28T12:48:16.320Z"
   },
   {
     "slug": "custom-rehlds-engine-game",
@@ -13539,7 +14875,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:23.731Z"
+    "updatedAt": "2026-12-28T12:48:16.971Z"
   },
   {
     "slug": "custom-hlds-engine-game",
@@ -13653,7 +14989,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:24.127Z"
+    "updatedAt": "2026-12-28T12:48:17.350Z"
   },
   {
     "slug": "hogwarp",
@@ -13765,7 +15101,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:24.496Z"
+    "updatedAt": "2026-12-28T12:48:17.698Z"
   },
   {
     "slug": "holdfast-naw",
@@ -13907,7 +15243,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:24.878Z"
+    "updatedAt": "2026-12-28T12:48:18.103Z"
   },
   {
     "slug": "humanitz",
@@ -13934,7 +15270,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/steamcmd:debian": "ghcr.io/pterodactyl/steamcmd:debian"
     },
-    "startup": "./TSSGame/Binaries/Linux/TSSGameServer-Linux-Shipping TSSGame -log -port={{SERVER_PORT}} -queryport={{QUERY_PORT}} -steamservername=\"{{SERVER_NAME}}\"",
+    "startup": "./HumanitZServer/Binaries/Linux/HumanitZServer-Linux-Shipping HumanitZServer -log -port={{SERVER_PORT}} -queryport={{QUERY_PORT}} -steamservername=\"{{SERVER_NAME}}\"",
     "variables": [
       {
         "name": "[REQUIRED] Steam App ID",
@@ -14406,7 +15742,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:25.262Z"
+    "updatedAt": "2026-12-28T12:48:18.467Z"
   },
   {
     "slug": "hurtworld",
@@ -14520,7 +15856,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:25.774Z"
+    "updatedAt": "2026-12-28T12:48:18.836Z"
   },
   {
     "slug": "hytale",
@@ -14625,7 +15961,7 @@
     "features": [
       "java_version"
     ],
-    "updatedAt": "2026-12-27T10:57:26.144Z"
+    "updatedAt": "2026-12-28T12:48:19.220Z"
   },
   {
     "slug": "icarus-dedicated",
@@ -14734,7 +16070,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:26.578Z"
+    "updatedAt": "2026-12-28T12:48:19.609Z"
   },
   {
     "slug": "insurgency-sandstorm",
@@ -14855,7 +16191,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:26.954Z"
+    "updatedAt": "2026-12-28T12:48:19.967Z"
   },
   {
     "slug": "iosoccer-server",
@@ -14941,7 +16277,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:27.348Z"
+    "updatedAt": "2026-12-28T12:48:20.329Z"
   },
   {
     "slug": "just-cause-3-multiplayer",
@@ -15075,7 +16411,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:27.960Z"
+    "updatedAt": "2026-12-28T12:48:20.940Z"
   },
   {
     "slug": "killing-floor-2",
@@ -15225,7 +16561,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:28.373Z"
+    "updatedAt": "2026-12-28T12:48:21.299Z"
   },
   {
     "slug": "ksp-dmp",
@@ -15307,13 +16643,13 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:28.993Z"
+    "updatedAt": "2026-12-28T12:48:22.076Z"
   },
   {
     "slug": "ksp-lmp",
     "name": "KSP - LMP",
     "author": "brainshead@gmail.com",
-    "description": "Dedicated server for the LunaMultiplayer (LMP) mod for Kerbal Space Program. Automatically installs the latest or specified version from GitHub. Runs on .NET 5 using the official Ptero-Eggs yolk.",
+    "description": "Dedicated server for the LunaMultiplayer (LMP) mod for Kerbal Space Program. Automatically installs the latest or specified version from GitHub. Versions 0.29.1 and up use .NET 6, 0.29.0 and older use .NET 5, 0.30 builds use .NET 10.",
     "category": "games",
     "tags": [
       "ksp",
@@ -15332,7 +16668,12 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "ksp/LMP/egg-k-s-p--l-m-p.json",
     "dockerImages": {
-      "Dotnet 5 ": " ghcr.io/pterodactyl/yolks:dotnet_5"
+      "Dotnet 6": "ghcr.io/pterodactyl/yolks:dotnet_6",
+      "Dotnet 10": "ghcr.io/pterodactyl/yolks:dotnet_10",
+      "Dotnet 9": "ghcr.io/pterodactyl/yolks:dotnet_9",
+      "Dotnet 8": "ghcr.io/pterodactyl/yolks:dotnet_8",
+      "Dotnet 7": "ghcr.io/pterodactyl/yolks:dotnet_7",
+      "Dotnet 5": "ghcr.io/pterodactyl/yolks:dotnet_5"
     },
     "startup": "dotnet ./LMPServer/Server.dll",
     "variables": [
@@ -15401,7 +16742,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:29.361Z"
+    "updatedAt": "2026-12-28T12:48:22.466Z"
   },
   {
     "slug": "left-4-dead",
@@ -15461,7 +16802,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:29.767Z"
+    "updatedAt": "2026-12-28T12:48:22.840Z"
   },
   {
     "slug": "left-4-dead-2",
@@ -15521,7 +16862,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:30.186Z"
+    "updatedAt": "2026-12-28T12:48:23.217Z"
   },
   {
     "slug": "longvinter",
@@ -15671,7 +17012,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:30.586Z"
+    "updatedAt": "2026-12-28T12:48:23.599Z"
   },
   {
     "slug": "lac-online-public-server",
@@ -15711,7 +17052,184 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:30.966Z"
+    "updatedAt": "2026-12-28T12:48:23.940Z"
+  },
+  {
+    "slug": "medieval-engineers",
+    "name": "Medieval Engineers",
+    "author": "eggs@goover.dev",
+    "description": "Medieval Engineers is a sandbox game about engineering, construction and maintenance of architecture and mechanisms built with medieval technology. Runs through Wine with .NET 4.8. Assign the Steam port (default 8766) as an additional allocation.",
+    "category": "games",
+    "tags": [
+      "medieval",
+      "engineers",
+      "sandbox",
+      "game",
+      "about",
+      "engineering",
+      "construction",
+      "maintenance",
+      "architecture",
+      "mechanisms",
+      "built",
+      "technology"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "medieval_engineers/egg-medieval-engineers.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/yolks:wine_latest": "ghcr.io/pterodactyl/yolks:wine_latest"
+    },
+    "startup": "export WINEDLLOVERRIDES=\"mscoree=n,b;mshtml=n,b\"; wine /home/container/DedicatedServer64/MedievalEngineersDedicated.exe -path Z:\\\\home\\\\container\\\\config -console",
+    "variables": [
+      {
+        "name": "APP ID",
+        "description": "The ID corresponding to the game to download.",
+        "envVariable": "SRCDS_APPID",
+        "defaultValue": "367970",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|numeric|in:367970"
+      },
+      {
+        "name": "Beta Branch",
+        "description": "Steam beta branch of the dedicated server. Leave empty for the standard version, or enter the Community Edition branch name. Players must use the same branch. Reinstall the server after changing it.",
+        "envVariable": "SRCDS_BETAID",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:40"
+      },
+      {
+        "name": "Server Name",
+        "description": "Name of the server, appears in Steam browser.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "A Pterodactyl hosted Medieval Engineers Server",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64"
+      },
+      {
+        "name": "World Name",
+        "description": "Name of the world. Used when the server creates a new world.",
+        "envVariable": "WORLD_NAME",
+        "defaultValue": "World",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Server Description",
+        "description": "Description of the game",
+        "envVariable": "SERVER_DESC",
+        "defaultValue": "A Pterodactyl hosted Medieval Engineers Server",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:200"
+      },
+      {
+        "name": "Game Mode",
+        "description": "Game Mode setting: Survival, Creative",
+        "envVariable": "SERVER_MODE",
+        "defaultValue": "Survival",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:Survival,Creative"
+      },
+      {
+        "name": "Maximum Players",
+        "description": "",
+        "envVariable": "MAX_PLAYERS",
+        "defaultValue": "4",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|numeric|digits_between:1,16"
+      },
+      {
+        "name": "Enable Saving",
+        "description": "",
+        "envVariable": "SAVE_ENABLED",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Auto Save Interval",
+        "description": "Time between auto saves specified in minutes",
+        "envVariable": "SAVE_INTERVAL",
+        "defaultValue": "5",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|numeric|digits_between:1,3"
+      },
+      {
+        "name": "Steam Port",
+        "description": "Steam port. Must also be assigned to the server as an additional allocation.",
+        "envVariable": "STEAM_PORT",
+        "defaultValue": "8766",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|numeric|max:65535"
+      },
+      {
+        "name": "Auto Update",
+        "description": "",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "WINEDEBUG",
+        "description": "WINEDEBUG: Debug Level of wine",
+        "envVariable": "WINEDEBUG",
+        "defaultValue": "-all",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "nullable|string|max:20"
+      },
+      {
+        "name": "Windows Install",
+        "description": "Required for auto-update",
+        "envVariable": "WINDOWS_INSTALL",
+        "defaultValue": "1",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:1"
+      },
+      {
+        "name": "WINETRICKS_RUN",
+        "description": "",
+        "envVariable": "WINETRICKS_RUN",
+        "defaultValue": "win11 vcrun2022 dotnet48 corefonts",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string"
+      },
+      {
+        "name": "WINEARCH",
+        "description": "",
+        "envVariable": "WINEARCH",
+        "defaultValue": "win64",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "WINEPATH",
+        "description": "",
+        "envVariable": "WINEPATH",
+        "defaultValue": "/home/container",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:48:24.374Z"
   },
   {
     "slug": "midnight-ghost-hunt",
@@ -15852,7 +17370,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:31.355Z"
+    "updatedAt": "2026-12-28T12:48:24.751Z"
   },
   {
     "slug": "mindustry",
@@ -15910,7 +17428,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:31.731Z"
+    "updatedAt": "2026-12-28T12:48:25.111Z"
   },
   {
     "slug": "levilamina",
@@ -16013,7 +17531,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:32.637Z"
+    "updatedAt": "2026-12-28T12:48:25.941Z"
   },
   {
     "slug": "liteloader-bedrock-dedicated-server",
@@ -16116,7 +17634,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:33.033Z"
+    "updatedAt": "2026-12-28T12:48:26.413Z"
   },
   {
     "slug": "powernukkitx",
@@ -16132,22 +17650,31 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "minecraft/bedrock/PowerNukkitX/egg-powernukkitx.json",
     "dockerImages": {
-      "ghcr.io/pterodactyl/yolks:debian_bookworm": "ghcr.io/pterodactyl/yolks:debian_bookworm"
+      "Java 21": "ghcr.io/pterodactyl/yolks:java_21"
     },
-    "startup": "./pnx start {{AUTOREBOOT}}",
+    "startup": "java -Xms128M -Xmx{{SERVER_MEMORY}}M -jar {{SERVER_JARFILE}} {{AUTOREBOOT}}",
     "variables": [
       {
         "name": "Version to install",
-        "description": "Choose between latest or dev",
+        "description": "A PowerNukkitX release tag such as 3.0.6, or latest for the newest stable release",
         "envVariable": "VERSION",
         "defaultValue": "latest",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|string"
+        "rules": "required|string|max:40"
+      },
+      {
+        "name": "Server jar file",
+        "description": "The jar the startup command runs",
+        "envVariable": "SERVER_JARFILE",
+        "defaultValue": "powernukkitx.jar",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:40"
       },
       {
         "name": "AutoReboot mode",
-        "description": "to set auto reboot mode please enter -r",
+        "description": "Pass -r to restart the server automatically after it stops. Leave empty to disable",
         "envVariable": "AUTOREBOOT",
         "defaultValue": "",
         "userViewable": true,
@@ -16156,7 +17683,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:33.443Z"
+    "updatedAt": "2026-12-28T12:48:26.784Z"
   },
   {
     "slug": "vanilla-bedrock-arm64",
@@ -16243,7 +17770,7 @@
     "features": [
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:33.813Z"
+    "updatedAt": "2026-12-28T12:48:27.172Z"
   },
   {
     "slug": "vanilla-bedrock",
@@ -16330,7 +17857,7 @@
     "features": [
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:33.793Z"
+    "updatedAt": "2026-12-28T12:48:27.151Z"
   },
   {
     "slug": "gomint",
@@ -16368,7 +17895,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:34.225Z"
+    "updatedAt": "2026-12-28T12:48:27.529Z"
   },
   {
     "slug": "nukkit",
@@ -16419,7 +17946,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:34.668Z"
+    "updatedAt": "2026-12-28T12:48:27.939Z"
   },
   {
     "slug": "pocketminemp",
@@ -16458,7 +17985,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:35.080Z"
+    "updatedAt": "2026-12-28T12:48:28.301Z"
   },
   {
     "slug": "purpur-geyser-floodgate",
@@ -16528,7 +18055,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:35.728Z"
+    "updatedAt": "2026-12-28T12:48:28.913Z"
   },
   {
     "slug": "arclight",
@@ -16610,7 +18137,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:36.356Z"
+    "updatedAt": "2026-12-28T12:48:29.567Z"
   },
   {
     "slug": "canvasmc",
@@ -16664,7 +18191,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:36.729Z"
+    "updatedAt": "2026-12-28T12:48:29.978Z"
   },
   {
     "slug": "cuberite",
@@ -16721,7 +18248,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:37.151Z"
+    "updatedAt": "2026-12-28T12:48:30.376Z"
   },
   {
     "slug": "curseforge-generic",
@@ -16782,7 +18309,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:37.505Z"
+    "updatedAt": "2026-12-28T12:48:30.796Z"
   },
   {
     "slug": "fabric",
@@ -16858,7 +18385,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:37.876Z"
+    "updatedAt": "2026-12-28T12:48:31.148Z"
   },
   {
     "slug": "folia",
@@ -16932,7 +18459,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:38.301Z"
+    "updatedAt": "2026-12-28T12:48:31.499Z"
   },
   {
     "slug": "forge-enhanced",
@@ -17009,7 +18536,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:38.659Z"
+    "updatedAt": "2026-12-28T12:48:31.904Z"
   },
   {
     "slug": "ftb-server",
@@ -17088,7 +18615,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:39.059Z"
+    "updatedAt": "2026-12-28T12:48:32.240Z"
   },
   {
     "slug": "glowstone",
@@ -17175,7 +18702,53 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:39.415Z"
+    "updatedAt": "2026-12-28T12:48:32.662Z"
+  },
+  {
+    "slug": "gregtech-new-horizons",
+    "name": "GregTech:New Horizons",
+    "author": "DJSchaffner@outlook.com",
+    "description": "Minecraft GregTech:New Horizons Server",
+    "category": "games",
+    "tags": [
+      "gregtech",
+      "new",
+      "horizons",
+      "minecraft",
+      "server"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "minecraft/java/gtnh/egg-greg-tech--new-horizons.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/yolks:java_21": "ghcr.io/pterodactyl/yolks:java_21"
+    },
+    "startup": "java -Xms128M -Xmx{{SERVER_MEMORY}}M -Dfml.readTimeout=180 @java9args.txt -jar lwjgl3ify-forgePatches.jar nogui",
+    "variables": [
+      {
+        "name": "GT:NH Version",
+        "description": "The version of GregTech:New Horizons to use. Set to \"latest\" for latest version, or specify a version number.\r\nExample: 2.7.0",
+        "envVariable": "GTNH_VERSION",
+        "defaultValue": "latest",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Use Beta Version",
+        "description": "Enable if you want to use a beta version",
+        "envVariable": "IS_BETA_VERSION",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      }
+    ],
+    "features": [
+      "eula",
+      "java_version",
+      "pid_limit"
+    ],
+    "updatedAt": "2026-12-28T12:48:33.119Z"
   },
   {
     "slug": "krypton",
@@ -17229,7 +18802,64 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:39.797Z"
+    "updatedAt": "2026-12-28T12:48:33.488Z"
+  },
+  {
+    "slug": "leaf",
+    "name": "Leaf",
+    "author": "admin@disasterlimited.tech",
+    "description": "LeafMC - performant fork of Paper focused on balancing performance, vanilla mechanics, and stability.",
+    "category": "games",
+    "tags": [
+      "leaf",
+      "leafmc",
+      "performant",
+      "fork",
+      "paper",
+      "focused",
+      "balancing",
+      "performance",
+      "vanilla",
+      "mechanics",
+      "stability"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "minecraft/java/leaf/egg-leaf.json",
+    "dockerImages": {
+      "Java 25": "ghcr.io/pterodactyl/yolks:java_25",
+      "Java 24": "ghcr.io/pterodactyl/yolks:java_24",
+      "Java 23": "ghcr.io/pterodactyl/yolks:java_23",
+      "Java 22": "ghcr.io/pterodactyl/yolks:java_22",
+      "Java 21": "ghcr.io/pterodactyl/yolks:java_21",
+      "Java 17": "ghcr.io/pterodactyl/yolks:java_17"
+    },
+    "startup": "java -Xms128M -XX:MaxRAMPercentage=95.0 -Dterminal.jline=false -Dterminal.ansi=true -jar {{MAINFILE}}",
+    "variables": [
+      {
+        "name": "JAR file name",
+        "description": "The name of the .jar file that the server should run.",
+        "envVariable": "MAINFILE",
+        "defaultValue": "server.jar",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|regex:/^([\\w\\d._-]+)(\\.jar)$/|max:80"
+      },
+      {
+        "name": "Minecraft Version",
+        "description": "The Minecraft version the server should run on. Leave as latest to always use the newest version.",
+        "envVariable": "VERSION",
+        "defaultValue": "latest",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|max:20"
+      }
+    ],
+    "features": [
+      "eula",
+      "java_version",
+      "pid_limit"
+    ],
+    "updatedAt": "2026-12-28T12:48:33.837Z"
   },
   {
     "slug": "limbo",
@@ -17262,7 +18892,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:40.200Z"
+    "updatedAt": "2026-12-28T12:48:34.219Z"
   },
   {
     "slug": "magma",
@@ -17330,7 +18960,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:40.580Z"
+    "updatedAt": "2026-12-28T12:48:34.656Z"
   },
   {
     "slug": "modrinth-generic",
@@ -17381,7 +19011,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:40.958Z"
+    "updatedAt": "2026-12-28T12:48:35.011Z"
   },
   {
     "slug": "mohistmc",
@@ -17460,7 +19090,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:41.310Z"
+    "updatedAt": "2026-12-28T12:48:35.428Z"
   },
   {
     "slug": "nanolimbo",
@@ -17523,7 +19153,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:41.699Z"
+    "updatedAt": "2026-12-28T12:48:35.837Z"
   },
   {
     "slug": "neoforge",
@@ -17579,7 +19209,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:42.058Z"
+    "updatedAt": "2026-12-28T12:48:36.199Z"
   },
   {
     "slug": "paper",
@@ -17654,7 +19284,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:42.421Z"
+    "updatedAt": "2026-12-28T12:48:36.596Z"
   },
   {
     "slug": "purpur",
@@ -17722,7 +19352,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:42.810Z"
+    "updatedAt": "2026-12-28T12:48:36.963Z"
   },
   {
     "slug": "quilt",
@@ -17777,7 +19407,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:43.187Z"
+    "updatedAt": "2026-12-28T12:48:37.344Z"
   },
   {
     "slug": "spigot",
@@ -17845,7 +19475,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:43.561Z"
+    "updatedAt": "2026-12-28T12:48:37.710Z"
   },
   {
     "slug": "spongeforge",
@@ -17902,7 +19532,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:43.959Z"
+    "updatedAt": "2026-12-28T12:48:38.086Z"
   },
   {
     "slug": "spongevanilla",
@@ -17956,7 +19586,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:44.416Z"
+    "updatedAt": "2026-12-28T12:48:38.475Z"
   },
   {
     "slug": "tekkit-2",
@@ -17999,7 +19629,7 @@
       "eula",
       "java_version"
     ],
-    "updatedAt": "2026-12-27T10:57:45.035Z"
+    "updatedAt": "2026-12-28T12:48:39.040Z"
   },
   {
     "slug": "tekkit",
@@ -18043,7 +19673,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:45.417Z"
+    "updatedAt": "2026-12-28T12:48:39.373Z"
   },
   {
     "slug": "attack-of-the-b-team",
@@ -18087,7 +19717,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:45.823Z"
+    "updatedAt": "2026-12-28T12:48:39.747Z"
   },
   {
     "slug": "blightfall",
@@ -18131,7 +19761,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:46.228Z"
+    "updatedAt": "2026-12-28T12:48:40.120Z"
   },
   {
     "slug": "hexxit",
@@ -18164,7 +19794,7 @@
         "name": "Modpack Version",
         "description": "Version of the modpack to use",
         "envVariable": "MODPACK_VERSION",
-        "defaultValue": "1.0.11",
+        "defaultValue": "1.0.10",
         "userViewable": true,
         "userEditable": true,
         "rules": "required|string|max:20"
@@ -18175,7 +19805,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:46.603Z"
+    "updatedAt": "2026-12-28T12:48:40.544Z"
   },
   {
     "slug": "tekkit-classic",
@@ -18219,7 +19849,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:47.003Z"
+    "updatedAt": "2026-12-28T12:48:40.981Z"
   },
   {
     "slug": "tekkit-legends",
@@ -18263,7 +19893,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:47.397Z"
+    "updatedAt": "2026-12-28T12:48:41.361Z"
   },
   {
     "slug": "tekkit-smp",
@@ -18317,7 +19947,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:47.770Z"
+    "updatedAt": "2026-12-28T12:48:41.749Z"
   },
   {
     "slug": "the-1-12-2-pack",
@@ -18350,7 +19980,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:48.190Z"
+    "updatedAt": "2026-12-28T12:48:42.120Z"
   },
   {
     "slug": "the-1-7-10-pack",
@@ -18383,7 +20013,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:48.570Z"
+    "updatedAt": "2026-12-28T12:48:42.493Z"
   },
   {
     "slug": "vanillacord",
@@ -18442,7 +20072,79 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:48.950Z"
+    "updatedAt": "2026-12-28T12:48:42.894Z"
+  },
+  {
+    "slug": "youer",
+    "name": "Youer",
+    "author": "parker@pterodactyl.io",
+    "description": "NeoForge hybrid server implementing the Paper/Purpur API. Supports NeoForge mods + Bukkit/Spigot/Paper plugins.",
+    "category": "games",
+    "tags": [
+      "youer",
+      "neoforge",
+      "hybrid",
+      "server",
+      "implementing",
+      "paper",
+      "purpur",
+      "api",
+      "supports",
+      "mods",
+      "bukkit",
+      "spigot"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "minecraft/java/youer/egg-youer.json",
+    "dockerImages": {
+      "Java 25": "ghcr.io/pterodactyl/yolks:java_25",
+      "Java 21": "ghcr.io/pterodactyl/yolks:java_21"
+    },
+    "startup": "java -Xms128M -XX:MaxRAMPercentage=95.0 -Dterminal.jline=false -Dterminal.ansi=true --add-modules=jdk.incubator.vector -jar {{SERVER_JARFILE}}",
+    "variables": [
+      {
+        "name": "Minecraft Version",
+        "description": "The Youer / Minecraft version to download (e.g. 26.2, 1.21.1).\r\n\r\nMust match a version that exists on the MohistMC API.",
+        "envVariable": "MINECRAFT_VERSION",
+        "defaultValue": "26.2",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:20"
+      },
+      {
+        "name": "Server Jar File",
+        "description": "The name of the server jarfile to run the server with.",
+        "envVariable": "SERVER_JARFILE",
+        "defaultValue": "server.jar",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|regex:/^([\\w\\d._-]+)(\\.jar)$/"
+      },
+      {
+        "name": "Download Path",
+        "description": "A URL to use to download a server.jar rather than the ones in the install script. This is not user viewable.",
+        "envVariable": "DL_PATH",
+        "defaultValue": "",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "nullable|string"
+      },
+      {
+        "name": "Build Number",
+        "description": "Specific build id to download.\r\n\r\nLeave as \"latest\" (or empty) to always get the newest build for the chosen version.",
+        "envVariable": "BUILD_NUMBER",
+        "defaultValue": "latest",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:20"
+      }
+    ],
+    "features": [
+      "eula",
+      "java_version",
+      "pid_limit"
+    ],
+    "updatedAt": "2026-12-28T12:48:43.282Z"
   },
   {
     "slug": "waterdog-pe",
@@ -18496,7 +20198,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:49.836Z"
+    "updatedAt": "2026-12-28T12:48:44.139Z"
   },
   {
     "slug": "waterdog-pe-ptero",
@@ -18549,7 +20251,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:49.817Z"
+    "updatedAt": "2026-12-28T12:48:44.140Z"
   },
   {
     "slug": "travertine",
@@ -18589,7 +20291,7 @@
         "defaultValue": "latest",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|alpha_num|between:1,6"
+        "rules": "required|string|max:20"
       },
       {
         "name": "Travertine Jar File",
@@ -18624,7 +20326,73 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:50.462Z"
+    "updatedAt": "2026-12-28T12:48:44.732Z"
+  },
+  {
+    "slug": "velocity-ctd",
+    "name": "Velocity-CTD",
+    "author": "hello@davlooo.it",
+    "description": "Velocity-CTD is a fork of Velocity, a Minecraft server proxy with unparalleled server support, scalability, and flexibility.",
+    "category": "games",
+    "tags": [
+      "velocity",
+      "ctd",
+      "fork",
+      "minecraft",
+      "server",
+      "proxy",
+      "unparalleled",
+      "support",
+      "scalability",
+      "flexibility"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "minecraft/proxy/java/velocity-ctd/egg-velocity-ctd.json",
+    "dockerImages": {
+      "Java 25": "ghcr.io/pterodactyl/yolks:java_25",
+      "Java 22": "ghcr.io/pterodactyl/yolks:java_22",
+      "Java 21": "ghcr.io/pterodactyl/yolks:java_21",
+      "Java 17": "ghcr.io/pterodactyl/yolks:java_17",
+      "Java 16": "ghcr.io/pterodactyl/yolks:java_16",
+      "Java 11": "ghcr.io/pterodactyl/yolks:java_11",
+      "Java 8": "ghcr.io/pterodactyl/yolks:java_8"
+    },
+    "startup": "java -Xms128M -Xmx{{SERVER_MEMORY}}M -XX:+UseG1GC -XX:G1HeapRegionSize=4M -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:+AlwaysPreTouch -XX:MaxInlineLevel=15 -jar {{SERVER_JARFILE}}",
+    "variables": [
+      {
+        "name": "Velocity-CTD Version",
+        "description": "The Velocity-CTD release tag to download. Set to 'latest' to download the latest stable release.",
+        "envVariable": "VELOCITY_CTD_VERSION",
+        "defaultValue": "latest",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:32"
+      },
+      {
+        "name": "Server Jar File",
+        "description": "Server Jarfile, by default this is set to 'velocity-ctd.jar'. Set it differently if you want another jar name.",
+        "envVariable": "SERVER_JARFILE",
+        "defaultValue": "velocity-ctd.jar",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:32|regex:/^([\\w\\d._-]+)(\\.jar)$/"
+      },
+      {
+        "name": "Download Path",
+        "description": "A URL to use to download a server jar rather than the release detected by the install script. This is not user viewable.",
+        "envVariable": "DL_PATH",
+        "defaultValue": "",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "nullable|string"
+      }
+    ],
+    "features": [
+      "eula",
+      "java_version",
+      "pid_limit"
+    ],
+    "updatedAt": "2026-12-28T12:48:45.151Z"
   },
   {
     "slug": "velocity",
@@ -18645,6 +20413,7 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "minecraft/proxy/java/velocity/egg-velocity.json",
     "dockerImages": {
+      "Java 25": "ghcr.io/pterodactyl/yolks:java_25",
       "Java 22": "ghcr.io/pterodactyl/yolks:java_22",
       "Java 21": "ghcr.io/pterodactyl/yolks:java_21",
       "Java 17": "ghcr.io/pterodactyl/yolks:java_17",
@@ -18696,7 +20465,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:50.854Z"
+    "updatedAt": "2026-12-28T12:48:45.526Z"
   },
   {
     "slug": "viaaas",
@@ -18747,7 +20516,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:51.255Z"
+    "updatedAt": "2026-12-28T12:48:45.914Z"
   },
   {
     "slug": "waterfall",
@@ -18784,7 +20553,7 @@
         "defaultValue": "latest",
         "userViewable": true,
         "userEditable": true,
-        "rules": "required|alpha_num|between:1,6"
+        "rules": "required|string|max:20"
       },
       {
         "name": "Waterfall Jar File",
@@ -18819,7 +20588,7 @@
       "java_version",
       "pid_limit"
     ],
-    "updatedAt": "2026-12-27T10:57:51.670Z"
+    "updatedAt": "2026-12-28T12:48:46.307Z"
   },
   {
     "slug": "minetest",
@@ -18994,7 +20763,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:52.122Z"
+    "updatedAt": "2026-12-28T12:48:46.709Z"
   },
   {
     "slug": "modiverse",
@@ -19072,7 +20841,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:52.523Z"
+    "updatedAt": "2026-12-28T12:48:47.117Z"
   },
   {
     "slug": "mohaa",
@@ -19168,7 +20937,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:52.918Z"
+    "updatedAt": "2026-12-28T12:48:47.550Z"
   },
   {
     "slug": "mordhau-wine",
@@ -19318,7 +21087,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:53.309Z"
+    "updatedAt": "2026-12-28T12:48:47.905Z"
   },
   {
     "slug": "mordhau",
@@ -19432,7 +21201,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:53.298Z"
+    "updatedAt": "2026-12-28T12:48:47.958Z"
   },
   {
     "slug": "mount-blade-ii-bannerlord",
@@ -19535,7 +21304,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:53.832Z"
+    "updatedAt": "2026-12-28T12:48:48.323Z"
   },
   {
     "slug": "myth-of-empires",
@@ -19701,7 +21470,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:54.220Z"
+    "updatedAt": "2026-12-28T12:48:48.738Z"
   },
   {
     "slug": "necesse",
@@ -19788,7 +21557,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:54.592Z"
+    "updatedAt": "2026-12-28T12:48:49.108Z"
   },
   {
     "slug": "neosvr",
@@ -19891,7 +21660,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:54.976Z"
+    "updatedAt": "2026-12-28T12:48:49.549Z"
   },
   {
     "slug": "neverwinter-nights-enhanced-edition",
@@ -20102,7 +21871,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:55.443Z"
+    "updatedAt": "2026-12-28T12:48:49.933Z"
   },
   {
     "slug": "night-of-the-dead",
@@ -20278,7 +22047,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:55.947Z"
+    "updatedAt": "2026-12-28T12:48:50.323Z"
   },
   {
     "slug": "nmrih",
@@ -20339,7 +22108,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:56.379Z"
+    "updatedAt": "2026-12-28T12:48:50.704Z"
   },
   {
     "slug": "no-love-lost",
@@ -20417,7 +22186,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:56.804Z"
+    "updatedAt": "2026-12-28T12:48:51.073Z"
   },
   {
     "slug": "no-one-survived",
@@ -20601,7 +22370,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:57.183Z"
+    "updatedAt": "2026-12-28T12:48:51.424Z"
   },
   {
     "slug": "nova-life-amboise",
@@ -20679,7 +22448,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:57.673Z"
+    "updatedAt": "2026-12-28T12:48:51.801Z"
   },
   {
     "slug": "nuclear-option",
@@ -20773,7 +22542,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:58.087Z"
+    "updatedAt": "2026-12-28T12:48:52.168Z"
   },
   {
     "slug": "onset",
@@ -20833,7 +22602,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:58.457Z"
+    "updatedAt": "2026-12-28T12:48:52.622Z"
   },
   {
     "slug": "open-fortress",
@@ -20902,7 +22671,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:57:58.851Z"
+    "updatedAt": "2026-12-28T12:48:53.051Z"
   },
   {
     "slug": "openarena",
@@ -20940,7 +22709,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:59.217Z"
+    "updatedAt": "2026-12-28T12:48:53.447Z"
   },
   {
     "slug": "openra-dune2000",
@@ -21043,7 +22812,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:57:59.891Z"
+    "updatedAt": "2026-12-28T12:48:54.089Z"
   },
   {
     "slug": "openra-red-alert",
@@ -21146,7 +22915,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:00.316Z"
+    "updatedAt": "2026-12-28T12:48:54.470Z"
   },
   {
     "slug": "openra-tiberian-dawn",
@@ -21249,7 +23018,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:00.673Z"
+    "updatedAt": "2026-12-28T12:48:54.930Z"
   },
   {
     "slug": "openrct2",
@@ -21451,7 +23220,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:01.048Z"
+    "updatedAt": "2026-12-28T12:48:55.259Z"
   },
   {
     "slug": "openttd-server",
@@ -21518,7 +23287,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:01.420Z"
+    "updatedAt": "2026-12-28T12:48:55.637Z"
   },
   {
     "slug": "operation-harsh-doorstop",
@@ -21632,7 +23401,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:01.833Z"
+    "updatedAt": "2026-12-28T12:48:55.983Z"
   },
   {
     "slug": "palworld-proton",
@@ -21773,7 +23542,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:02.221Z"
+    "updatedAt": "2026-12-28T12:48:56.407Z"
   },
   {
     "slug": "palworld",
@@ -21800,7 +23569,7 @@
     "dockerImages": {
       "SteamCMD_Debian": "ghcr.io/pterodactyl/steamcmd:debian"
     },
-    "startup": "./PalworldServerConfigParser; (while read cmd; do rcon -s -a \"localhost:$RCON_PORT\" -p \"$ADMIN_PASSWORD\" \"$cmd\";done) < /dev/stdin & /home/container/Pal/Binaries/Linux/PalServer-Linux-Shipping Pal -publiclobby -useperfthreads -NoAsyncLoadingThread -UseMultithreadForDS -port={{SERVER_PORT}} -publicport={{SERVER_PORT}} -servername=\"{{SERVER_NAME}}\" -players={{MAX_PLAYERS}} $(if [ -n \"$SERVER_PASSWORD\" ]; then echo \"-serverpassword=\\\"${SERVER_PASSWORD}\\\"\"; fi) -adminpassword=\"{{ADMIN_PASSWORD}}\" -rcon",
+    "startup": "./PalworldServerConfigParser; (while read cmd; do rcon -s -a \"localhost:$RCON_PORT\" -p \"$ADMIN_PASSWORD\" \"$cmd\";done) < /dev/stdin & /home/container/Pal/Binaries/Linux/PalServer-Linux-Shipping Pal -publiclobby -port={{SERVER_PORT}} -publicport={{SERVER_PORT}} -servername=\"{{SERVER_NAME}}\" -players={{MAX_PLAYERS}} $(if [ -n \"$SERVER_PASSWORD\" ]; then echo \"-serverpassword=\\\"${SERVER_PASSWORD}\\\"\"; fi) -adminpassword=\"{{ADMIN_PASSWORD}}\" -rcon",
     "variables": [
       {
         "name": "App ID",
@@ -21830,24 +23599,6 @@
         "rules": "required|numeric|between:1,32"
       },
       {
-        "name": "Admin Password",
-        "description": "If specified, players must provide this password (via the in-game chat or RCON) to gain access to administrator commands on the server.",
-        "envVariable": "ADMIN_PASSWORD",
-        "defaultValue": "",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "required|alpha_dash|between:1,30"
-      },
-      {
-        "name": "Public IP",
-        "description": "Set this to the server public ip address.\r\nOnly needed if the allocation is a local ip, else the allocate ip will be used automatically",
-        "envVariable": "PUBLIC_IP",
-        "defaultValue": "",
-        "userViewable": true,
-        "userEditable": false,
-        "rules": "nullable|string"
-      },
-      {
         "name": "Server Name",
         "description": "",
         "envVariable": "SERVER_NAME",
@@ -21864,6 +23615,24 @@
         "userViewable": true,
         "userEditable": true,
         "rules": "nullable|alpha_dash|between:1,30"
+      },
+      {
+        "name": "Admin Password",
+        "description": "If specified, players must provide this password (via the in-game chat or RCON) to gain access to administrator commands on the server.",
+        "envVariable": "ADMIN_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|alpha_dash|between:1,30"
+      },
+      {
+        "name": "Public IP",
+        "description": "Set this to the server public ip address.\r\nOnly needed if the allocation is a local ip, else the allocate ip will be used automatically",
+        "envVariable": "PUBLIC_IP",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "nullable|string"
       },
       {
         "name": "RCON Port",
@@ -21905,7 +23674,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:02.201Z"
+    "updatedAt": "2026-12-28T12:48:56.344Z"
   },
   {
     "slug": "path-of-titans",
@@ -22017,7 +23786,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:02.660Z"
+    "updatedAt": "2026-12-28T12:48:56.782Z"
   },
   {
     "slug": "pavlov-vr",
@@ -22104,7 +23873,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:03.081Z"
+    "updatedAt": "2026-12-28T12:48:57.177Z"
   },
   {
     "slug": "pixark",
@@ -22260,7 +24029,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:03.600Z"
+    "updatedAt": "2026-12-28T12:48:57.569Z"
   },
   {
     "slug": "plains-of-pain",
@@ -22392,7 +24161,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:04.040Z"
+    "updatedAt": "2026-12-28T12:48:57.931Z"
   },
   {
     "slug": "portal-knights",
@@ -22542,7 +24311,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:04.406Z"
+    "updatedAt": "2026-12-28T12:48:58.298Z"
   },
   {
     "slug": "post-scriptum",
@@ -22701,7 +24470,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:04.791Z"
+    "updatedAt": "2026-12-28T12:48:58.667Z"
   },
   {
     "slug": "project-zomboid",
@@ -22797,7 +24566,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:05.181Z"
+    "updatedAt": "2026-12-28T12:48:59.025Z"
   },
   {
     "slug": "puck",
@@ -22909,7 +24678,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:05.600Z"
+    "updatedAt": "2026-12-28T12:48:59.468Z"
   },
   {
     "slug": "quake-live",
@@ -23005,7 +24774,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:05.958Z"
+    "updatedAt": "2026-12-28T12:48:59.874Z"
   },
   {
     "slug": "r5reloaded",
@@ -23073,7 +24842,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:06.336Z"
+    "updatedAt": "2026-12-28T12:49:00.234Z"
   },
   {
     "slug": "redm",
@@ -23154,7 +24923,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:06.972Z"
+    "updatedAt": "2026-12-28T12:49:00.840Z"
   },
   {
     "slug": "renown",
@@ -23338,7 +25107,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:07.340Z"
+    "updatedAt": "2026-12-28T12:49:01.200Z"
   },
   {
     "slug": "resonite",
@@ -23441,7 +25210,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:07.707Z"
+    "updatedAt": "2026-12-28T12:49:01.605Z"
   },
   {
     "slug": "the-lord-of-the-rings-return-to-moria",
@@ -23537,7 +25306,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:08.114Z"
+    "updatedAt": "2026-12-28T12:49:01.984Z"
   },
   {
     "slug": "rimworld-open-world",
@@ -23641,7 +25410,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:08.783Z"
+    "updatedAt": "2026-12-28T12:49:02.613Z"
   },
   {
     "slug": "rimworld-together",
@@ -23693,7 +25462,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:09.159Z"
+    "updatedAt": "2026-12-28T12:49:03.007Z"
   },
   {
     "slug": "rising-world-java-legacy",
@@ -23798,7 +25567,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:09.785Z"
+    "updatedAt": "2026-12-28T12:49:03.676Z"
   },
   {
     "slug": "rising-world-unity",
@@ -23930,7 +25699,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:10.189Z"
+    "updatedAt": "2026-12-28T12:49:04.042Z"
   },
   {
     "slug": "risk-of-rain-2",
@@ -24081,7 +25850,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:10.615Z"
+    "updatedAt": "2026-12-28T12:49:04.444Z"
   },
   {
     "slug": "romestead",
@@ -24168,7 +25937,130 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:10.982Z"
+    "updatedAt": "2026-12-28T12:49:04.790Z"
+  },
+  {
+    "slug": "runescape-dragonwilds",
+    "name": "RuneScape: Dragonwilds",
+    "author": "brad@saintyfx.com",
+    "description": "On RuneScape’s forgotten continent of Ashenfall, dragons have awoken. Gather, build, skill and craft to survive in this co-operative survival crafting game.",
+    "category": "games",
+    "tags": [
+      "runescape",
+      "dragonwilds",
+      "forgotten",
+      "continent",
+      "ashenfall",
+      "dragons",
+      "awoken",
+      "gather",
+      "build",
+      "skill",
+      "craft",
+      "survive"
+    ],
+    "sourceRepo": "pterodactyl/game-eggs",
+    "sourcePath": "runescape_dragonwilds/egg-runescape-dragonwilds.json",
+    "dockerImages": {
+      "ghcr.io/pterodactyl/steamcmd:debian": "ghcr.io/pterodactyl/steamcmd:debian"
+    },
+    "startup": "./RSDragonwilds/Binaries/Linux/RSDragonwildsServer-Linux-Shipping RSDragonwilds -log -unattended -NoCrashDialog -Port={{SERVER_PORT}} -BeaconPort={{BEACON_PORT}} -ini:DedicatedServer:[/Script/Dominion.DedicatedServerSettings]:OwnerId=\"{{OWNER_ID}}\" -ini:DedicatedServer:[/Script/Dominion.DedicatedServerSettings]:ServerName=\"{{SERVER_NAME}}\" -ini:DedicatedServer:[/Script/Dominion.DedicatedServerSettings]:DefaultWorldName=\"{{WORLD_NAME}}\" -ini:DedicatedServer:[/Script/Dominion.DedicatedServerSettings]:WorldPassword=\"{{SERVER_PASSWORD}}\" -ini:Game:[/Script/Engine.GameSession]:MaxPlayers={{MAX_PLAYERS}} {{EXTRA_ARGS}}",
+    "variables": [
+      {
+        "name": "Owner ID",
+        "description": "Your in-game RuneScape: Dragonwilds Player ID, a 32-character code shown at the bottom of the in-game Settings menu. This is NOT your Steam ID. Required: the server will not create a world without an owner.",
+        "envVariable": "OWNER_ID",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|alpha_num|size:32"
+      },
+      {
+        "name": "Server Name",
+        "description": "The name of your server. The in-game server browser only shows the first 16 characters.",
+        "envVariable": "SERVER_NAME",
+        "defaultValue": "Dragonwilds",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:16|regex:/\\A[^\",\\\\\\p{Cc}]*\\z/u"
+      },
+      {
+        "name": "Admin Password",
+        "description": "Password that grants admin rights to whoever enters it in-game under ESC > Settings > Server Management. Required, 8 to 64 characters, without ; # ` or {{. Do not reuse the World Password.",
+        "envVariable": "ADMIN_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|min:8|max:64|regex:/\\A(?!.*\\{\\{)[^;#`\\p{Cc}]*\\z/u"
+      },
+      {
+        "name": "Default World Name",
+        "description": "The name of the world to create/load",
+        "envVariable": "WORLD_NAME",
+        "defaultValue": "MyWorld",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|max:64|regex:/\\A[^\",\\\\\\p{Cc}]*\\z/u"
+      },
+      {
+        "name": "World Password",
+        "description": "Optional world password. Leave empty for public access.",
+        "envVariable": "SERVER_PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:64|regex:/\\A[^\",\\\\\\p{Cc}]*\\z/u"
+      },
+      {
+        "name": "Beacon Port",
+        "description": "UDP world settings beacon port (Jagex default: 8888, the game port + 1111). Add an allocation for this port on the same IP as the game port, or players cannot reach it.",
+        "envVariable": "BEACON_PORT",
+        "defaultValue": "8888",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1024,65535"
+      },
+      {
+        "name": "Max Players",
+        "description": "Maximum number of players allowed on the server (1-6)",
+        "envVariable": "MAX_PLAYERS",
+        "defaultValue": "6",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:1,6"
+      },
+      {
+        "name": "Auto Update",
+        "description": "Check for and install server updates on every startup (1 = on, 0 = off)",
+        "envVariable": "AUTO_UPDATE",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Extra Arguments",
+        "description": "Additional server startup arguments. The required logging flags are already part of the startup command.",
+        "envVariable": "EXTRA_ARGS",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "nullable|string|max:256"
+      },
+      {
+        "name": "Steam App ID",
+        "description": "Steam App ID for Dragonwilds server",
+        "envVariable": "SRCDS_APPID",
+        "defaultValue": "4019830",
+        "userViewable": false,
+        "userEditable": false,
+        "rules": "required|string|in:4019830"
+      }
+    ],
+    "features": [
+      "steam_disk_space"
+    ],
+    "updatedAt": "2026-12-28T12:49:05.187Z"
   },
   {
     "slug": "rust-autowipe",
@@ -24372,7 +26264,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:11.654Z"
+    "updatedAt": "2026-12-28T12:49:05.832Z"
   },
   {
     "slug": "rust-depotdownloader",
@@ -24576,7 +26468,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:12.040Z"
+    "updatedAt": "2026-12-28T12:49:06.240Z"
   },
   {
     "slug": "rust-staging",
@@ -24744,7 +26636,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:12.448Z"
+    "updatedAt": "2026-12-28T12:49:06.611Z"
   },
   {
     "slug": "satisfactory",
@@ -24867,7 +26759,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:12.836Z"
+    "updatedAt": "2026-12-28T12:49:06.973Z"
   },
   {
     "slug": "scp-sl",
@@ -24940,7 +26832,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:13.442Z"
+    "updatedAt": "2026-12-28T12:49:07.564Z"
   },
   {
     "slug": "scp-sl-exiled",
@@ -25018,7 +26910,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:13.818Z"
+    "updatedAt": "2026-12-28T12:49:07.963Z"
   },
   {
     "slug": "scum",
@@ -25159,7 +27051,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:14.195Z"
+    "updatedAt": "2026-12-28T12:49:08.356Z"
   },
   {
     "slug": "smalland-survive-the-wilds",
@@ -25186,7 +27078,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/steamcmd:debian": "ghcr.io/pterodactyl/steamcmd:debian"
     },
-    "startup": "./SMALLAND/Binaries/Linux/SMALLANDServer-Linux-Shipping SMALLAND /Game/Maps/WorldGame/WorldGame_Smalland?SERVERNAME=\\\"$SERVERNAME\\\"?WORLDNAME=\\\"$WORLDNAME\\\"$( [ -z \"${PASSWORD}\" ] || echo \"?PASSWORD=\\\"$PASSWORD\\\"\" )$( [ \"$FRIENDLYFIRE\" == \"0\" ] || echo \"?FRIENDLYFIRE\" )$( [ \"$PEACEFULMODE\" == \"0\" ] || echo \"?PEACEFULMODE\" )$( [ \"$KEEPINVENTORY\" == \"0\" ] || echo \"?KEEPINVENTORY\" )$( [ \"$DETERIORATION\" == \"1\" ] || echo \"?NODETERIORATION\" )$( [ \"$PRIVATE\" == \"0\" ] || echo \"?PRIVATE\" )?lengthofdayseconds=$LENGTHOFDAYSECONDS?lengthofseasonseconds=$LENGTHOFSEASONSECONDS?creaturehealthmodifier=$CREATUREHEALTHMODIFIER?creaturedamagemodifier=$CREATUREDAMAGEMODIFIER?nourishmentlossmodifier=$NOURISHMENTLOSSMODIFIER?falldamagemodifier=$FALLDAMAGEMODIFIER -ini:Engine:[EpicOnlineServices]:DeploymentId=50f2b148496e4cbbbdeefbecc2ccd6a3 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza78918KT08TkA6emolUay8yhvAAy2 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=aN2GtVw7aHb6hx66HwohNM+qktFaO3vtrLSbGdTzZWk -ini:Engine:[EpicOnlineServices]:DedicatedServerPrivateKey= -port=$SERVER_PORT -NOSTEAM -log",
+    "startup": "./SMALLAND/Binaries/Linux/SMALLANDServer-Linux-Shipping SMALLAND /Game/Maps/WorldGame/WorldGame_Smalland?SERVERNAME=\\\"$SERVERNAME\\\"?WORLDNAME=\\\"$WORLDNAME\\\"$( [ -z \"${PASSWORD}\" ] || echo \"?PASSWORD=\\\"$PASSWORD\\\"\" )$( [ \"$FRIENDLYFIRE\" == \"0\" ] || echo \"?FRIENDLYFIRE\" )$( [ \"$PEACEFULMODE\" == \"0\" ] || echo \"?PEACEFULMODE\" )$( [ \"$KEEPINVENTORY\" == \"0\" ] || echo \"?KEEPINVENTORY\" )$( [ \"$DETERIORATION\" == \"1\" ] || echo \"?NODETERIORATION\" )$( [ \"$PRIVATE\" == \"0\" ] || echo \"?PRIVATE\" )$( [ \"$CROSSPLAY\" == \"0\" ] || echo \"?CROSSPLAY\" )?lengthofdayseconds=$LENGTHOFDAYSECONDS?lengthofseasonseconds=$LENGTHOFSEASONSECONDS?creaturehealthmodifier=$CREATUREHEALTHMODIFIER?creaturedamagemodifier=$CREATUREDAMAGEMODIFIER?nourishmentlossmodifier=$NOURISHMENTLOSSMODIFIER?falldamagemodifier=$FALLDAMAGEMODIFIER?SESSIONPLATFORM=pc -ini:Engine:[EpicOnlineServices]:DeploymentId=50f2b148496e4cbbbdeefbecc2ccd6a3 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientId=xyza78918KT08TkA6emolUay8yhvAAy2 -ini:Engine:[EpicOnlineServices]:DedicatedServerClientSecret=aN2GtVw7aHb6hx66HwohNM+qktFaO3vtrLSbGdTzZWk -ini:Engine:[EpicOnlineServices]:DedicatedServerPrivateKey= -port=$SERVER_PORT -NOSTEAM -log",
     "variables": [
       {
         "name": "Server Name",
@@ -25322,12 +27214,21 @@
         "userViewable": false,
         "userEditable": false,
         "rules": "required|string|in:808040"
+      },
+      {
+        "name": "Crossplay",
+        "description": "",
+        "envVariable": "CROSSPLAY",
+        "defaultValue": "1",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
       }
     ],
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:14.573Z"
+    "updatedAt": "2026-12-28T12:49:08.718Z"
   },
   {
     "slug": "solace-crafting",
@@ -25376,7 +27277,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:14.953Z"
+    "updatedAt": "2026-12-28T12:49:09.116Z"
   },
   {
     "slug": "soldat",
@@ -25454,7 +27355,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:15.351Z"
+    "updatedAt": "2026-12-28T12:49:09.511Z"
   },
   {
     "slug": "soldat-2",
@@ -25555,7 +27456,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:15.721Z"
+    "updatedAt": "2026-12-28T12:49:09.872Z"
   },
   {
     "slug": "sonic-robo-blast-2",
@@ -25651,7 +27552,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:16.381Z"
+    "updatedAt": "2026-12-28T12:49:10.284Z"
   },
   {
     "slug": "sons-of-the-forest",
@@ -25819,7 +27720,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:16.778Z"
+    "updatedAt": "2026-12-28T12:49:10.677Z"
   },
   {
     "slug": "soulmask",
@@ -26003,7 +27904,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:17.127Z"
+    "updatedAt": "2026-12-28T12:49:11.015Z"
   },
   {
     "slug": "sourcecoop",
@@ -26144,7 +28045,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:17.517Z"
+    "updatedAt": "2026-12-28T12:49:11.501Z"
   },
   {
     "slug": "space-engineers",
@@ -26344,7 +28245,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:18.131Z"
+    "updatedAt": "2026-12-28T12:49:12.064Z"
   },
   {
     "slug": "space-engineers-torch-server",
@@ -26512,7 +28413,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:18.531Z"
+    "updatedAt": "2026-12-28T12:49:12.412Z"
   },
   {
     "slug": "spacestation-14",
@@ -26570,7 +28471,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:18.971Z"
+    "updatedAt": "2026-12-28T12:49:12.755Z"
   },
   {
     "slug": "squad",
@@ -26720,7 +28621,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:19.362Z"
+    "updatedAt": "2026-12-28T12:49:13.115Z"
   },
   {
     "slug": "starbound",
@@ -26807,7 +28708,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:19.723Z"
+    "updatedAt": "2026-12-28T12:49:13.510Z"
   },
   {
     "slug": "starmade",
@@ -26836,7 +28737,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:20.142Z"
+    "updatedAt": "2026-12-28T12:49:13.903Z"
   },
   {
     "slug": "starrupture-wine",
@@ -27008,28 +28909,10 @@
         "userViewable": true,
         "userEditable": true,
         "rules": "required|string"
-      },
-      {
-        "name": "[SERVER] Admin Password",
-        "description": "The admin password used for \"Manage Server\"  In-Game",
-        "envVariable": "ADMIN_PASSWORD",
-        "defaultValue": "",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "string|nullable"
-      },
-      {
-        "name": "[SERVER] Player Password",
-        "description": "The password used to join the server",
-        "envVariable": "PLAYER_PASSWORD",
-        "defaultValue": "",
-        "userViewable": true,
-        "userEditable": true,
-        "rules": "string|nullable"
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:20.502Z"
+    "updatedAt": "2026-12-28T12:49:14.303Z"
   },
   {
     "slug": "stationeers-bepinex",
@@ -27164,7 +29047,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:21.133Z"
+    "updatedAt": "2026-12-28T12:49:14.989Z"
   },
   {
     "slug": "stationeers",
@@ -27295,7 +29178,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:21.522Z"
+    "updatedAt": "2026-12-28T12:49:15.357Z"
   },
   {
     "slug": "stormworks-build-and-rescue",
@@ -27418,7 +29301,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:21.911Z"
+    "updatedAt": "2026-12-28T12:49:17.177Z"
   },
   {
     "slug": "subnautica",
@@ -27595,7 +29478,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:22.295Z"
+    "updatedAt": "2026-12-28T12:49:17.530Z"
   },
   {
     "slug": "sunkenland",
@@ -27716,7 +29599,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:22.674Z"
+    "updatedAt": "2026-12-28T12:49:17.902Z"
   },
   {
     "slug": "sven-co-op",
@@ -27803,7 +29686,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:23.918Z"
+    "updatedAt": "2026-12-28T12:49:19.126Z"
   },
   {
     "slug": "swords-n-magic-and-stuff",
@@ -27951,7 +29834,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:24.276Z"
+    "updatedAt": "2026-12-28T12:49:19.505Z"
   },
   {
     "slug": "team-fortress-2",
@@ -28083,7 +29966,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:24.698Z"
+    "updatedAt": "2026-12-28T12:49:19.864Z"
   },
   {
     "slug": "team-fortress-2-classic",
@@ -28169,7 +30052,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:25.077Z"
+    "updatedAt": "2026-12-28T12:49:20.236Z"
   },
   {
     "slug": "teeworlds",
@@ -28218,7 +30101,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:25.476Z"
+    "updatedAt": "2026-12-28T12:49:20.636Z"
   },
   {
     "slug": "tmodloader",
@@ -28340,7 +30223,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:26.107Z"
+    "updatedAt": "2026-12-28T12:49:21.193Z"
   },
   {
     "slug": "tshock-legacy",
@@ -28402,7 +30285,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:26.502Z"
+    "updatedAt": "2026-12-28T12:49:21.570Z"
   },
   {
     "slug": "tshock",
@@ -28463,7 +30346,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:26.517Z"
+    "updatedAt": "2026-12-28T12:49:21.570Z"
   },
   {
     "slug": "terraria-vanilla",
@@ -28575,7 +30458,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:26.880Z"
+    "updatedAt": "2026-12-28T12:49:21.980Z"
   },
   {
     "slug": "terratech-worlds",
@@ -28643,7 +30526,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:27.260Z"
+    "updatedAt": "2026-12-28T12:49:22.353Z"
   },
   {
     "slug": "the-forest",
@@ -28811,7 +30694,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:27.651Z"
+    "updatedAt": "2026-12-28T12:49:22.711Z"
   },
   {
     "slug": "the-isle",
@@ -28988,7 +30871,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:28.268Z"
+    "updatedAt": "2026-12-28T12:49:23.363Z"
   },
   {
     "slug": "the-front",
@@ -29210,7 +31093,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:28.703Z"
+    "updatedAt": "2026-12-28T12:49:23.747Z"
   },
   {
     "slug": "tower-unite",
@@ -29295,7 +31178,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:29.083Z"
+    "updatedAt": "2026-12-28T12:49:24.096Z"
   },
   {
     "slug": "trackmania",
@@ -29380,7 +31263,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:29.500Z"
+    "updatedAt": "2026-12-28T12:49:24.430Z"
   },
   {
     "slug": "american-truck-simulator-dedicated-server",
@@ -29432,7 +31315,7 @@
         "description": "By there readme of the game the query port must be between 27015-27020, but from our testing this port can be any port",
         "envVariable": "QUERY_PORT",
         "defaultValue": "27016",
-        "userViewable": true,
+        "userViewable": false,
         "userEditable": false,
         "rules": "required|string"
       },
@@ -29447,18 +31330,81 @@
       },
       {
         "name": "Lobby name",
-        "description": "",
+        "description": "Lobby name displayed in the Convoy-Browser",
         "envVariable": "LOBBY_NAME",
-        "defaultValue": "American Truck Simulator",
+        "defaultValue": "American Truck Simulator Server",
         "userViewable": true,
         "userEditable": true,
         "rules": "required|string|max:64"
+      },
+      {
+        "name": "Maximum Players",
+        "description": "Set the maximum number of players allowed on the Server.\nNOTE: Player limits above 8 are experimental, and every player has to adjust their config.cfg to  'g_max_convoy_size \"128\"'  in order to find the server.",
+        "envVariable": "MAX_PLAYERS",
+        "defaultValue": "8",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:2,128"
+      },
+      {
+        "name": "Description",
+        "description": "Server description shown in the Convoy Browser.\nDo not use special characters!",
+        "envVariable": "DESCRIPTION",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Welcome Message",
+        "description": "Do not use special characters!",
+        "envVariable": "WELCOME_MESSAGE",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Password",
+        "description": "Set the password required to join.",
+        "envVariable": "PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Player Damage",
+        "description": "Enable / Disable player damage",
+        "envVariable": "PLAYER_DAMAGE",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Traffic",
+        "description": "Enable / Disable traffic",
+        "envVariable": "TRAFFIC",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Speed-Limiter",
+        "description": "Limit the maximum driving speed to 90 km/h.",
+        "envVariable": "FORCE_SPEED_LIMITER",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
       }
     ],
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:30.141Z"
+    "updatedAt": "2026-12-28T12:49:25.027Z"
   },
   {
     "slug": "euro-truck-simulator-2-dedicated-server",
@@ -29510,7 +31456,7 @@
         "description": "By there readme of the game the query port must be between 27015-27020, but from our testing this port can be any port",
         "envVariable": "QUERY_PORT",
         "defaultValue": "27016",
-        "userViewable": true,
+        "userViewable": false,
         "userEditable": false,
         "rules": "required|string"
       },
@@ -29525,18 +31471,81 @@
       },
       {
         "name": "Lobby name",
-        "description": "",
+        "description": "Lobby name displayed in the Convoy-Browser",
         "envVariable": "LOBBY_NAME",
         "defaultValue": "Euro Truck Simulator 2 server",
         "userViewable": true,
         "userEditable": true,
         "rules": "required|string|max:64"
+      },
+      {
+        "name": "Maximum Players",
+        "description": "Set the maximum number of players allowed on the Server.\nNOTE: Player limits above 8 are experimental, and every player has to adjust their config.cfg to  'g_max_convoy_size \"128\"'  in order to find the server.",
+        "envVariable": "MAX_PLAYERS",
+        "defaultValue": "8",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|integer|between:2,128"
+      },
+      {
+        "name": "Description",
+        "description": "Server description shown in the Convoy Browser.\nDo not use special characters!",
+        "envVariable": "DESCRIPTION",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Welcome Message",
+        "description": "Do not use special characters!",
+        "envVariable": "WELCOME_MESSAGE",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Password",
+        "description": "Set the password required to join.",
+        "envVariable": "PASSWORD",
+        "defaultValue": "",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "nullable|string|max:255"
+      },
+      {
+        "name": "Player Damage",
+        "description": "Enable / Disable player damage",
+        "envVariable": "PLAYER_DAMAGE",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Traffic",
+        "description": "Enable / Disable traffic",
+        "envVariable": "TRAFFIC",
+        "defaultValue": "true",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
+      },
+      {
+        "name": "Speed-Limiter",
+        "description": "Limit the maximum driving speed to 90 km/h.",
+        "envVariable": "FORCE_SPEED_LIMITER",
+        "defaultValue": "false",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|string|in:true,false"
       }
     ],
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:30.725Z"
+    "updatedAt": "2026-12-28T12:49:25.661Z"
   },
   {
     "slug": "unturned",
@@ -29624,7 +31633,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:31.361Z"
+    "updatedAt": "2026-12-28T12:49:26.303Z"
   },
   {
     "slug": "urban-terror",
@@ -29763,7 +31772,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:31.785Z"
+    "updatedAt": "2026-12-28T12:49:26.700Z"
   },
   {
     "slug": "v-rising-bepinex",
@@ -30039,7 +32048,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:32.398Z"
+    "updatedAt": "2026-12-28T12:49:27.345Z"
   },
   {
     "slug": "v-rising",
@@ -30325,7 +32334,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:32.779Z"
+    "updatedAt": "2026-12-28T12:49:27.747Z"
   },
   {
     "slug": "valheim-bepinex",
@@ -30511,7 +32520,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:33.457Z"
+    "updatedAt": "2026-12-28T12:49:28.332Z"
   },
   {
     "slug": "valheim-plus-mod",
@@ -30724,7 +32733,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:33.843Z"
+    "updatedAt": "2026-12-28T12:49:28.712Z"
   },
   {
     "slug": "valheim",
@@ -30751,7 +32760,7 @@
     "dockerImages": {
       "ghcr.io/pterodactyl/games:valheim": "ghcr.io/pterodactyl/games:valheim"
     },
-    "startup": "./valheim_server.x86_64 -nographics -batchmode -name \"{{SERVER_NAME}}\" -port {{SERVER_PORT}} -world \"{{WORLD}}\" -password \"{{PASSWORD}}\" -public {{PUBLIC_SERVER}} -saveinterval {{BACKUP_INTERVAL}} -backups {{BACKUP_COUNT}} -backupshort {{BACKUP_SHORTTIME}} -backuplong {{BACKUP_LONGTIME}} $( [[ {{ENABLE_CROSSPLAY}} -eq 1 ]] && echo \" -crossplay \") > >(sed -uE \"{{CONSOLE_FILTER}}\") & trap \"{{STOP}}\" 15; wait $!",
+    "startup": "./valheim_server.x86_64 -nographics -batchmode -name \"{{SERVER_NAME}}\" -port {{SERVER_PORT}} -world \"{{WORLD}}\" -password \"{{PASSWORD}}\" -public {{PUBLIC_SERVER}} -saveinterval {{BACKUP_INTERVAL}} -backups {{BACKUP_COUNT}} -backupshort {{BACKUP_SHORTTIME}} -backuplong {{BACKUP_LONGTIME}} $( [[ {{ENABLE_CROSSPLAY}} -eq 1 ]] && echo \" -crossplay \") $( [[ {{ENABLE_PRESET}} -eq 1 ]] && echo \" -preset {{PRESET}} \") $( [[ {{MODIFIERS}} -eq 1 ]] && echo \" -modifier combat {{COMBAT_MODIFIER}} -modifier deathpenalty {{DEATHPENALTY_MODIFIER}} -modifier resources {{RESOURCES_MODIFIER}} -modifier raids {{RAIDS_MODIFIER}} -modifier portals {{PORTALS_MODIFIER}} \") $( [[ {{NOBUILDCOST}} -eq 1 ]] && echo \" -setkey nobuildcost \") $( [[ {{PLAYEREVENTS}} -eq 1 ]] && echo \" -setkey playerevents \") $( [[ {{PASSIVEMOBS}} -eq 1 ]] && echo \" -setkey passivemobs \") $( [[ {{NOMAP}} -eq 1 ]] && echo \" -setkey nomap \") > >(sed -uE \"{{CONSOLE_FILTER}}\") & trap \"{{STOP}}\" 15; wait $!",
     "variables": [
       {
         "name": "Server Name",
@@ -30896,12 +32905,120 @@
         "userViewable": false,
         "userEditable": false,
         "rules": "string"
+      },
+      {
+        "name": "Enable Preset",
+        "description": "Enable gameplay difficulty preset",
+        "envVariable": "ENABLE_PRESET",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Gameplay Preset",
+        "description": "Difficulty Preset |\nWILL NOT TAKE EFFECT UNLESS ENABLE PRESET IS TOGGLED",
+        "envVariable": "PRESET",
+        "defaultValue": "normal",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:normal,casual,easy,hard,hardcore,immersive,hammer"
+      },
+      {
+        "name": "Enable Modifiers",
+        "description": "Enables Gameplay Modifiers",
+        "envVariable": "MODIFIERS",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|boolean"
+      },
+      {
+        "name": "Combat Modifier",
+        "description": "WILL NOT TAKE EFFECT UNLESS ENABLE MODIFIERS IS TOGGLED",
+        "envVariable": "COMBAT_MODIFIER",
+        "defaultValue": "hard",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:veryeasy,easy,hard,veryhard"
+      },
+      {
+        "name": "Death Penalty Modifier",
+        "description": "WILL NOT TAKE EFFECT UNLESS ENABLE MODIFIERS IS TOGGLED",
+        "envVariable": "DEATHPENALTY_MODIFIER",
+        "defaultValue": "hard",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:casual,veryeasy,easy,hard,hardcore"
+      },
+      {
+        "name": "Resource Modifier",
+        "description": "WILL NOT TAKE EFFECT UNLESS ENABLE MODIFIERS IS TOGGLED",
+        "envVariable": "RESOURCES_MODIFIER",
+        "defaultValue": "less",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:muchless,less,more,muchmore"
+      },
+      {
+        "name": "Raid Modifier",
+        "description": "WILL NOT TAKE EFFECT UNLESS ENABLE MODIFIERS IS TOGGLED",
+        "envVariable": "RAIDS_MODIFIER",
+        "defaultValue": "more",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:none,muchless,less,more,muchmore"
+      },
+      {
+        "name": "Portal Modifier",
+        "description": "WILL NOT TAKE EFFECT UNLESS ENABLE MODIFIERS IS TOGGLED",
+        "envVariable": "PORTALS_MODIFIER",
+        "defaultValue": "hard",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "in:casual,hard,veryhard"
+      },
+      {
+        "name": "No Build Cost",
+        "description": "Creative Mode |\nCan only be unset via console",
+        "envVariable": "NOBUILDCOST",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "boolean"
+      },
+      {
+        "name": "Player Events",
+        "description": "Events will only happen near players. (Can help reduce lag) |\nCan only be unset via console",
+        "envVariable": "PLAYEREVENTS",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "boolean"
+      },
+      {
+        "name": "Passive Mobs",
+        "description": "Creature will not attack players, unless attacked first |\nCan only be unset via console",
+        "envVariable": "PASSIVEMOBS",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "boolean"
+      },
+      {
+        "name": "No Map",
+        "description": "Disables the map entirely |\nCan only be unset via console",
+        "envVariable": "NOMAP",
+        "defaultValue": "0",
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "boolean"
       }
     ],
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:34.206Z"
+    "updatedAt": "2026-12-28T12:49:29.088Z"
   },
   {
     "slug": "vein",
@@ -30995,7 +33112,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:34.592Z"
+    "updatedAt": "2026-12-28T12:49:29.475Z"
   },
   {
     "slug": "veloren",
@@ -31053,7 +33170,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:34.989Z"
+    "updatedAt": "2026-12-28T12:49:29.857Z"
   },
   {
     "slug": "vintage-story",
@@ -31078,9 +33195,9 @@
     "sourceRepo": "pterodactyl/game-eggs",
     "sourcePath": "vintage_story/egg-vintage-story.json",
     "dockerImages": {
-      "Dotnet 8": "ghcr.io/pterodactyl/yolks:dotnet_8",
+      "Dotnet 10": "ghcr.io/pterodactyl/yolks:dotnet_10",
       "Dotnet 9": "ghcr.io/pterodactyl/yolks:dotnet_9",
-      "Dotnet 10": "ghcr.io/pterodactyl/yolks:dotnet_10"
+      "Dotnet 8": "ghcr.io/pterodactyl/yolks:dotnet_8"
     },
     "startup": "./VintagestoryServer --dataPath ./data --port={{SERVER_PORT}} --maxclients={{MAX_CLIENTS}} {{OPTIONS}}",
     "variables": [
@@ -31128,10 +33245,19 @@
         "userViewable": true,
         "userEditable": false,
         "rules": "required|string|max:40"
+      },
+      {
+        "name": "Arm64 build",
+        "description": "Only used on arm64 nodes. 'auto' picks the release from anegostudios/VintagestoryServerArm64 matching the installed game version (1.22.6 uses the 1.22.0 release). Set an exact tag to pin it.",
+        "envVariable": "ARM64_RELEASE",
+        "defaultValue": "auto",
+        "userViewable": true,
+        "userEditable": false,
+        "rules": "required|string|max:32"
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:35.463Z"
+    "updatedAt": "2026-12-28T12:49:30.238Z"
   },
   {
     "slug": "voyagers-of-nera",
@@ -31234,7 +33360,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:35.832Z"
+    "updatedAt": "2026-12-28T12:49:30.646Z"
   },
   {
     "slug": "windrose",
@@ -31327,13 +33453,13 @@
         "rules": "required|boolean"
       },
       {
-        "name": "P2P PROXY",
-        "description": "Don't change this",
+        "name": "P2P Proxy Address",
+        "description": "IP address used by Windrose for P2P/ICE listening sockets. For invite-code servers on host-network/VPS setups, set this to the server public or allocation IP. Use 127.0.0.1 only when the P2P proxy is intentionally internal.",
         "envVariable": "P2P_PROXY",
         "defaultValue": "127.0.0.1",
-        "userViewable": false,
-        "userEditable": false,
-        "rules": "required|string|in:127.0.0.1"
+        "userViewable": true,
+        "userEditable": true,
+        "rules": "required|ip"
       },
       {
         "name": "App id",
@@ -31393,7 +33519,7 @@
     "features": [
       "steam_disk_space"
     ],
-    "updatedAt": "2026-12-27T10:58:36.251Z"
+    "updatedAt": "2026-12-28T12:49:31.063Z"
   },
   {
     "slug": "wine-generic",
@@ -31446,7 +33572,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:36.983Z"
+    "updatedAt": "2026-12-28T12:49:31.681Z"
   },
   {
     "slug": "et-legacy",
@@ -31504,7 +33630,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:37.597Z"
+    "updatedAt": "2026-12-28T12:49:32.290Z"
   },
   {
     "slug": "wurm-unlimited",
@@ -31643,7 +33769,7 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:37.993Z"
+    "updatedAt": "2026-12-28T12:49:32.647Z"
   },
   {
     "slug": "xonotic",
@@ -31683,6 +33809,6 @@
       }
     ],
     "features": [],
-    "updatedAt": "2026-12-27T10:58:38.392Z"
+    "updatedAt": "2026-12-28T12:49:33.024Z"
   }
 ]
